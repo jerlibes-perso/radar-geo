@@ -63,6 +63,11 @@
   "domaine": "essaie-moi.fr",
   "nom": "Atol Mon Opticien Bordeaux Lac",
   "libelle": "Référence Atol Bordeaux Lac",
-  "noms": []
+  "noms": [],
+  "adresse": "https://essaie-moi.fr/",
+  "en_jeu_le": "2026-11-29",
+  "annonce_jusqu_au": "2026-12-06",
+  "pages": 151,
+  "questions_frequentes": 1881
  }
 }

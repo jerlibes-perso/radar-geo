@@ -59,7 +59,19 @@ CSS_JEU = """
 .niveaux img{width:110px;height:110px;display:block;margin:0 auto}
 .niveaux b{display:block;font-family:var(--choc);font-weight:900;color:var(--jaune);font-size:18px;letter-spacing:1px;text-transform:uppercase;margin-top:4px}
 .niveaux span{font-size:13px;color:var(--brume)}
-.missions{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.missions{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.alerte{background:var(--jaune);color:var(--nuit);display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:14px 28px}
+.alerte .tag{background:var(--magenta);color:#fff;font-family:var(--choc);font-weight:900;font-size:16px;letter-spacing:3px;text-transform:uppercase;padding:6px 12px}
+.alerte p{margin:0;font-weight:700;font-size:16px;flex:1 1 320px}
+.alerte a{color:var(--nuit);font-family:var(--choc);font-weight:900;font-size:16px;letter-spacing:1px;text-transform:uppercase}
+.boss{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;background:var(--panneau);padding:24px 24px 22px;position:relative;overflow:hidden;outline:2px dashed var(--cyan);outline-offset:-2px}
+.boss .hc{position:absolute;right:10px;bottom:-30px;font-family:var(--choc);font-weight:900;font-size:220px;line-height:1;color:var(--panneau2);pointer-events:none}
+.boss .hud2{font-family:var(--choc);font-weight:900;letter-spacing:4px;text-transform:uppercase;color:var(--cyan);font-size:15px}
+.boss .dom{font-family:var(--choc);font-weight:900;text-transform:uppercase;color:var(--jaune);font-size:clamp(40px,7vw,72px);line-height:1;margin:8px 0 10px;text-shadow:4px 4px 0 var(--magenta);word-break:break-word;position:relative}
+.boss p{margin:0 0 10px;color:#fff;position:relative}
+.boss .lk{color:var(--cyan);font-weight:700;position:relative}
+.boss .facts{position:relative;align-self:end}
+@media (max-width:900px){.boss{grid-template-columns:1fr}.boss .hc{font-size:150px}}
 .mi{background:var(--panneau);padding:16px;display:flex;flex-direction:column;gap:8px}
 .mi h3{margin:0;font-size:22px;line-height:1.05}
 .mi .mission{padding:10px 12px}
@@ -199,6 +211,10 @@ def vitrine(s, hist, us, ordre, jour, now):
         titre = f"{len(egaux)} sites à égalité, {pl(pts_t, 'point')}"
     else:
         titre = f"{GIDX[tete]['domaine']} en tête avec {pl(pts_t, 'point')}"
+    ref = s.get("reference")
+    annonce = bool(ref and ref.get("annonce_jusqu_au") and jour.isoformat() <= ref["annonce_jusqu_au"])
+    if annonce:
+        titre = f"{ref['domaine']} entre en jeu avec{NB}{ref['pages']}{NB}pages"
     gros = ""
     if dg:
         gros = f"{JOURS_FR[dg.weekday()].capitalize()} {date_fr(dg)} : " + " et ".join(f"{m['nom']} ({m['poids']} points par citation)" for m in mg)
@@ -213,13 +229,17 @@ def vitrine(s, hist, us, ordre, jour, now):
                    f"Classement arrêté au {date_fr(jour)} à {CFG['heure_publication']} h. Fin du challenge le {date_fr(CFG['fin'])} à 23 h 59.",
                    f'<div class="score">{compte}{facts}</div>')
 
+    if annonce:
+        corps += f'<div class="alerte"><span class="tag">{e("Nouveau challenger")}</span><p>{e(ref["domaine"] + ", le site du magasin Atol Mon Opticien Bordeaux Lac, est en ligne depuis le " + date_fr(ref["en_jeu_le"]) + " avec " + str(ref["pages"]) + " pages. Il joue sur les " + str(NQUESTIONS) + " questions du Radar, hors concours. Le premier site qui passe devant lui remporte une mission.")}</p><a href="#boss">{e("Voir le site à dépasser")}</a></div>'
+
     # fil des citations
     fil = sorted(s["citations"], key=lambda c: (c["date"], c.get("heure") or ""), reverse=True)[:16]
+    nouv = [f"{ref['domaine']} entre en jeu avec {ref['pages']} pages", f"Nouveau challenger hors concours sur les {NQUESTIONS} questions"] if annonce else []
     if fil:
-        items = "".join(f'<span class="it"><b>{e(GIDX[c["groupe"]]["domaine"])}</b> cité par {e(MNOM[c["moteur"]])} sur "{e(c["question"])}"<span class="p">+{c["points"]}</span></span>' for c in fil)
+        items = "".join(f'<span class="it">{e(t)}</span>' for t in nouv) + "".join(f'<span class="it"><b>{e(GIDX[c["groupe"]]["domaine"])}</b> cité par {e(MNOM[c["moteur"]])} sur "{e(c["question"])}"<span class="p">+{c["points"]}</span></span>' for c in fil)
         lab = "Citations"
     else:
-        items = "".join(f'<span class="it">{e(t)}</span>' for t in [
+        items = "".join(f'<span class="it">{e(t)}</span>' for t in nouv + [
             "Première citation : à prendre", "Le premier site cité gagne la distinction Première citation",
             f"Gemini relève les {NSITES} sites chaque matin", f"{gros}" if gros else "Perplexity, ChatGPT et Claude passent le lundi",
             "Une citation de ChatGPT ou de Claude vaut 14 points"])
@@ -227,6 +247,28 @@ def vitrine(s, hist, us, ordre, jour, now):
     corps += f'<div class="ticker" aria-label="{e("Fil des citations")}"><span class="lab">{e(lab)}</span><div class="rail">{items}</div></div>'
 
     corps += '<main><div class="wrap">'
+    # site à dépasser
+    devant_ref = []
+    if ref:
+        rh = {x["date"]: x["cumul"] for x in ref["historique"]}
+        for u in us:
+            for x in hist:
+                if x["cumul"][u] > 0 and x["cumul"][u] > rh.get(x["date"], 0):
+                    devant_ref.append((x["date"], u))
+                    break
+        devant_ref.sort()
+        nq = len(ref["questions"])
+        corps += f"""<h2 class="reveal" id="boss">{e("Le site à dépasser")}</h2><div class="boss reveal"><span class="hc" aria-hidden="true">HC</span>
+<div><div class="hud2">{e("Nouveau challenger" if annonce else "Hors concours")}</div><div class="dom">{e(ref['domaine'])}</div>
+<p>{e("Le site du magasin Atol Mon Opticien Bordeaux Lac, en ligne depuis le " + date_fr(ref['en_jeu_le']) + ". Le Radar le mesure sur les " + str(NQUESTIONS) + " questions des " + str(NSITES) + " panels, avec le même barème que vous. Il ne prend aucune place au classement : il fixe le niveau à battre.")}</p>
+<a class="lk" href="{e(ref.get('adresse', 'https://' + ref['domaine'] + '/'))}" rel="noopener">{e("Voir le site du magasin")}</a></div>
+<div class="facts">
+<div class="fact ja"><div class="v"><span data-n="{ref['pages']}">{ref['pages']}</span></div><div class="l">{e("pages en ligne")}</div></div>
+<div class="fact cy"><div class="v"><span data-n="{ref['questions_frequentes']}">{ref['questions_frequentes']}</span></div><div class="l">{e("questions fréquentes avec leur réponse")}</div></div>
+<div class="fact mag"><div class="v"><span data-n="{ref['cumul']}">{ref['cumul']}</span></div><div class="l">{e("points au Radar, +" + str(ref['points']) + " ce matin")}</div></div>
+<div class="fact"><div class="v"><span data-n="{nq}">{nq}</span></div><div class="l">{e("questions citées sur " + str(NQUESTIONS))}</div></div>
+</div></div>"""
+
     # podium
     corps += f'<h2 class="reveal">{e("Le podium du jour")}</h2><div class="podium reveal">'
     for pos, cls in [(1, "s2"), (0, "s1"), (2, "s3")]:
@@ -262,14 +304,6 @@ def vitrine(s, hist, us, ordre, jour, now):
 <span class="pt"><b data-n="{h['cumul'][u]}">{h['cumul'][u]}</b><span class="td"{' style="color:#B9AED6"' if not h['points'][u] else ''}>+{h['points'][u]} {e("ce matin")}</span></span>
 <span class="mvw"><span class="sp">{sparkline(vals, '#FFD23F' if i == 0 else '#17E3FF')}</span>{mouvement(h['evolution'][u])}<span class="lk">{e("Voir la fiche")}</span></span></a>"""
     corps += f"""</div><aside><picture><source srcset="kit/carte.webp" type="image/webp"><img loading="lazy" decoding="async" src="kit/carte.png" alt="{e('Carte de la Gironde, avec une loupe sur Bordeaux Lac : lac de Bordeaux, rocade et Garonne')}" width="600" height="600"></picture><p>{e("La Gironde, Bordeaux Lac en focus : le quartier du magasin Atol Mon Opticien Bordeaux Lac, client commun des " + str(NSITES) + " sites. Sources : IGN BD CARTO et BD TOPO.")}</p></aside></div>"""
-    ref = s.get("reference")
-    if ref:
-        corps += f"""<div class="jeu" style="margin-top:14px"><div class="race"><div class="lane" style="border:2px dashed #17E3FF">
-<span class="rk">HC</span>
-<span class="nm"><b>{e(ref['domaine'])}</b><span>{e(ref['libelle'] + ', hors concours')}</span></span>
-<span class="nvw"><span class="gap">{e(str(len(ref['questions'])) + ' questions citées sur ' + str(NQUESTIONS) + ', toutes thématiques confondues. Le site du magasin sert de niveau à battre et reste hors classement.')}</span></span>
-<span class="pt"><b data-n="{ref['cumul']}">{ref['cumul']}</b><span class="td"{' style="color:#B9AED6"' if not ref['points'] else ''}>+{ref['points']} {e("ce matin")}</span></span>
-</div></div></div>"""
     corps += f'<p class="muted" style="margin-top:10px">{e("Égalité de points : le site cité sur le plus de questions différentes passe devant. La courbe de chaque ligne montre les points gagnés sur les 14 derniers jours.")}</p>'
     corps += f'<p class="cta"><a class="bouton" href="regles.html">{e("Voir les règles du jeu")}</a></p>'
 
@@ -296,6 +330,9 @@ def vitrine(s, hist, us, ordre, jour, now):
 <div class="mission"><div class="etiquette">{e("Récompense")}</div><p>{e(recompense)}</p></div>
 <div class="st{' ouv' if ouverte else ''}">{e(statut)}</div></div>"""
     corps += f'<h2 class="reveal">{e("Missions en cours")}</h2><div class="missions reveal">'
+    if ref:
+        corps += mission(f"Passer devant {ref['domaine']}", "Totaliser plus de points que le site du magasin.", f"Vos 20 questions : {ref['domaine']} y joue aussi.", "Votre site affiché devant le site à dépasser, sur le Radar et dans le mail du challenge.",
+                         f"Remportée par {GIDX[devant_ref[0][1]]['domaine']} le {date_fr(devant_ref[0][0])}" if devant_ref else "Mission ouverte", not devant_ref)
     corps += mission("Première citation", "Être cité une première fois par un des 4 moteurs.", "Une des 20 questions de votre panel.", "La distinction Première citation et le niveau 2 Repéré.",
                      f"Remportée par {GIDX[pc[0][0]]['domaine']} le {date_fr(pc[0][1])}" if pc else "Mission ouverte", not pc)
     corps += mission("Les 4 moteurs", "Être cité par Gemini, Perplexity, ChatGPT et Claude.", "Vos questions locales sur Bordeaux.", "La distinction Cité par les 4 moteurs.",

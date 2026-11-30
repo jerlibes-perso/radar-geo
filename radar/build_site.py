@@ -294,7 +294,7 @@ def construire(base_fonts_preuves=FONTS):
 <li>{fr("Une citation rapporte des points quand le moteur donne un lien vers votre site dans sa réponse, écrit votre domaine, ou nomme votre site par le nom déclaré par le groupe.")}</li>
 <li>{fr("Gemini est relevé chaque jour : 1 point par citation. Perplexity est relevé chaque lundi : 7 points par citation. ChatGPT et Claude sont relevés un lundi sur deux : 14 points par citation. Chaque moteur pèse ainsi autant chaque jour, soit 80 points par jour au maximum.")}</li>
 <li>{fr("Seules les citations sur les questions de votre propre panel comptent.")}</li>
-<li>{fr("Le site du magasin, essaie-moi.fr, figure hors concours sur toutes les questions : il sert de niveau à battre et ne prend aucune place au classement.")}</li>
+<li>{fr("Le site du magasin, essaie-moi.fr, est entré en jeu le 29 novembre 2026. Il figure hors concours sur toutes les questions : il sert de niveau à battre et ne prend aucune place au classement. Le premier site qui le dépasse remporte la mission Passer devant essaie-moi.fr.")}</li>
 <li>{fr("Égalité : le site cité sur le plus grand nombre de questions différentes passe devant.")}</li>
 <li>{fr("Collecte vers 5 h, classement publié à 8 h, heure de Paris. Chaque réponse est archivée en texte intégral ; chaque citation donne lieu à une capture.")}</li></ol>
 <h2>{fr("Les distinctions")}</h2><ol>

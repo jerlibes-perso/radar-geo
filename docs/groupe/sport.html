@@ -134,7 +134,19 @@ footer svg{height:24px;width:auto}
 .niveaux img{width:110px;height:110px;display:block;margin:0 auto}
 .niveaux b{display:block;font-family:var(--choc);font-weight:900;color:var(--jaune);font-size:18px;letter-spacing:1px;text-transform:uppercase;margin-top:4px}
 .niveaux span{font-size:13px;color:var(--brume)}
-.missions{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.missions{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.alerte{background:var(--jaune);color:var(--nuit);display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:14px 28px}
+.alerte .tag{background:var(--magenta);color:#fff;font-family:var(--choc);font-weight:900;font-size:16px;letter-spacing:3px;text-transform:uppercase;padding:6px 12px}
+.alerte p{margin:0;font-weight:700;font-size:16px;flex:1 1 320px}
+.alerte a{color:var(--nuit);font-family:var(--choc);font-weight:900;font-size:16px;letter-spacing:1px;text-transform:uppercase}
+.boss{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;background:var(--panneau);padding:24px 24px 22px;position:relative;overflow:hidden;outline:2px dashed var(--cyan);outline-offset:-2px}
+.boss .hc{position:absolute;right:10px;bottom:-30px;font-family:var(--choc);font-weight:900;font-size:220px;line-height:1;color:var(--panneau2);pointer-events:none}
+.boss .hud2{font-family:var(--choc);font-weight:900;letter-spacing:4px;text-transform:uppercase;color:var(--cyan);font-size:15px}
+.boss .dom{font-family:var(--choc);font-weight:900;text-transform:uppercase;color:var(--jaune);font-size:clamp(40px,7vw,72px);line-height:1;margin:8px 0 10px;text-shadow:4px 4px 0 var(--magenta);word-break:break-word;position:relative}
+.boss p{margin:0 0 10px;color:#fff;position:relative}
+.boss .lk{color:var(--cyan);font-weight:700;position:relative}
+.boss .facts{position:relative;align-self:end}
+@media (max-width:900px){.boss{grid-template-columns:1fr}.boss .hc{font-size:150px}}
 .mi{background:var(--panneau);padding:16px;display:flex;flex-direction:column;gap:8px}
 .mi h3{margin:0;font-size:22px;line-height:1.05}
 .mi .mission{padding:10px 12px}

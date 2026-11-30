@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-11-30T02:54+01:00",
+ "calcule_le": "2026-11-30T09:40+01:00",
  "debut": "2026-11-24",
  "fin": "2027-06-01",
  "historique": [
@@ -1031,6 +1031,11 @@
   "nom": "Atol Mon Opticien Bordeaux Lac",
   "libelle": "Référence Atol Bordeaux Lac",
   "noms": [],
+  "adresse": "https://essaie-moi.fr/",
+  "en_jeu_le": "2026-11-29",
+  "annonce_jusqu_au": "2026-12-06",
+  "pages": 151,
+  "questions_frequentes": 1881,
   "cumul": 0,
   "points": 0,
   "questions": [],
