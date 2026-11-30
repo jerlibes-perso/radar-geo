@@ -150,6 +150,20 @@ def lire_cle(cle):
             return v
     except Exception:
         pass
+    if "\t" in c:
+        v = {}
+        for ligne in c.splitlines():
+            if "\t" not in ligne:
+                continue
+            k, _, val = ligne.partition("\t")
+            val = val.strip()
+            try:
+                v[k.strip().strip('"')] = json.loads(val)
+            except Exception:
+                v[k.strip().strip('"')] = val.strip('"')
+        if v.get("type") == "service_account" and v.get("private_key"):
+            v["private_key"] = v["private_key"].replace("\\n", "\n")
+            return v
     import re as _re
     print("GSC_KEY début :", _re.sub(r"[^a-z_\":\s,]", "?", c[:14]), "fin :", _re.sub(r"[^a-z_\":\s,}.]", "?", c[-12:]), "lignes", c.count("\n") + 1)
     i, j = c.find("{"), c.rfind("}")
