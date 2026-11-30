@@ -1,5 +1,7 @@
 {
  "2026-11": {
-  "gemini": 0.0
+  "gemini": 0.0,
+  "perplexity": 0.72,
+  "anthropic": 2.64
  }
 }
