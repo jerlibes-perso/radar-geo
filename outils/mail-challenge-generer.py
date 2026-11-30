@@ -493,6 +493,8 @@ parts.append(
     f'{e("Prochaine édition : " + date_fr(prochaine))}</td></tr>')
 
 pre = f"{defi_titre}. J-{jours_fin} avant le classement final."
+if ANNONCE:
+    pre = f"{t_boss.replace(NBSP, ' ')}. {pre}"
 corps = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" {fond(NUIT)}padding:0;">'
          '<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;">'
          + "".join(parts) + '</table></td></tr></table>')
