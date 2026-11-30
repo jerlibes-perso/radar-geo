@@ -144,6 +144,14 @@ def lire_cle(cle):
             return v
     except Exception:
         pass
+    try:
+        v = json.loads("{" + c.rstrip(",") + "}")
+        if isinstance(v, dict) and v.get("type") == "service_account":
+            return v
+    except Exception:
+        pass
+    import re as _re
+    print("GSC_KEY début :", _re.sub(r"[^a-z_\":\s,]", "?", c[:14]), "fin :", _re.sub(r"[^a-z_\":\s,}.]", "?", c[-12:]), "lignes", c.count("\n") + 1)
     i, j = c.find("{"), c.rfind("}")
     if i >= 0 and j > i:
         try:
