@@ -3,7 +3,7 @@
   "atol": {
    "adresses": 151,
    "indexables": 151,
-   "indexees": null,
+   "indexees": 140,
    "joignable": true,
    "site_ferme": false,
    "source": "sitemap"
@@ -51,7 +51,7 @@
   "style": {
    "adresses": 1,
    "indexables": 1,
-   "indexees": null,
+   "indexees": 0,
    "joignable": true,
    "site_ferme": false,
    "source": "accueil"
