@@ -228,6 +228,10 @@ n_sites = len(EQUIPES)
 DIAG = {u: diagnostic(GRP[u]["domaine"]) for u in EQUIPES}
 nb_fermes = sum(1 for u in EQUIPES if DIAG[u].get("noindex"))
 
+# nouveau challenger : le site du magasin, hors concours, annonce jusqu'a la date de la configuration
+BOSS = S.get("reference")
+ANNONCE = bool(BOSS and BOSS.get("annonce_jusqu_au") and TODAY.isoformat() <= BOSS["annonce_jusqu_au"])
+
 # ---------------------------------------------------------------- defi et objet
 if total_cit == 0:
     objet = "Défi de la semaine : décrocher la première citation du challenge"
@@ -246,6 +250,9 @@ else:
 if nb_fermes:
     qui = "tous les sites restent fermés" if nb_fermes == n_sites else (f"{nb_fermes} sites restent fermés" if nb_fermes > 1 else "1 site reste fermé")
     defi_txt += f" Renseignement du matin : {qui} aux moteurs. Première étape : ouvrir l'indexation."
+
+if ANNONCE:
+    objet = f"{BOSS['domaine']} entre en jeu avec {BOSS['pages']} pages, à vous de le dépasser"
 
 # titres-message des sections
 if cumul[ordre[0]] == 0:
@@ -317,6 +324,19 @@ parts.append(
     f'<div class="jbig" style="font-family:{CHOC};font-weight:900;font-size:150px;line-height:140px;color:{JAUNE};letter-spacing:2px;white-space:nowrap;text-shadow:5px 5px 0 {MAGENTA};">J-{jours_fin}</div>'
     f'<div style="font-family:{CHOC};font-weight:900;font-size:20px;line-height:1.15;color:{BLANC};letter-spacing:1px;margin:10px 0 20px;">{e("avant le classement final, le 1er juin 2027 à 23 h 59")}</div>'
     f'{soleil()}{skyline()}</td></tr>')
+
+# nouveau challenger
+if ANNONCE:
+    nbq_faq = f"{BOSS['questions_frequentes']:,}".replace(",", NBSP)
+    t_boss = f"{BOSS['domaine']} entre en jeu avec {BOSS['pages']}{NBSP}pages"
+    txt_boss = (f"Le site du magasin Atol Mon Opticien Bordeaux Lac est en ligne depuis le {date_fr(datetime.date.fromisoformat(BOSS['en_jeu_le']), False)}, "
+                f"avec {nbq_faq} questions fréquentes et leur réponse. Il joue hors concours sur les questions de vos panels, avec le même barème que vous. "
+                "Le premier site qui passe devant lui remporte la mission et s'affiche devant lui sur le Radar.")
+    parts.append(bandeau("Nouveau challenger", JAUNE, NUIT, f"90deg,{JAUNE},{ORANGE}"))
+    parts.append(bloc(f'{titre(t_boss, BLANC, 30)}{p(txt_boss, BRUME, 15, "0 0 14px")}'
+                      f'<a href="{RADAR}#boss" style="font-family:{CHOC};font-weight:900;font-size:16px;letter-spacing:1px;text-transform:uppercase;color:{CYAN};text-decoration:underline;">{e("Voir le site à dépasser")}</a>',
+                      PANNEAU, "22px 28px 26px"))
+    parts.append(sp())
 
 # defi de la semaine
 parts.append(bandeau("Défi de la semaine", MAGENTA, BLANC, f"90deg,{MAGENTA},{ORANGE}"))
@@ -487,6 +507,8 @@ doc = (
 tx = [f"{NOM}, {edition.lower()}, {date_fr(TODAY)}",
       f"J-{jours_fin} avant le classement final. J-{jours_s2} avant la séance 2 du 15 décembre.", "",
       "Défi de la semaine : " + defi_titre, defi_txt, "", t_class + " :"]
+if ANNONCE:
+    tx[3:3] = ["Nouveau challenger : " + t_boss.replace(NBSP, " "), txt_boss, ""]
 tx += [f"{rang[u]}. {GRP[u]['domaine']} : {pl(cumul[u], 'point')}" for u in ordre]
 tx += ["", t_mis + " :"] + [f"{GRP[u]['domaine']} : {MIS[u][0]}" for u in ordre]
 tx += ["", "Classement complet : " + RADAR]
