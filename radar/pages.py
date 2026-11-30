@@ -125,6 +125,36 @@ def releve(domaine):
     return r
 
 
+def lire_cle(cle):
+    """Clé JSON du compte de service, tolérante aux collages (BOM, guillemets, base64)."""
+    import base64
+    c = cle.strip().lstrip("\ufeff").strip()
+    for essai in (c, c.strip('"').strip("'")):
+        try:
+            v = json.loads(essai)
+            if isinstance(v, str):
+                v = json.loads(v)
+            if isinstance(v, dict) and v.get("type") == "service_account":
+                return v
+        except Exception:
+            pass
+    try:
+        v = json.loads(base64.b64decode(c))
+        if isinstance(v, dict):
+            return v
+    except Exception:
+        pass
+    i, j = c.find("{"), c.rfind("}")
+    if i >= 0 and j > i:
+        try:
+            return json.loads(c[i:j + 1])
+        except Exception as ex:
+            print("GSC_KEY illisible :", type(ex).__name__, "longueur", len(c), "premier caractère", hex(ord(c[0])) if c else "vide")
+    else:
+        print("GSC_KEY illisible : aucun objet JSON, longueur", len(c), "premier caractère", hex(ord(c[0])) if c else "vide")
+    return None
+
+
 def indexees_gsc(domaine, urls):
     """Pages indexées par Google, si le compte de service GSC_KEY est configuré."""
     cle = os.environ.get("GSC_KEY")
@@ -135,8 +165,11 @@ def indexees_gsc(domaine, urls):
         from google.auth.transport.requests import AuthorizedSession
     except Exception:
         return None
+    info = lire_cle(cle)
+    if not info:
+        return None
     cred = service_account.Credentials.from_service_account_info(
-        json.loads(cle), scopes=["https://www.googleapis.com/auth/webmasters.readonly"])
+        info, scopes=["https://www.googleapis.com/auth/webmasters.readonly"])
     s = AuthorizedSession(cred)
     n = 0
     for u in urls[:300]:
