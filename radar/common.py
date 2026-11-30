@@ -95,3 +95,28 @@ def charger(p, defaut):
 def sauver(p, obj):
     os.makedirs(os.path.dirname(p), exist_ok=True)
     json.dump(obj, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def pages_releve():
+    """Dernier relevé des pages indexables, et le précédent pour l'évolution."""
+    f = os.path.join(DATA, "pages.json")
+    if not os.path.exists(f):
+        return {}, {}
+    p = json.load(open(f, encoding="utf-8"))
+    ds = sorted(p)
+    return p[ds[-1]], (p[ds[-2]] if len(ds) > 1 else {})
+
+
+def libelle_pages(r):
+    """Texte court pour une ligne du classement."""
+    if not r:
+        return None, ""
+    if not r.get("joignable"):
+        return "Site injoignable ce matin", "ferme"
+    if r.get("site_ferme"):
+        return "Site fermé aux moteurs : 0 page indexable", "ferme"
+    n = r.get("indexables", 0)
+    t = f"{n}{NB}page{'s' if n > 1 else ''} indexable{'s' if n > 1 else ''}"
+    if r.get("indexees") is not None:
+        t = f"{r['indexees']}{NB}indexée{'s' if r['indexees'] > 1 else ''} par Google sur {n}"
+    return t, ""

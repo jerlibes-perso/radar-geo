@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Mail gamifie du Challenge GEO Inseec MSC M1 Marketing Digital & Data.
 Usage : python3 -I generer.py <dossier_donnees> <dossier_sortie> [AAAA-MM-JJ]
-Le dossier de donnees contient scores.json et groupes.json du depot radar-geo.
+Le dossier de donnees contient scores.json et groupes.json du depot radar-geo (pages.json en option, sinon lu sur GitHub).
 Le script controle aussi l'etat reel de chaque site (indexation, pages publiees,
 Search Console, Bing, page magasin, FAQ) pour choisir la mission de chaque groupe.
 Sortie : mail.html, corps.html (contenu a coller dans Gmail), objet.txt, texte.txt,
@@ -226,6 +226,41 @@ top = [u for u in ordre if rang[u] == 1]
 n_sites = len(EQUIPES)
 
 DIAG = {u: diagnostic(GRP[u]["domaine"]) for u in EQUIPES}
+
+# pages indexables relevees chaque matin par le Radar (data/pages.json du depot radar-geo)
+PAGES_URL = "https://raw.githubusercontent.com/jerlibes-perso/radar-geo/main/data/pages.json"
+try:
+    PJ = json.load(open(os.path.join(SRC, "pages.json"), encoding="utf-8"))
+except Exception:
+    st, js = get(PAGES_URL, 2000000)
+    try:
+        PJ = json.loads(js) if st == 200 else {}
+    except Exception:
+        PJ = {}
+
+def releve_pages(jusqu_au):
+    ds = [d for d in sorted(PJ) if d <= jusqu_au]
+    return PJ[ds[-1]] if ds else {}
+
+PG_NOW = releve_pages(TODAY.isoformat())
+PG_AVANT = releve_pages(debut)
+
+def texte_pages(u):
+    r = PG_NOW.get(u)
+    if not r:
+        return None, 0
+    if not r.get("joignable"):
+        return "site injoignable ce matin", 0
+    if r.get("site_ferme"):
+        return "site fermé aux moteurs, 0 page indexable", 0
+    n = r.get("indexables", 0)
+    t = pl(n, "page") + (" indexables" if n > 1 else " indexable")
+    if r.get("indexees") is not None:
+        t = f"{r['indexees']} indexée{'s' if r['indexees'] > 1 else ''} par Google sur {n}"
+    a = PG_AVANT.get(u, {}).get("indexables")
+    if a is not None and a != n:
+        t += f", {'+' if n > a else ''}{n - a} depuis {JOURS[debut_d.weekday()]}"
+    return t, n
 nb_fermes = sum(1 for u in EQUIPES if DIAG[u].get("noindex"))
 
 # nouveau challenger : le site du magasin, hors concours, annonce jusqu'a la date de la configuration
@@ -443,7 +478,10 @@ for i, u in enumerate(ordre):
     q = libres[(semaine * 2 + (TODAY.weekday() != 0) + i) % len(libres)]
     nv = niveau(cumul[u])
     pages = dg.get("nb", 0)
-    wp = max(2, min(100, 2 * pages))
+    t_pages, n_ix = texte_pages(u)
+    if t_pages is None:
+        t_pages, n_ix = f"{pl(pages, 'page')} publiées", pages
+    wp = max(2, min(100, 2 * n_ix))
     propre = "" if MIS[u] == commune else (
         f'<div style="font-family:{CHOC};font-weight:900;font-size:13px;letter-spacing:3px;color:{JAUNE};text-transform:uppercase;margin:12px 0 3px;">{e("Objectif")}</div>'
         f'<div style="font-family:{FONT};font-size:14px;font-weight:bold;color:{BLANC};">{e(MIS[u][0])}</div>'
@@ -460,7 +498,7 @@ for i, u in enumerate(ordre):
         f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:12px;"><tr>'
         f'<td width="{wp}%" {fond(CYAN, "90deg," + CYAN + "," + MAGENTA)}height:5px;line-height:5px;font-size:0;">&nbsp;</td>'
         f'<td {fond(OMBRE)}height:5px;line-height:5px;font-size:0;">&nbsp;</td></tr></table>'
-        f'<div style="font-family:{FONT};font-size:11px;color:{BRUME};margin-top:5px;">{e(f"{pages} pages publiées sur 50, {badges(u)} badges sur 5")}</div>'
+        f'<div style="font-family:{FONT};font-size:11px;color:{BRUME};margin-top:5px;">{e(t_pages[0].upper() + t_pages[1:] + ", " + pl(badges(u), "badge") + " sur 5")}</div>'
         f'</td></tr><tr><td style="height:8px;line-height:8px;font-size:0;">&nbsp;</td></tr>')
 chapo_mis = p("Briefing établi sur l'état réel de chaque site, contrôlé ce matin. Récompense : 1 point par citation Gemini, chaque jour, 7 points Perplexity le lundi, 14 points ChatGPT ou Claude.", m="0 0 14px")
 parts.append(bloc(f'{hud("Étape 3, vos missions", MAGENTA)}{titre(t_mis)}'

@@ -37,6 +37,12 @@ jobs:
           else
             python -m radar.collect --apres 5
           fi
+      - name: Pages indexables
+        env:
+          GSC_KEY: ${{ secrets.GSC_KEY }}
+        run: |
+          if [ -n "$GSC_KEY" ]; then pip install google-auth requests; fi
+          python -m radar.pages || echo "Relevé des pages en échec, classement maintenu"
       - name: Classement, pages et captures
         run: |
           pip install playwright==1.48.0

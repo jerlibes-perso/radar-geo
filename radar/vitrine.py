@@ -1,7 +1,7 @@
 """Page d'accueil du Radar : tableau de score, podium, course des sites, fil des citations,
 défis et records, compte à rebours. Charte Influa Signal, animations à chaque visite."""
 import html, datetime as dt
-from .common import CFG, GROUPES, NSITES, NQUESTIONS, NB, date_fr, moteurs_du_jour
+from .common import CFG, GROUPES, NSITES, NQUESTIONS, NB, date_fr, moteurs_du_jour, pages_releve, libelle_pages
 
 GIDX = {g["u"]: g for g in GROUPES}
 MNOM = {m["id"]: m["nom"] for m in CFG["moteurs"]}
@@ -43,6 +43,7 @@ CSS_JEU = """
 .lane .rk{font-family:var(--choc);font-weight:900;font-size:42px;line-height:1;color:#fff}
 .lane:nth-child(1) .rk{color:var(--jaune)}.lane:nth-child(2) .rk{color:var(--cyan)}.lane:nth-child(3) .rk{color:var(--magenta)}
 .lane .nm b{font-weight:700;font-size:17px;display:block}.lane .nm span{font-size:13px;color:var(--brume)}
+.lane .nm .ix{display:block;margin-top:4px;font-family:var(--choc);font-weight:900;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--cyan)}.lane .nm .ix.ferme{color:var(--magenta)}
 .niv{display:flex;align-items:center;gap:10px}
 .niv img{width:40px;height:40px;display:block}
 .niv .nn{font-family:var(--choc);font-weight:900;font-size:14px;letter-spacing:2px;text-transform:uppercase}
@@ -258,12 +259,19 @@ def vitrine(s, hist, us, ordre, jour, now):
                     break
         devant_ref.sort()
         nq = len(ref["questions"])
+        _pr = pages_releve()[0].get(ref["u"], {})
+        if _pr.get("indexees") is not None:
+            ref_pages, ref_lib = _pr["indexees"], "pages indexées par Google"
+        elif _pr.get("joignable"):
+            ref_pages, ref_lib = _pr.get("indexables", 0), "pages indexables"
+        else:
+            ref_pages, ref_lib = ref["pages"], "pages en ligne"
         corps += f"""<h2 class="reveal" id="boss">{e("Le site à dépasser")}</h2><div class="boss reveal"><span class="hc" aria-hidden="true">HC</span>
 <div><div class="hud2">{e("Nouveau challenger" if annonce else "Hors concours")}</div><div class="dom">{e(ref['domaine'])}</div>
 <p>{e("Le site du magasin Atol Mon Opticien Bordeaux Lac, en ligne depuis le " + date_fr(ref['en_jeu_le']) + ". Le Radar le mesure sur les " + str(NQUESTIONS) + " questions des " + str(NSITES) + " panels, avec le même barème que vous. Il ne prend aucune place au classement : il fixe le niveau à battre.")}</p>
 <a class="lk" href="{e(ref.get('adresse', 'https://' + ref['domaine'] + '/'))}" rel="noopener">{e("Voir le site du magasin")}</a></div>
 <div class="facts">
-<div class="fact ja"><div class="v"><span data-n="{ref['pages']}">{ref['pages']}</span></div><div class="l">{e("pages en ligne")}</div></div>
+<div class="fact ja"><div class="v"><span data-n="{ref_pages}">{ref_pages}</span></div><div class="l">{e(ref_lib)}</div></div>
 <div class="fact cy"><div class="v"><span data-n="{ref['questions_frequentes']}">{ref['questions_frequentes']}</span></div><div class="l">{e("questions fréquentes avec leur réponse")}</div></div>
 <div class="fact mag"><div class="v"><span data-n="{ref['cumul']}">{ref['cumul']}</span></div><div class="l">{e("points au Radar, +" + str(ref['points']) + " ce matin")}</div></div>
 <div class="fact"><div class="v"><span data-n="{nq}">{nq}</span></div><div class="l">{e("questions citées sur " + str(NQUESTIONS))}</div></div>
@@ -284,6 +292,17 @@ def vitrine(s, hist, us, ordre, jour, now):
     corps += "</div>"
 
     # course et carte
+    PG, PG0 = pages_releve()
+
+    def ix_html(u):
+        t, c = libelle_pages(PG.get(u))
+        if not t:
+            return ""
+        d = ""
+        a, b = PG.get(u, {}).get("indexables"), PG0.get(u, {}).get("indexables")
+        if a is not None and b is not None and a != b:
+            d = f" ({'+' if a > b else ''}{a - b})"
+        return f'<span class="ix {c}">{e(t + d)}</span>'
     corps += f'<h2 class="reveal">{e(f"La course des {NSITES} sites")}</h2><div class="jeu"><div class="race">'
     for i, u in enumerate(ordre):
         g = GIDX[u]
@@ -299,7 +318,7 @@ def vitrine(s, hist, us, ordre, jour, now):
         n, nom = niveau(h["cumul"][u])
         corps += f"""<a class="lane" href="groupe/{u}.html" data-prev="{min(max(prev, 1), NSITES)}" data-now="{i + 1}">
 <span class="rk">{h['rang'][u]}</span>
-<span class="nm"><b>{e(g['domaine'])}</b><span>{e(g['theme'])}</span></span>
+<span class="nm"><b>{e(g['domaine'])}</b><span>{e(g['theme'])}</span>{ix_html(u)}</span>
 <span class="nvw"><span class="niv"><img loading="lazy" decoding="async" src="kit/rang-{n}-80.png" alt="{e('Niveau ' + str(n) + ', ' + nom)}" width="40" height="40"><span><span class="nn">{e('Niveau ' + str(n) + ' ' + nom)}</span><br>{jauge(n)}</span></span><span class="gap">{e(gp)}</span></span>
 <span class="pt"><b data-n="{h['cumul'][u]}">{h['cumul'][u]}</b><span class="td"{' style="color:#B9AED6"' if not h['points'][u] else ''}>+{h['points'][u]} {e("ce matin")}</span></span>
 <span class="mvw"><span class="sp">{sparkline(vals, '#FFD23F' if i == 0 else '#17E3FF')}</span>{mouvement(h['evolution'][u])}<span class="lk">{e("Voir la fiche")}</span></span></a>"""

@@ -214,6 +214,22 @@ li{{padding:6px 0;border-bottom:1px solid var(--ombre);font-weight:700;font-size
 
 
 # ---------------------------------------------------------------- pages
+def fact_pages(u):
+    from .common import pages_releve
+    r = pages_releve()[0].get(u)
+    if not r:
+        return ""
+    if not r.get("joignable"):
+        v, l = "0", "page lue ce matin, site injoignable"
+    elif r.get("site_ferme"):
+        v, l = "0", "page indexable : site fermé aux moteurs"
+    elif r.get("indexees") is not None:
+        v, l = f'{r["indexees"]}/{r["indexables"]}', "pages indexées par Google"
+    else:
+        v, l = str(r.get("indexables", 0)), "pages indexables"
+    return f'<div class="fact cy" style="grid-column:1/-1"><div class="v">{v}</div><div class="l">{fr(l)}</div></div>'
+
+
 def construire(base_fonts_preuves=FONTS):
     s = calculer()
     os.makedirs(DOCS, exist_ok=True)
@@ -255,7 +271,7 @@ def construire(base_fonts_preuves=FONTS):
         else:
             obj = "Une seule citation suffit pour prendre la tête du classement."
         libres = [q for q in g["questions"] if q["id"] not in s["questions"][u]]
-        lead_g = f'<div class="score"><div class="giant">{h["rang"][u]}<small>{"er" if h["rang"][u] == 1 else "e"} sur {NSITES}</small></div><div class="facts"><div class="fact"><div class="v"><span data-n="{h["cumul"][u]}">{h["cumul"][u]}</span></div><div class="l">points</div></div><div class="fact mag"><div class="v">+<span data-n="{h["points"][u]}">{h["points"][u]}</span></div><div class="l">{fr("points ce matin")}</div></div><div class="fact"><div class="v">{len(s["questions"][u])}/20</div><div class="l">{fr("questions citées")}</div></div><div class="fact"><div class="v">{len(libres)}</div><div class="l">{fr("questions encore à prendre")}</div></div><div class="fact ja" style="grid-column:1/-1;display:flex;align-items:center;gap:14px"><img loading="lazy" decoding="async" src="../kit/rang-{niveau(h["cumul"][u])[0]}.png" alt="" width="64" height="64"><div><div class="v">{fr("Niveau " + str(niveau(h["cumul"][u])[0]) + " " + niveau(h["cumul"][u])[1])}</div>{jauge(niveau(h["cumul"][u])[0])}</div></div></div></div>'
+        lead_g = f'<div class="score"><div class="giant">{h["rang"][u]}<small>{"er" if h["rang"][u] == 1 else "e"} sur {NSITES}</small></div><div class="facts"><div class="fact"><div class="v"><span data-n="{h["cumul"][u]}">{h["cumul"][u]}</span></div><div class="l">points</div></div><div class="fact mag"><div class="v">+<span data-n="{h["points"][u]}">{h["points"][u]}</span></div><div class="l">{fr("points ce matin")}</div></div><div class="fact"><div class="v">{len(s["questions"][u])}/20</div><div class="l">{fr("questions citées")}</div></div><div class="fact"><div class="v">{len(libres)}</div><div class="l">{fr("questions encore à prendre")}</div></div>{fact_pages(u)}<div class="fact ja" style="grid-column:1/-1;display:flex;align-items:center;gap:14px"><img loading="lazy" decoding="async" src="../kit/rang-{niveau(h["cumul"][u])[0]}.png" alt="" width="64" height="64"><div><div class="v">{fr("Niveau " + str(niveau(h["cumul"][u])[0]) + " " + niveau(h["cumul"][u])[1])}</div>{jauge(niveau(h["cumul"][u])[0])}</div></div></div></div>'
         b = entete(g["theme"], g["domaine"], st, obj, lead_g)
         b += f"""<main><div class="wrap"><h2>{fr("Les questions encore à prendre")}</h2>
 <p>{fr("Une page par question, la réponse en 40 à 50 mots en tête, une source officielle : ce sont les pages que les moteurs citent.")}</p>
@@ -294,6 +310,7 @@ def construire(base_fonts_preuves=FONTS):
 <li>{fr("Une citation rapporte des points quand le moteur donne un lien vers votre site dans sa réponse, écrit votre domaine, ou nomme votre site par le nom déclaré par le groupe.")}</li>
 <li>{fr("Gemini est relevé chaque jour : 1 point par citation. Perplexity est relevé chaque lundi : 7 points par citation. ChatGPT et Claude sont relevés un lundi sur deux : 14 points par citation. Chaque moteur pèse ainsi autant chaque jour, soit 80 points par jour au maximum.")}</li>
 <li>{fr("Seules les citations sur les questions de votre propre panel comptent.")}</li>
+<li>{fr("Chaque ligne du classement indique le nombre de pages indexables du site, relevé chaque matin : pages qui répondent, sans balise noindex, avec une balise canonical vers elles-mêmes. Un site fermé aux moteurs affiche 0 page indexable. Dès que la Search Console est reliée au Radar, la ligne donne aussi les pages réellement indexées par Google.")}</li>
 <li>{fr("Le site du magasin, essaie-moi.fr, est entré en jeu le 29 novembre 2026. Il figure hors concours sur toutes les questions : il sert de niveau à battre et ne prend aucune place au classement. Le premier site qui le dépasse remporte la mission Passer devant essaie-moi.fr.")}</li>
 <li>{fr("Égalité : le site cité sur le plus grand nombre de questions différentes passe devant.")}</li>
 <li>{fr("Collecte vers 5 h, classement publié à 8 h, heure de Paris. Chaque réponse est archivée en texte intégral ; chaque citation donne lieu à une capture.")}</li></ol>
