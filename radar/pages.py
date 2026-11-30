@@ -157,7 +157,8 @@ def indexees_gsc(domaine, urls):
 def main():
     jour = maintenant().date().isoformat()
     tout = json.load(open(FICHIER, encoding="utf-8")) if os.path.exists(FICHIER) else {}
-    if jour in tout and "--force" not in sys.argv:
+    gsc_manquant = bool(os.environ.get("GSC_KEY")) and jour in tout and all(r.get("indexees") is None for r in tout[jour].values())
+    if jour in tout and "--force" not in sys.argv and not gsc_manquant:
         print("Pages déjà relevées aujourd'hui")
         return
     sites = [(g["u"], g["domaine"]) for g in GROUPES]
