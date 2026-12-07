@@ -172,6 +172,11 @@ H = sorted([h for h in S["historique"] if h["date"] <= TODAY.isoformat()], key=l
 CIT = [c for c in S.get("citations", []) if c["date"] <= TODAY.isoformat() and c["groupe"] in EQUIPES]
 NOMS_MOT = {"gemini": "Gemini", "perplexity": "Perplexity", "openai": "ChatGPT", "anthropic": "Claude"}
 
+# garde-fou : le mail part seulement sur le classement du jour, releve complet
+ETAT_J = S.get("etats", {}).get(TODAY.isoformat(), {})
+if not H or H[-1]["date"] != TODAY.isoformat() or not ETAT_J or any(v in ("absent", "plafond") or (isinstance(v, str) and "/" in v and v.split("/")[0] != v.split("/")[1]) for v in ETAT_J.values()):
+    sys.exit(f"ARRET : classement du {TODAY.isoformat()} pas encore publie ou releve incomplet (dernier classement : {H[-1]['date'] if H else 'aucun'}, releve du jour : {ETAT_J or 'aucun'}). Relancer apres la collecte du jour.")
+
 last = H[-1] if H else {"cumul": {}}
 cumul = {u: last["cumul"].get(u, 0) for u in EQUIPES}
 recul_j = 4 if TODAY.weekday() == 0 else 3
@@ -395,6 +400,12 @@ if cumul[ordre[0]] > 0:
     for pos in (1, 0, 2):
         u = ordre[pos]
         hgt, c = [120, 86, 62][pos], [JAUNE, CYAN, MAGENTA][pos]
+        if cumul[u] == 0:
+            cols += (f'<td width="33%" valign="bottom" align="center" style="font-family:{FONT};padding:0 3px;">'
+                     f'<div class="pod" style="font-size:12px;font-weight:bold;color:{BLANC};margin-bottom:2px;">{e(str(pos + 1) + "e place à prendre")}</div>'
+                     f'<div style="font-size:12px;color:{BRUME};margin-bottom:6px;">{e("le premier site cité monte ici")}</div>'
+                     f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" height="{hgt}" {fond(OMBRE)}height:{hgt}px;font-family:{CHOC};font-weight:900;font-size:48px;color:{c};">{pos + 1}</td></tr></table></td>')
+            continue
         cols += (f'<td width="33%" valign="bottom" align="center" style="font-family:{FONT};padding:0 3px;">'
                  f'<div class="pod" style="font-size:12px;font-weight:bold;color:{BLANC};margin-bottom:2px;word-break:break-all;">{e(GRP[u]["domaine"])}</div>'
                  f'<div style="font-size:12px;color:{BRUME};margin-bottom:6px;">{pl(cumul[u], "pt")}</div>'
@@ -529,6 +540,19 @@ parts.append(
     f'<tr><td align="center" {fond(NUIT)}font-family:{FONT};font-size:12px;color:{BRUME};padding:0 20px 30px;line-height:1.6;">'
     f'{e("Badges, citations et questions de chaque site sur")} <a href="{RADAR}" style="color:{CYAN};text-decoration:none;">radar.influa.com</a><br>'
     f'{e("Prochaine édition : " + date_fr(prochaine))}</td></tr>')
+
+# chaque nom de site devient un lien direct vers le site, hors liens existants
+DOMS = sorted({g["domaine"] for g in GRP.values()} | ({BOSS["domaine"]} if BOSS else set()), key=len, reverse=True)
+MOTIF = re.compile(r"(?<![\w./@-])(" + "|".join(re.escape(d) for d in DOMS) + r")(?![\w-])")
+def lier_sites(h):
+    out, i = [], 0
+    for m in re.finditer(r"(<a\b.*?</a>|<title\b.*?</title>|<[^>]+>)", h, re.S | re.I):
+        out.append(MOTIF.sub(lambda x: f'<a href="https://{x.group(1)}/" style="color:inherit;text-decoration:underline;">{x.group(1)}</a>', h[i:m.start()]))
+        out.append(m.group(0))
+        i = m.end()
+    out.append(MOTIF.sub(lambda x: f'<a href="https://{x.group(1)}/" style="color:inherit;text-decoration:underline;">{x.group(1)}</a>', h[i:]))
+    return "".join(out)
+parts = [lier_sites(x) for x in parts]
 
 pre = f"{defi_titre}. J-{jours_fin} avant le classement final."
 if ANNONCE:

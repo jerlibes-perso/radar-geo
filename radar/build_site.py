@@ -96,7 +96,26 @@ footer svg{height:24px;width:auto}
 """
 
 
+def lier_sites(h):
+    """Chaque nom de site du Radar devient un lien direct vers le site, hors liens existants, scripts, styles et SVG."""
+    from .common import GROUPES, REF
+    doms = sorted({g["domaine"] for g in GROUPES} | ({REF["domaine"]} if REF else set()), key=len, reverse=True)
+    motif = re.compile(r"(?<![\w./@-])(" + "|".join(re.escape(d) for d in doms) + r")(?![\w-])")
+    # lien vers la fiche dont le texte est le seul nom du site : le nom mène au site, la fiche reste à côté
+    fiche = re.compile(r"<a ([^>]*href=['\"][^'\"]*groupe/[^'\"]+['\"][^>]*)>(" + "|".join(re.escape(d) for d in doms) + r")</a>")
+    h = fiche.sub(lambda x: f'<a class="site" href="https://{x.group(2)}/" target="_blank" rel="noopener">{x.group(2)}</a> <a class="fiche" {x.group(1)}>fiche</a>', h)
+    bloc = re.compile(r"(<(a|script|style|svg|title|textarea|button)\b.*?</\2>|<[^>]+>)", re.S | re.I)
+    out, i = [], 0
+    for m in bloc.finditer(h):
+        out.append(motif.sub(lambda x: f'<a class="site" href="https://{x.group(1)}/" target="_blank" rel="noopener">{x.group(1)}</a>', h[i:m.start()]))
+        out.append(m.group(0))
+        i = m.end()
+    out.append(motif.sub(lambda x: f'<a class="site" href="https://{x.group(1)}/" target="_blank" rel="noopener">{x.group(1)}</a>', h[i:]))
+    return "".join(out)
+
+
 def page(titre, corps, chemin_racine="", desc="", js=False, url=""):
+    corps = lier_sites(corps)
     desc = desc or "Classement quotidien du Challenge GEO Inseec MSC M1 Marketing Digital et Big Data : " + str(NSITES) + " sites cités ou non par ChatGPT, Claude, Gemini et Perplexity."
     canon = "https://radar.influa.com/" + url
     desc = re.sub(r" ([:;?!])", NB + r"\1", desc)

@@ -7,7 +7,9 @@ GIDX = {g["u"]: g for g in GROUPES}
 MNOM = {m["id"]: m["nom"] for m in CFG["moteurs"]}
 JOURS_FR = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 
-CSS_JEU = """
+CSS_JEU = """a.site{color:inherit;text-decoration:underline;text-decoration-color:var(--cyan);text-decoration-thickness:2px;text-underline-offset:3px}a.site:hover{color:var(--cyan)}a.fiche{font-size:12px;color:var(--brume);margin-left:4px}
+.lane .lk,.step .go{text-decoration:underline}
+
 .score{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end;margin-top:22px}
 .score .cl{font-family:var(--choc);font-weight:900;letter-spacing:4px;text-transform:uppercase;color:var(--cyan);font-size:16px}
 .score .compte{font-family:var(--choc);font-weight:900;color:var(--jaune);font-size:clamp(76px,13vw,168px);line-height:.92;text-shadow:5px 5px 0 var(--magenta);font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -146,6 +148,26 @@ def pl(n, mot):
 NIVEAUX = [(75, 5, "Autorité"), (30, 4, "Référence"), (10, 3, "Cité"), (1, 2, "Repéré"), (0, 1, "Éclaireur")]
 
 
+def heure_pub(jour_iso, now):
+    """Heure réelle de mise en ligne du classement du jour, notée au premier passage, jamais avant l'heure officielle."""
+    import json, os
+    from .common import DATA
+    f = os.path.join(DATA, "heures.json")
+    try:
+        hs = json.load(open(f, encoding="utf-8"))
+    except Exception:
+        hs = {}
+    if jour_iso not in hs:
+        if now.date().isoformat() == jour_iso:
+            off = now.replace(hour=CFG["heure_publication"], minute=0, second=0, microsecond=0)
+            t = max(now, off)
+            hs[jour_iso] = f"{t.hour} h {t.minute:02d}" if t.minute else f"{t.hour} h"
+        else:
+            hs[jour_iso] = f"{CFG['heure_publication']} h"
+        json.dump(hs, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+    return hs[jour_iso]
+
+
 def niveau(pts):
     for seuil, n, nom in NIVEAUX:
         if pts >= seuil:
@@ -227,7 +249,7 @@ def vitrine(s, hist, us, ordre, jour, now):
 <div class="fact"><div class="v"><span data-n="{len(s['citations'])}">{len(s['citations'])}</span></div><div class="l">{e("citations depuis le " + date_fr(CFG['debut']))}</div></div>
 </div>"""
     corps = entete("Challenge GEO Inseec MSC M1 Marketing Digital et Big Data", titre, f"{NSITES} sites face à 4 IA. Nouveau classement chaque matin à 8 h.",
-                   f"Classement arrêté au {date_fr(jour)} à {CFG['heure_publication']} h. Fin du challenge le {date_fr(CFG['fin'])} à 23 h 59.",
+                   f"Classement du {date_fr(jour)}, publié à {heure_pub(h['date'], now)}. Fin du challenge le {date_fr(CFG['fin'])} à 23 h 59.",
                    f'<div class="score">{compte}{facts}</div>')
 
     if annonce:
@@ -283,9 +305,9 @@ def vitrine(s, hist, us, ordre, jour, now):
         u = ordre[pos]
         g = GIDX[u]
         if h["cumul"][u] > 0:
-            corps += f"""<a class="step {cls}" href="groupe/{u}.html"><span class="r" aria-hidden="true">{h['rang'][u]}</span>
+            corps += f"""<div class="step {cls}"><span class="r" aria-hidden="true">{h['rang'][u]}</span>
 <span class="d">{e(g['domaine'])}</span><span class="t">{e(g['theme'])}</span><span class="pts"><span data-n="{h['cumul'][u]}">{h['cumul'][u]}</span>{NB}<small style="font-size:18px">pts</small></span>
-<span class="ev">{mouvement(h['evolution'][u])}</span><span class="go">{e("Voir la fiche")}</span></a>"""
+<span class="ev">{mouvement(h['evolution'][u])}</span><a class="go" href="groupe/{u}.html">{e("Voir la fiche")}</a></div>"""
         else:
             corps += f"""<div class="step {cls} vide"><span class="r" aria-hidden="true">{pos + 1}</span><span class="d">{e(str(pos + 1) + ('re' if pos == 0 else 'e') + ' place : à prendre')}</span>
 <span class="t">{e("Le premier site cité monte ici")}</span></div>"""
@@ -316,12 +338,12 @@ def vitrine(s, hist, us, ordre, jour, now):
         prev = h["rang"][u] + h["evolution"][u]
         vals = [x["points"][u] for x in hist[-14:]]
         n, nom = niveau(h["cumul"][u])
-        corps += f"""<a class="lane" href="groupe/{u}.html" data-prev="{min(max(prev, 1), NSITES)}" data-now="{i + 1}">
+        corps += f"""<div class="lane" data-prev="{min(max(prev, 1), NSITES)}" data-now="{i + 1}">
 <span class="rk">{h['rang'][u]}</span>
 <span class="nm"><b>{e(g['domaine'])}</b><span>{e(g['theme'])}</span>{ix_html(u)}</span>
 <span class="nvw"><span class="niv"><img loading="lazy" decoding="async" src="kit/rang-{n}-80.png" alt="{e('Niveau ' + str(n) + ', ' + nom)}" width="40" height="40"><span><span class="nn">{e('Niveau ' + str(n) + ' ' + nom)}</span><br>{jauge(n)}</span></span><span class="gap">{e(gp)}</span></span>
 <span class="pt"><b data-n="{h['cumul'][u]}">{h['cumul'][u]}</b><span class="td"{' style="color:#B9AED6"' if not h['points'][u] else ''}>+{h['points'][u]} {e("ce matin")}</span></span>
-<span class="mvw"><span class="sp">{sparkline(vals, '#FFD23F' if i == 0 else '#17E3FF')}</span>{mouvement(h['evolution'][u])}<span class="lk">{e("Voir la fiche")}</span></span></a>"""
+<span class="mvw"><span class="sp">{sparkline(vals, '#FFD23F' if i == 0 else '#17E3FF')}</span>{mouvement(h['evolution'][u])}<a class="lk" href="groupe/{u}.html">{e("Voir la fiche")}</a></span></div>"""
     corps += f"""</div><aside><picture><source srcset="kit/carte.webp" type="image/webp"><img loading="lazy" decoding="async" src="kit/carte.png" alt="{e('Carte de la Gironde, avec une loupe sur Bordeaux Lac : lac de Bordeaux, rocade et Garonne')}" width="600" height="600"></picture><p>{e("La Gironde, Bordeaux Lac en focus : le quartier du magasin Atol Mon Opticien Bordeaux Lac, client commun des " + str(NSITES) + " sites. Sources : IGN BD CARTO et BD TOPO.")}</p></aside></div>"""
     corps += f'<p class="muted" style="margin-top:10px">{e("Égalité de points : le site cité sur le plus de questions différentes passe devant. La courbe de chaque ligne montre les points gagnés sur les 14 derniers jours.")}</p>'
     corps += f'<p class="cta"><a class="bouton" href="regles.html">{e("Voir les règles du jeu")}</a></p>'
