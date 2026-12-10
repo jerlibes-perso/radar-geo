@@ -15,15 +15,23 @@ UA = {"User-Agent": "RadarGEOInflua/1.0 (+https://radar.influa.com/)"}
 FICHIER = os.path.join(DATA, "pages.json")
 
 
-def get(url, limit=600000):
-    try:
-        req = urllib.request.Request(url, headers=UA)
-        with urllib.request.urlopen(req, timeout=25) as r:
-            return r.status, r.geturl(), dict(r.headers), r.read(limit).decode("utf-8", "replace")
-    except urllib.error.HTTPError as ex:
-        return ex.code, url, {}, ""
-    except Exception:
-        return None, url, {}, ""
+def get(url, limit=600000, essais=3):
+    """Lecture d'une adresse, avec nouvel essai sur erreur réseau, 429 ou 5xx."""
+    import time
+    res = (None, url, {}, "")
+    for i in range(essais):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.status, r.geturl(), dict(r.headers), r.read(limit).decode("utf-8", "replace")
+        except urllib.error.HTTPError as ex:
+            res = (ex.code, url, {}, "")
+            if ex.code != 429 and ex.code < 500:
+                return res
+        except Exception:
+            res = (None, url, {}, "")
+        time.sleep(5 * (i + 1))
+    return res
 
 
 def norm(u):
@@ -219,10 +227,16 @@ def main():
     sites = [(g["u"], g["domaine"]) for g in GROUPES]
     if REF:
         sites.append((REF["u"], REF["domaine"]))
+    veille = tout[max(tout)] if tout else {}
     res = {}
     for u, d in sites:
         r = releve(d)
         r["indexees"] = indexees_gsc(d, r.pop("_urls", []))
+        p = veille.get(u) or {}
+        # Plan du site illisible ce matin alors qu'il était lu la veille : relevé incomplet,
+        # les chiffres de la veille sont repris pour ne pas afficher une chute fictive.
+        if r["joignable"] and not r["site_ferme"] and r["source"] == "accueil" and p.get("source") in ("sitemap", "wordpress") and p.get("indexables", 0) > 1:
+            r = dict(p, incomplet=True)
         res[u] = r
         print(d, r)
     tout[jour] = res

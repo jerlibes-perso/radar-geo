@@ -119,4 +119,6 @@ def libelle_pages(r):
     t = f"{n}{NB}page{'s' if n > 1 else ''} indexable{'s' if n > 1 else ''}"
     if r.get("indexees") is not None:
         t = f"{r['indexees']}{NB}indexée{'s' if r['indexees'] > 1 else ''} par Google sur {n}"
+    if r.get("incomplet"):
+        t += " (relevé de la veille)"
     return t, ""
