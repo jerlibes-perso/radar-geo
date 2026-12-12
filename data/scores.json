@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-11T10:57+01:00",
+ "calcule_le": "2026-12-12T04:58+01:00",
  "debut": "2026-11-24",
  "fin": "2027-06-01",
  "historique": [
@@ -607,6 +607,41 @@
     "soins": 0,
     "lentilles": 0,
     "soleil": 5
+   },
+   "cumul": {
+    "sport": 57,
+    "enfants": 3,
+    "style": 35,
+    "soins": 0,
+    "lentilles": 0,
+    "soleil": 12
+   },
+   "rang": {
+    "sport": 1,
+    "style": 2,
+    "soleil": 3,
+    "enfants": 4,
+    "lentilles": 5,
+    "soins": 5
+   },
+   "evolution": {
+    "sport": 0,
+    "enfants": 0,
+    "style": 0,
+    "soins": 0,
+    "lentilles": 0,
+    "soleil": 0
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "points": {
+    "sport": 0,
+    "enfants": 0,
+    "style": 0,
+    "soins": 0,
+    "lentilles": 0,
+    "soleil": 0
    },
    "cumul": {
     "sport": 57,
@@ -4730,7 +4765,7 @@
   "pages": 151,
   "questions_frequentes": 1881,
   "cumul": 97,
-  "points": 2,
+  "points": 0,
   "questions": [
    "enfants-12",
    "enfants-13",
@@ -4866,6 +4901,11 @@
    {
     "date": "2026-12-11",
     "points": 2,
+    "cumul": 97
+   },
+   {
+    "date": "2026-12-12",
+    "points": 0,
     "cumul": 97
    }
   ],
