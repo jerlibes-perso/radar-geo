@@ -25,9 +25,14 @@ def noter_depense(mois, mid, eur):
 def relever(m, jour, force=False):
     mid = m["id"]
     sortie = os.path.join(DATA, "reponses", jour.isoformat(), f"{mid}.json")
+    anciens = {}
     if os.path.exists(sortie) and not force:
-        print(f"{mid} : déjà relevé le {jour}")
-        return
+        anciens = {r["qid"]: r for r in charger(sortie, []) if not r.get("erreur")}
+        total = sum(len(g["questions"]) for g in GROUPES)
+        if len(anciens) >= total:
+            print(f"{mid} : déjà relevé le {jour}")
+            return
+        print(f"{mid} : {total - len(anciens)} questions en erreur le {jour}, nouvel essai sur celles-ci")
     if not (os.environ.get(CLES[mid]) or (mid == "mistral" and os.environ.get("MISTRAL_KEY"))):
         print(f"{mid} : clé {CLES[mid]} absente, moteur ignoré")
         sauver(sortie.replace(".json", ".absent.json"), {"raison": "clé absente"})
@@ -45,6 +50,9 @@ def relever(m, jour, force=False):
     recs = []
     for g in GROUPES:
         for q in g["questions"]:
+            if q["id"] in anciens:
+                recs.append(anciens[q["id"]])
+                continue
             r = {"qid": q["id"], "groupe": g["u"], "question": q["texte"], "type": q["type"], "moteur": mid}
             t0 = maintenant()
             try:
@@ -56,7 +64,7 @@ def relever(m, jour, force=False):
             time.sleep(1.2 if mid == "mistral" else 0.3)
     sauver(sortie, recs)
     ok = sum(1 for r in recs if not r.get("erreur"))
-    noter_depense(mois, mid, unit * ok)
+    noter_depense(mois, mid, unit * (ok - len(anciens)))
     print(f"{mid} : {ok} réponses sur {len(recs)}")
 
 
