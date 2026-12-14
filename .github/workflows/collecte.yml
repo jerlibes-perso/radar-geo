@@ -24,6 +24,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Collecte
+        id: collecte
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -38,17 +39,20 @@ jobs:
             python -m radar.collect --apres 5
           fi
       - name: Pages indexables
+        if: steps.collecte.outputs.attente != '1'
         env:
           GSC_KEY: ${{ secrets.GSC_KEY }}
         run: |
           if [ -n "$GSC_KEY" ]; then pip install google-auth requests; fi
           python -m radar.pages || echo "Relevé des pages en échec, classement maintenu"
       - name: Classement, pages et captures
+        if: steps.collecte.outputs.attente != '1'
         run: |
           pip install playwright==1.48.0
           python -m playwright install --with-deps chromium
           python -m radar.build_site
       - name: Archive et publication
+        if: steps.collecte.outputs.attente != '1'
         run: |
           git config user.name "Radar GEO Influa"
           git config user.email "radar@users.noreply.github.com"

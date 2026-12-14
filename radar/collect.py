@@ -70,6 +70,10 @@ def main():
     now = maintenant()
     if a.apres is not None and now.hour < a.apres:
         print(f"Heure locale {now.hour} h : collecte à partir de {a.apres} h, rien à faire")
+        sortie = os.environ.get("GITHUB_OUTPUT")
+        if sortie:
+            with open(sortie, "a") as f:
+                f.write("attente=1\n")
         return
     jour = dt.date.fromisoformat(a.date) if a.date else now.date()
     fin = dt.date.fromisoformat(CFG["fin"])

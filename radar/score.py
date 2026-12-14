@@ -36,6 +36,10 @@ def calculer(jusqu_au=None):
             etats.setdefault(jour, {})[mid] = f"{ok}/{len(recs)}"
             recs_par_jour.setdefault(jour, []).extend(recs)
 
+    # L'historique s'arrête au dernier jour relevé : un jour sans relevé n'entre pas au classement.
+    if etats:
+        fin = min(fin, dt.date.fromisoformat(max(etats)))
+
     us = [g["u"] for g in GROUPES]
     cumul = {u: 0 for u in us}
     questions = {u: set() for u in us}
