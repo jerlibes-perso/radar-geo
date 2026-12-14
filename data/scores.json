@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-14T10:56+01:00",
+ "calcule_le": "2026-12-14T11:19+01:00",
  "debut": "2026-11-24",
  "fin": "2027-06-01",
  "historique": [
@@ -706,36 +706,36 @@
   {
    "date": "2026-12-14",
    "points": {
-    "sport": 4,
+    "sport": 256,
     "enfants": 18,
     "style": 14,
     "soins": 0,
     "lentilles": 0,
-    "soleil": 3
+    "soleil": 31
    },
    "cumul": {
-    "sport": 68,
+    "sport": 320,
     "enfants": 31,
     "style": 61,
     "soins": 0,
     "lentilles": 0,
-    "soleil": 24
+    "soleil": 52
    },
    "rang": {
     "sport": 1,
     "style": 2,
-    "enfants": 3,
-    "soleil": 4,
+    "soleil": 3,
+    "enfants": 4,
     "lentilles": 5,
     "soins": 5
    },
    "evolution": {
     "sport": 0,
-    "enfants": 1,
+    "enfants": 0,
     "style": 0,
     "soins": 0,
     "lentilles": 0,
-    "soleil": -1
+    "soleil": 0
    }
   }
  ],
@@ -3126,6 +3126,478 @@
   },
   {
    "date": "2026-12-14",
+   "heure": "2026-12-14T11:04:35+01:00",
+   "groupe": "sport",
+   "qid": "sport-01",
+   "question": "Peut-on faire du sport avec des lunettes de vue ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/sport-avec-lunettes-de-vue/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/sport-avec-lunettes-de-vue/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/sport-avec-lunettes-de-vue/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-01-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:04:43+01:00",
+   "groupe": "sport",
+   "qid": "sport-02",
+   "question": "Quelles lunettes de sport choisir quand on est myope ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-sport-myope/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-sport-myope/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-02-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:04:52+01:00",
+   "groupe": "sport",
+   "qid": "sport-03",
+   "question": "Lentilles ou lunettes pour faire du sport ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lentilles-ou-lunettes-sport/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-03-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:05:00+01:00",
+   "groupe": "sport",
+   "qid": "sport-04",
+   "question": "Comment choisir un masque de natation à la vue ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/choisir-masque-natation-vue/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/choisir-masque-natation-vue/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/choisir-masque-natation-vue/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-04-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:05:24+01:00",
+   "groupe": "sport",
+   "qid": "sport-07",
+   "question": "Comment éviter la buée sur les lunettes de sport ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/eviter-buee-lunettes-sport/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-07-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:05:31+01:00",
+   "groupe": "sport",
+   "qid": "sport-08",
+   "question": "Que faire en cas de choc à l'oeil pendant un match ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/choc-oeil-match-que-faire/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/choc-oeil-match-que-faire/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/choc-oeil-match-que-faire/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-08-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:05:39+01:00",
+   "groupe": "sport",
+   "qid": "sport-09",
+   "question": "La vision influence-t-elle les performances sportives ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/vision-performances-sportives/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-09-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:05:46+01:00",
+   "groupe": "sport",
+   "qid": "sport-10",
+   "question": "Faut-il un examen de vue avant de reprendre le sport ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/examen-vue-reprise-sport/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/examen-vue-reprise-sport/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-10-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:05:52+01:00",
+   "groupe": "sport",
+   "qid": "sport-11",
+   "question": "Quel opticien à Bordeaux pour des lunettes de sport à la vue ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lunettes-sport-vue/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lunettes-sport-vue/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lunettes-sport-vue/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-11-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:05:59+01:00",
+   "groupe": "sport",
+   "qid": "sport-12",
+   "question": "Où acheter des lunettes de vélo à la vue à Bordeaux ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-velo-vue-bordeaux/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-et-masques-de-sport/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lunettes-sport-vue/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-velo-vue-bordeaux/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-12-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:06:06+01:00",
+   "groupe": "sport",
+   "qid": "sport-13",
+   "question": "Où trouver un masque de natation à la vue à Bordeaux Lac ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/masque-natation-vue-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/masque-natation-vue-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/masque-natation-vue-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/masque-natation-vue-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/ordonnance-masque-natation-vue-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/ordonnance-masque-natation-vue-bordeaux-lac/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-13-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:06:13+01:00",
+   "groupe": "sport",
+   "qid": "sport-14",
+   "question": "Quel prix pour des lunettes de sport correctrices chez un opticien à Bordeaux ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/reponses-rapides-vue-et-sport/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/prix-lunettes-sport-correctrices-bordeaux/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-protection-sport-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-protection-sport-bordeaux-lac/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-14-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:06:19+01:00",
+   "groupe": "sport",
+   "qid": "sport-15",
+   "question": "Où faire adapter des lunettes de ski à ma vue à Bordeaux ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-ski-vue-bordeaux/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-ski-vue-bordeaux/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-ski-vue-bordeaux/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/proteger-yeux-ski/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lunettes-sport-vue/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-15-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:06:25+01:00",
+   "groupe": "sport",
+   "qid": "sport-16",
+   "question": "Quel opticien près du Lac de Bordeaux pour des lunettes de padel ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-padel-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-protection-sport-bordeaux-lac/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-16-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:06:30+01:00",
+   "groupe": "sport",
+   "qid": "sport-17",
+   "question": "Où essayer des lunettes de running à Bordeaux Nord ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-running-bordeaux-nord/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-running-bordeaux-nord/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-running-bordeaux-nord/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-running-bordeaux-nord/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-17-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:06:36+01:00",
+   "groupe": "sport",
+   "qid": "sport-18",
+   "question": "Quel magasin d'optique à Bordeaux vend des lunettes de sport pour enfant ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lunettes-sport-enfant-bordeaux/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-18-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:06:43+01:00",
+   "groupe": "sport",
+   "qid": "sport-19",
+   "question": "Où acheter des lentilles pour le sport à Bordeaux sans rendez-vous ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lentilles-sport-bordeaux-sans-rendez-vous/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lentilles-sport-bordeaux-sans-rendez-vous/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/lentilles-sport-bordeaux-sans-rendez-vous/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-19-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:06:51+01:00",
+   "groupe": "sport",
+   "qid": "sport-20",
+   "question": "Quel opticien ouvert le samedi à Bordeaux Lac pour des lunettes de sport ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lac/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lunettes-sport-vue/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lunettes-sport-vue/"
+    },
+    {
+     "type": "lien",
+     "valeur": "https://yeuxdusport.fr/opticien-bordeaux-lac/"
+    }
+   ],
+   "image": "preuves/2026-12-14/sport-20-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:18:00+01:00",
+   "groupe": "soleil",
+   "qid": "soleil-13",
+   "question": "Où trouver des lunettes de soleil polarisantes à Bordeaux Lac ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxausoleil.fr/magasin-bordeaux-lac/"
+    }
+   ],
+   "image": "preuves/2026-12-14/soleil-13-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "2026-12-14T11:18:12+01:00",
+   "groupe": "soleil",
+   "qid": "soleil-15",
+   "question": "Où acheter des lunettes de soleil pour enfant à Bordeaux ?",
+   "moteur": "anthropic",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://yeuxausoleil.fr/magasin-bordeaux-lac/lunettes-de-soleil-enfant-bordeaux/"
+    }
+   ],
+   "image": "preuves/2026-12-14/soleil-15-anthropic.png"
+  },
+  {
+   "date": "2026-12-14",
    "heure": "2026-12-14T10:49:45+01:00",
    "groupe": "sport",
    "qid": "sport-10",
@@ -3632,20 +4104,26 @@
    "gemini": "120/120"
   },
   "2026-12-14": {
-   "anthropic": "0/120",
+   "anthropic": "120/120",
    "gemini": "120/120",
    "perplexity": "120/120"
   }
  },
  "questions": {
   "sport": [
+   "sport-01",
    "sport-02",
+   "sport-03",
+   "sport-04",
    "sport-05",
    "sport-06",
+   "sport-07",
    "sport-08",
+   "sport-09",
    "sport-10",
    "sport-11",
    "sport-12",
+   "sport-13",
    "sport-14",
    "sport-15",
    "sport-16",
@@ -3687,6 +4165,7 @@
   "soleil": [
    "soleil-06",
    "soleil-12",
+   "soleil-13",
    "soleil-15",
    "soleil-16",
    "soleil-17",
@@ -3696,6 +4175,7 @@
  },
  "moteurs": {
   "sport": [
+   "anthropic",
    "gemini"
   ],
   "enfants": [
@@ -3709,6 +4189,7 @@
   "soins": [],
   "lentilles": [],
   "soleil": [
+   "anthropic",
    "gemini"
   ]
  },
@@ -3772,8 +4253,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -3790,8 +4271,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -3808,8 +4289,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -3826,8 +4307,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -3844,7 +4325,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -3862,7 +4343,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -3880,8 +4361,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -3898,8 +4379,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -3916,8 +4397,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -3934,8 +4415,8 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -3952,8 +4433,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -3970,8 +4451,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -3988,8 +4469,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -4006,8 +4487,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -4024,8 +4505,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -4042,8 +4523,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -4060,8 +4541,8 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -4078,8 +4559,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -4096,8 +4577,8 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -4114,8 +4595,8 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -4134,7 +4615,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4152,7 +4633,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4170,7 +4651,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4188,7 +4669,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4206,7 +4687,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4224,7 +4705,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4242,7 +4723,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4260,7 +4741,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4278,7 +4759,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4296,7 +4777,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4314,7 +4795,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4332,7 +4813,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4350,7 +4831,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4368,7 +4849,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4386,7 +4867,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4404,7 +4885,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4422,7 +4903,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4440,7 +4921,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4458,7 +4939,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4476,7 +4957,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4496,7 +4977,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4514,7 +4995,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4532,7 +5013,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4550,7 +5031,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4568,7 +5049,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4586,7 +5067,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4604,7 +5085,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4622,7 +5103,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4640,7 +5121,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4658,7 +5139,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4676,7 +5157,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4694,7 +5175,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4712,7 +5193,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4730,7 +5211,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4748,7 +5229,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4766,7 +5247,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4784,7 +5265,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4802,7 +5283,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4820,7 +5301,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4838,7 +5319,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4858,7 +5339,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4876,7 +5357,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4894,7 +5375,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4912,7 +5393,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4930,7 +5411,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4948,7 +5429,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4966,7 +5447,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -4984,7 +5465,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5002,7 +5483,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5020,7 +5501,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5038,7 +5519,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5056,7 +5537,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5074,7 +5555,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5092,7 +5573,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5110,7 +5591,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5128,7 +5609,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5146,7 +5627,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5164,7 +5645,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5182,7 +5663,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5200,7 +5681,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5220,7 +5701,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5238,7 +5719,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5256,7 +5737,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5274,7 +5755,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5292,7 +5773,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5310,7 +5791,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5328,7 +5809,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5346,7 +5827,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5364,7 +5845,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5382,7 +5863,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5400,7 +5881,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5418,7 +5899,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5436,7 +5917,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5454,7 +5935,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5472,7 +5953,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5490,7 +5971,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5508,7 +5989,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5526,7 +6007,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5544,7 +6025,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5562,7 +6043,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5582,7 +6063,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5600,7 +6081,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5618,7 +6099,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5636,7 +6117,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5654,7 +6135,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5672,7 +6153,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5690,7 +6171,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5708,7 +6189,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5726,7 +6207,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5744,7 +6225,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5762,7 +6243,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5780,7 +6261,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5798,8 +6279,8 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -5816,7 +6297,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5834,8 +6315,8 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
-     "cite": false
+     "date": "2026-12-14",
+     "cite": true
     },
     "perplexity": {
      "date": "2026-12-14",
@@ -5852,7 +6333,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5870,7 +6351,7 @@
      "cite": true
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5888,7 +6369,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5906,7 +6387,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
@@ -5924,7 +6405,7 @@
      "cite": false
     },
     "anthropic": {
-     "date": "2026-11-30",
+     "date": "2026-12-14",
      "cite": false
     },
     "perplexity": {
