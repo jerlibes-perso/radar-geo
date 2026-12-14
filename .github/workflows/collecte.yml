@@ -1,5 +1,5 @@
 name: Collecte quotidienne
-# Passage chaque heure : la collecte du jour part au premier passage après 5 h (heure de Paris), puis chaque moteur déjà relevé est ignoré.
+# Passage chaque heure : la collecte du jour part au premier passage de la journée (heure de Paris), puis chaque moteur déjà relevé est ignoré et chaque question en erreur est reposée.
 on:
   schedule:
     - cron: "7 * * * *"
@@ -33,11 +33,7 @@ jobs:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           MISTRAL_KEY: ${{ secrets.MISTRAL_KEY }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            python -m radar.collect
-          else
-            python -m radar.collect --apres 5
-          fi
+          python -m radar.collect
       - name: Pages indexables
         if: steps.collecte.outputs.attente != '1'
         env:
