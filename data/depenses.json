@@ -6,7 +6,8 @@
  },
  "2026-12": {
   "gemini": 0.0,
-  "perplexity": 0.72,
-  "openai": 1.44
+  "perplexity": 1.44,
+  "openai": 1.44,
+  "anthropic": 0.0
  }
 }
