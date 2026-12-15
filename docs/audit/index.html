@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit des 6 sites</title>
+<meta name="description" content="Audit technique des 6 sites du Challenge GEO Inseec : indexation, GEO, mesure et visibilité, points forts et axes de progrès par site.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../kit/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../kit/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../kit/favicon-180.png">
+<style>
+:root{
+  --nuit:#0B0618;--panneau:#160C2E;--panneau2:#21123F;--ombre:#3A2A5E;
+  --magenta:#FF2E88;--orange:#FF7A00;--jaune:#FFD23F;--cyan:#17E3FF;
+  --blanc:#FFFFFF;--brume:#B9AED6;--ligne:#2E1C50;
+  --choc:Impact,"HelveticaNeue-CondensedBlack","Arial Narrow Bold","Arial Black",sans-serif;
+  --texte:Helvetica,Arial,sans-serif;
+  --couchant:linear-gradient(180deg,#140726 0%,#3A0F5C 38%,#B0197A 72%,#FF5A3C 100%);
+}
+*{box-sizing:border-box} html,body{margin:0}
+body{background:var(--nuit);color:var(--blanc);font-family:var(--texte);line-height:1.5}
+.wrap{max-width:1040px;margin:0 auto;padding:0 0 60px}
+.ouverture{background:var(--couchant);padding:34px 26px 30px}
+.hud{font-family:var(--choc);font-weight:900;font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--cyan);margin:0 0 10px}
+h1{font-family:var(--choc);font-weight:900;text-transform:uppercase;line-height:1.02;font-size:clamp(30px,5.5vw,50px);margin:0 0 12px}
+.chapo{color:#F4ECFF;max-width:70ch;margin:0;font-size:16px}
+.in{padding:26px}
+h2{font-family:var(--choc);font-weight:900;text-transform:uppercase;letter-spacing:1px;font-size:22px;margin:34px 0 14px;color:var(--jaune)}
+.rappel{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.rappel div{background:rgba(11,6,24,.5);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:10px 14px;font-size:13px}
+.rappel b{color:var(--cyan)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+thead th{font-family:var(--choc);font-weight:900;text-transform:uppercase;letter-spacing:.5px;font-size:11px;color:var(--brume);text-align:left;padding:8px 8px;border-bottom:1px solid var(--ligne)}
+tbody td{padding:11px 8px;border-bottom:1px solid var(--ligne);vertical-align:middle}
+td.r{width:40px} td.c{text-align:center;white-space:nowrap;color:var(--brume)}
+.nm a{color:var(--blanc);text-decoration:underline;text-decoration-color:var(--cyan);font-weight:700}
+.nm .th{display:block;color:var(--brume);font-size:11px}
+.pt{font-family:var(--choc);font-weight:900;font-size:22px;color:var(--jaune);text-align:center}
+.rg{font-family:var(--choc);font-weight:900;color:var(--nuit);width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:16px;background:var(--brume)}
+.rg1{background:var(--jaune)}.rg2{background:var(--cyan)}.rg3{background:var(--magenta);color:var(--blanc)}.rg4{background:var(--ombre);color:var(--blanc)}.rg5{background:var(--ombre);color:var(--blanc)}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.pill.good{background:rgba(23,227,255,.16);color:var(--cyan)}
+.pill.warn{background:rgba(255,210,63,.16);color:var(--jaune)}
+.pill.bad{background:rgba(255,46,136,.18);color:var(--magenta)}
+.tbl-wrap{overflow-x:auto}
+.transv{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:720px){.transv{grid-template-columns:1fr 1fr}}
+.bloc{background:var(--panneau);border:1px solid var(--ligne);border-radius:12px;padding:18px 20px}
+.bloc p.lbl,.col p.lbl{font-family:var(--choc);font-weight:900;text-transform:uppercase;letter-spacing:1px;font-size:13px;margin:0 0 10px}
+.bloc.pos p.lbl{color:var(--cyan)} .bloc.neg p.lbl{color:var(--magenta)}
+.bloc ul,.col ul{margin:0;padding-left:18px} .bloc li,.col li{margin:0 0 8px;color:var(--brume);font-size:14px}
+.fiche{background:var(--panneau);border:1px solid var(--ligne);border-radius:12px;padding:18px 20px;margin:0 0 14px}
+.fh{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--ligne);padding-bottom:12px;margin-bottom:14px}
+.fht{flex:1} .fht h3{margin:0;font-size:18px} .fht a{color:var(--cyan);font-size:13px;text-decoration:none} .fht .th{display:block;color:var(--brume);font-size:12px}
+.fpts{font-size:12px;color:var(--brume);text-align:right} .fpts b{display:block;font-family:var(--choc);font-weight:900;font-size:28px;color:var(--jaune)}
+.cols{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:680px){.cols{grid-template-columns:1fr 1fr}}
+.col.forts p.lbl{color:var(--cyan)} .col.axes p.lbl{color:var(--magenta)}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:12px 26px;background:var(--nuit);border-bottom:1px solid var(--ligne)}
+.topbar .marque{font-family:var(--choc);font-weight:900;letter-spacing:2px;font-size:14px;color:var(--blanc)}
+.topbar a{font-family:var(--choc);font-weight:900;letter-spacing:1px;font-size:12px;text-transform:uppercase;color:var(--cyan);text-decoration:none}
+figure.preuve{margin:14px 0 0;background:var(--nuit);border:1px solid var(--ligne);border-radius:10px;overflow:hidden}
+figure.preuve img{display:block;width:100%;height:auto}
+figure.preuve figcaption{font-size:12.5px;color:var(--brume);padding:9px 14px;border-top:1px solid var(--ligne)}
+figure.grande{margin:14px 0 0}
+figure.grande img{display:block;width:100%;height:auto;border:1px solid var(--ligne);border-radius:10px}
+figure.grande figcaption{font-size:12.5px;color:var(--brume);margin-top:8px}
+footer{color:var(--brume);font-size:13px;padding:22px 26px 0;border-top:1px solid var(--ligne);margin-top:30px}
+</style></head><body><div class="wrap">
+
+<div class="topbar"><span class="marque">Radar GEO Influa</span><a href="../">Retour au classement</a></div>
+
+<div class="ouverture">
+  <p class="hud">Challenge GEO Inseec, audit technique</p>
+  <h1>Audit technique des 6 sites</h1>
+  <p class="chapo">État des 6 sites du challenge au regard de l'objectif : être cité par les moteurs conversationnels. Indexation, structure GEO, données structurées, mesure et visibilité, avec les points forts et les axes de progrès de chaque groupe.</p>
+  <div class="rappel">
+    <div>Barème : <b>1 citation = 1 point</b>, par question, par moteur, chaque jour</div>
+    <div>Classement au <b>14 décembre 2026</b></div>
+    <div>Relevé technique du <b>15 décembre 2026</b></div>
+  </div>
+</div>
+
+<div class="in">
+
+<h2>Synthèse comparative</h2>
+<div class="tbl-wrap"><table>
+<thead><tr>
+<th>Rang</th><th>Site</th><th>Points</th><th>Indexation</th><th>Vues Google</th><th>Title</th><th>Meta</th><th>Schema GEO</th><th>Mesure</th>
+</tr></thead>
+<tbody><tr>
+      <td class="r"><span class="rg rg1">1</span></td>
+      <td class="nm"><a href="https://yeuxdusport.fr/" target="_blank" rel="noopener">yeuxdusport.fr</a><span class="th">Vision et sport</span></td>
+      <td class="pt">320</td>
+      <td><span class="pill good">Indexé</span></td>
+      <td class="c">72 / 72</td>
+      <td><span class="pill good">OK</span></td>
+      <td><span class="pill good">OK</span></td>
+      <td><span class="pill warn">FAQ</span></td>
+      <td><span class="pill warn">À installer</span></td>
+    </tr><tr>
+      <td class="r"><span class="rg rg2">2</span></td>
+      <td class="nm"><a href="https://styleetlunettes.fr/" target="_blank" rel="noopener">styleetlunettes.fr</a><span class="th">Mode et choix des montures</span></td>
+      <td class="pt">61</td>
+      <td><span class="pill good">Indexé</span></td>
+      <td class="c">110 / 114</td>
+      <td><span class="pill warn">Trop long</span></td>
+      <td><span class="pill good">OK</span></td>
+      <td><span class="pill good">Riche</span></td>
+      <td><span class="pill warn">À installer</span></td>
+    </tr><tr>
+      <td class="r"><span class="rg rg3">3</span></td>
+      <td class="nm"><a href="https://yeuxausoleil.fr/" target="_blank" rel="noopener">yeuxausoleil.fr</a><span class="th">Protection solaire des yeux</span></td>
+      <td class="pt">52</td>
+      <td><span class="pill good">Indexé</span></td>
+      <td class="c">25 / 25</td>
+      <td><span class="pill good">OK</span></td>
+      <td><span class="pill good">OK</span></td>
+      <td><span class="pill warn">FAQ</span></td>
+      <td><span class="pill warn">À installer</span></td>
+    </tr><tr>
+      <td class="r"><span class="rg rg4">4</span></td>
+      <td class="nm"><a href="https://lesyeuxdesenfants.fr/" target="_blank" rel="noopener">lesyeuxdesenfants.fr</a><span class="th">La vue des enfants</span></td>
+      <td class="pt">31</td>
+      <td><span class="pill good">Indexé</span></td>
+      <td class="c">7 / 41</td>
+      <td><span class="pill good">OK</span></td>
+      <td><span class="pill warn">Courte</span></td>
+      <td><span class="pill warn">FAQ</span></td>
+      <td><span class="pill warn">À installer</span></td>
+    </tr><tr>
+      <td class="r"><span class="rg rg5">5</span></td>
+      <td class="nm"><a href="https://guidelentilles.fr/" target="_blank" rel="noopener">guidelentilles.fr</a><span class="th">Les lentilles de contact</span></td>
+      <td class="pt">0</td>
+      <td><span class="pill warn">Indexation faible</span></td>
+      <td class="c">0 / 12</td>
+      <td><span class="pill bad">Par défaut</span></td>
+      <td><span class="pill bad">Absente</span></td>
+      <td><span class="pill bad">Absente</span></td>
+      <td><span class="pill warn">À installer</span></td>
+    </tr><tr>
+      <td class="r"><span class="rg rg5">5</span></td>
+      <td class="nm"><a href="https://prendresoindesesyeux.fr/" target="_blank" rel="noopener">prendresoindesesyeux.fr</a><span class="th">Santé et prévention</span></td>
+      <td class="pt">0</td>
+      <td><span class="pill bad">Fermé aux moteurs</span></td>
+      <td class="c">fermé</td>
+      <td><span class="pill bad">Par défaut</span></td>
+      <td><span class="pill bad">Absente</span></td>
+      <td><span class="pill bad">Absente</span></td>
+      <td><span class="pill warn">À installer</span></td>
+    </tr></tbody>
+</table></div>
+<p style="color:var(--brume);font-size:12px;margin-top:10px">Vues Google : pages vues par Google sur pages publiées, dernier relevé du Radar. Schema GEO : données structurées utiles aux moteurs, FAQPage et fiche locale. Mesure : balise GA4 ou GTM au chargement, qui peut être différée par le bandeau de consentement.</p>
+
+<figure class="grande"><img src="shots/shot-radar.jpg" alt="Classement du Radar GEO Influa au 14 décembre 2026" loading="lazy"><figcaption>Preuve des points et de l'indexation : classement du Radar et pages indexées par Google au 14 décembre 2026, radar.influa.com.</figcaption></figure>
+
+<h2>Constats transversaux</h2>
+<div class="transv">
+  <div class="bloc pos"><p class="lbl">Points forts communs</p><ul>
+    <li>Les 6 sites répondent en HTTPS, certificats valides, WordPress et extensions à jour.</li>
+    <li>Un seul H1 par page, robots.txt en place, Search Console reliée en propriété de domaine pour les 6.</li>
+    <li>4 sites sur 6 ont un socle GEO réel : title et meta dans la cible, questions et réponses balisées.</li>
+  </ul></div>
+  <div class="bloc neg"><p class="lbl">Axes communs</p><ul>
+    <li>Aucune balise GA4 ni GTM détectée sur les 6 sites. La mesure prévue en semaine 3 reste à poser.</li>
+    <li>Une seule fiche locale structurée reliant Atol Bordeaux Lac, sur styleetlunettes.fr. Le bonus de citation locale est sous-exploité.</li>
+    <li>2 sites, prendresoindesesyeux.fr et guidelentilles.fr, sont très en retard : indexation nulle et métadonnées par défaut.</li>
+  </ul></div>
+</div>
+
+<h2>Fiche par site</h2>
+<section class="fiche">
+      <div class="fh">
+        <span class="rg rg1">1</span>
+        <div class="fht">
+          <h3>Yeux du Sport</h3>
+          <a href="https://yeuxdusport.fr/" target="_blank" rel="noopener">yeuxdusport.fr</a>
+          <span class="th">Vision et sport</span>
+        </div>
+        <div class="fpts"><b>320</b>points</div>
+      </div>
+      <figure class="preuve"><img src="shots/shot-sport.jpg" alt="Accueil de yeuxdusport.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil indexé : title optimisé, contenu riche, FAQ balisée sur les pages internes.</figcaption></figure>
+      <div class="cols">
+        <div class="col forts"><p class="lbl">Points forts</p><ul><li>Site indexé, 72 pages publiées, 72 vues par Google. En tête du classement avec 320 points.</li><li>Balise title de 45 caractères, mot-clé en tête et mention Bordeaux. Meta description de 151 caractères.</li><li>Un seul H1, 8 H2 en accueil, blocs FAQ balisés sur les pages internes.</li><li>Search Console reliée, propriété de domaine, source du nombre de pages indexées.</li></ul></div>
+        <div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>Aucune balise GA4 ni GTM détectée. Installer la mesure pour suivre les visites venues des moteurs IA.</li><li>Aucune donnée structurée locale. Ajouter un balisage Optician ou LocalBusiness citant Atol Bordeaux Lac sur les pages locales, pour le bonus de citation locale.</li><li>Étendre le balisage FAQPage à l&#x27;accueil et aux pages locales à intention transactionnelle.</li></ul></div>
+      </div>
+    </section><section class="fiche">
+      <div class="fh">
+        <span class="rg rg2">2</span>
+        <div class="fht">
+          <h3>Style et Lunettes</h3>
+          <a href="https://styleetlunettes.fr/" target="_blank" rel="noopener">styleetlunettes.fr</a>
+          <span class="th">Mode et choix des montures</span>
+        </div>
+        <div class="fpts"><b>61</b>points</div>
+      </div>
+      <figure class="preuve"><img src="shots/shot-style.jpg" alt="Accueil de styleetlunettes.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil : outil d&#x27;analyse du visage et fiche locale structurée reliée à Atol.</figcaption></figure>
+      <div class="cols">
+        <div class="col forts"><p class="lbl">Points forts</p><ul><li>Site le plus fourni, 114 pages, 110 vues par Google. Deuxième au classement avec 61 points.</li><li>Balisage le plus riche des 6 : FAQPage, Optician, Offer, adresse et horaires, soit une fiche locale complète.</li><li>Outil interactif d&#x27;analyse du visage, 10 H2 en accueil, meta description de 143 caractères.</li><li>Search Console reliée, propriété de domaine.</li></ul></div>
+        <div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>Balise title de 89 caractères, tronquée dans les résultats. La ramener sous 60 caractères, mot-clé en tête.</li><li>Aucune balise GA4 ni GTM détectée. Installer la mesure.</li><li>Capitaliser sur le socle local : relier chaque donnée Optician à Atol Bordeaux Lac pour le bonus local.</li></ul></div>
+      </div>
+    </section><section class="fiche">
+      <div class="fh">
+        <span class="rg rg3">3</span>
+        <div class="fht">
+          <h3>Les Yeux au Soleil</h3>
+          <a href="https://yeuxausoleil.fr/" target="_blank" rel="noopener">yeuxausoleil.fr</a>
+          <span class="th">Protection solaire des yeux</span>
+        </div>
+        <div class="fpts"><b>52</b>points</div>
+      </div>
+      <figure class="preuve"><img src="shots/shot-soleil.jpg" alt="Accueil de yeuxausoleil.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil : nom du site déclaré, sources officielles, questions et réponses balisées.</figcaption></figure>
+      <div class="cols">
+        <div class="col forts"><p class="lbl">Points forts</p><ul><li>Nom du site déclaré, 25 pages, 25 vues par Google. Troisième au classement avec 52 points.</li><li>Balise title de 56 caractères, title et meta dans la cible.</li><li>Questions et réponses balisées, sources officielles citées, signaux E-E-A-T présents.</li><li>Search Console reliée, propriété de domaine.</li></ul></div>
+        <div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>Regrouper les Question et Answer dans un conteneur FAQPage pour un affichage enrichi dans les résultats.</li><li>Aucune balise GA4 ni GTM détectée. Installer la mesure.</li><li>Ajouter un balisage local citant Atol Bordeaux Lac sur les pages à intention transactionnelle.</li></ul></div>
+      </div>
+    </section><section class="fiche">
+      <div class="fh">
+        <span class="rg rg4">4</span>
+        <div class="fht">
+          <h3>Les Yeux des Enfants</h3>
+          <a href="https://lesyeuxdesenfants.fr/" target="_blank" rel="noopener">lesyeuxdesenfants.fr</a>
+          <span class="th">La vue des enfants</span>
+        </div>
+        <div class="fpts"><b>31</b>points</div>
+      </div>
+      <figure class="preuve"><img src="shots/shot-enfants.jpg" alt="Accueil de lesyeuxdesenfants.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil : auteur et date de mise à jour affichés, 41 pages publiées.</figcaption></figure>
+      <div class="cols">
+        <div class="col forts"><p class="lbl">Points forts</p><ul><li>Nom du site déclaré, forte progression à 41 pages. Quatrième au classement avec 31 points.</li><li>Balise title de 56 caractères. Blocs FAQ balisés sur les pages internes.</li><li>Auteur et date de mise à jour affichés, signaux E-E-A-T présents.</li><li>Search Console reliée, propriété de domaine.</li></ul></div>
+        <div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>7 pages vues par Google sur 41 au dernier relevé : l&#x27;indexation des nouvelles pages est en cours, à surveiller.</li><li>Meta description de 136 caractères, un peu courte. Viser 140 à 155 caractères avec un bénéfice.</li><li>Aucune balise GA4 ni GTM détectée. Installer la mesure. Ajouter un balisage local Atol.</li></ul></div>
+      </div>
+    </section><section class="fiche">
+      <div class="fh">
+        <span class="rg rg5">5</span>
+        <div class="fht">
+          <h3>Guide Lentilles</h3>
+          <a href="https://guidelentilles.fr/" target="_blank" rel="noopener">guidelentilles.fr</a>
+          <span class="th">Les lentilles de contact</span>
+        </div>
+        <div class="fpts"><b>0</b>points</div>
+      </div>
+      <figure class="preuve"><img src="shots/shot-lentilles.jpg" alt="Accueil de guidelentilles.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil : contenu présent, title par défaut, aucune meta description.</figcaption></figure>
+      <div class="cols">
+        <div class="col forts"><p class="lbl">Points forts</p><ul><li>Site ouvert aux moteurs, 12 pages publiées, contenu présent en accueil.</li><li>HTTPS et certificat valides, sitemap déclaré et lu.</li></ul></div>
+        <div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>0 page vue par Google au dernier relevé, 0 point. L&#x27;indexation reste à zéro.</li><li>Balise title par défaut, égale au domaine, et aucune meta description. Rédiger title et meta sur chaque page.</li><li>Aucune donnée structurée. Ajouter un balisage FAQPage sur les pages de comparaison.</li><li>Vérifier la Search Console et publier le comparatif journalières, mensuelles, rigides prévu au cahier.</li></ul></div>
+      </div>
+    </section><section class="fiche">
+      <div class="fh">
+        <span class="rg rg5">5</span>
+        <div class="fht">
+          <h3>Prendre soin de ses yeux</h3>
+          <a href="https://prendresoindesesyeux.fr/" target="_blank" rel="noopener">prendresoindesesyeux.fr</a>
+          <span class="th">Santé et prévention</span>
+        </div>
+        <div class="fpts"><b>0</b>points</div>
+      </div>
+      <figure class="preuve"><img src="shots/shot-soins.jpg" alt="Accueil de prendresoindesesyeux.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil : site fermé aux moteurs, aucune page publiée, titre par défaut.</figcaption></figure>
+      <div class="cols">
+        <div class="col forts"><p class="lbl">Points forts</p><ul><li>Site rétabli ce matin après une panne d&#x27;extension. HTTPS et certificat valides.</li><li>WordPress et extensions à jour, socle sain pour démarrer.</li></ul></div>
+        <div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>Site fermé aux moteurs : balise noindex active. L&#x27;ouvrir dans Réglages, Lecture.</li><li>Aucune page publiée hors la page de confidentialité. Publier les premières pages du thème santé.</li><li>Balise title par défaut, aucune meta description, aucune donnée structurée. Tout reste à rédiger.</li><li>Vérifier la Search Console et déclarer le nom du site au Radar.</li></ul></div>
+      </div>
+    </section>
+
+</div>
+
+<footer>Influa, marque du groupe IA GROUP. Audit technique du Challenge GEO Inseec 2026-2027, 15 décembre 2026. Classement et nombre de pages indexées : radar.influa.com</footer>
+
+</div></body></html>
