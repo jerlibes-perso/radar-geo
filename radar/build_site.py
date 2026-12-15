@@ -119,7 +119,7 @@ def page(titre, corps, chemin_racine="", desc="", js=False, url=""):
     desc = desc or "Classement quotidien du Challenge GEO Inseec MSC M1 Marketing Digital et Big Data : " + str(NSITES) + " sites cités ou non par ChatGPT, Claude, Gemini et Perplexity."
     canon = "https://radar.influa.com/" + url
     desc = re.sub(r" ([:;?!])", NB + r"\1", desc)
-    nav = f'<nav><a href="{chemin_racine}index.html">Classement</a><a href="{chemin_racine}jours.html">Journées</a><a href="{chemin_racine}regles.html">Règles</a></nav>'
+    nav = f'<nav><a href="{chemin_racine}index.html">Classement</a><a href="{chemin_racine}jours.html">Journées</a><a href="{chemin_racine}audit/index.html">Audit</a><a href="{chemin_racine}regles.html">Règles</a></nav>'
     return f"""<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <title>{fr(titre)}</title><meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{canon}">

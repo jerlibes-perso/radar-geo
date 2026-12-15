@@ -1,0 +1,357 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<title>Audit technique des 6 sites, Radar GEO Influa</title><meta name="description" content="Audit technique des 6 sites du Challenge GEO Inseec : indexation, GEO, données structurées, mesure et visibilité, points forts et axes de progrès par site.">
+<link rel="canonical" href="https://radar.influa.com/audit/technique/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Radar GEO Influa"><meta property="og:locale" content="fr_FR"><meta property="og:url" content="https://radar.influa.com/audit/technique/">
+<meta property="og:title" content="Audit technique des 6 sites, Radar GEO Influa"><meta property="og:description" content="Audit technique des 6 sites du Challenge GEO Inseec : indexation, GEO, données structurées, mesure et visibilité, points forts et axes de progrès par site."><meta property="og:image" content="https://radar.influa.com/kit/hero.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Écran de chargement du classement, coucher de soleil sur Bordeaux Lac">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Audit technique des 6 sites, Radar GEO Influa"><meta name="twitter:description" content="Audit technique des 6 sites du Challenge GEO Inseec : indexation, GEO, données structurées, mesure et visibilité, points forts et axes de progrès par site."><meta name="twitter:image" content="https://radar.influa.com/kit/hero.png">
+<meta name="theme-color" content="#0B0618">
+<link rel="icon" href="../../kit/favicon.svg" type="image/svg+xml"><link rel="icon" href="../../kit/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="../../kit/favicon-180.png"><link rel="manifest" href="../../kit/site.webmanifest">
+<style>/* Challenge GEO Inseec : theme commun du mail et de radar.influa.com
+   Jeu d'action urbain 2026, visuels originaux. Aucune ressource tierce. */
+:root{
+  --nuit:#0B0618; --panneau:#160C2E; --panneau2:#21123F; --ombre:#3A2A5E;
+  --magenta:#FF2E88; --orange:#FF7A00; --jaune:#FFD23F; --cyan:#17E3FF;
+  --blanc:#FFFFFF; --brume:#B9AED6;
+  --choc:Impact,"HelveticaNeue-CondensedBlack","Arial Narrow Bold","Arial Black",sans-serif;
+  --texte:Helvetica,Arial,sans-serif;
+  --couchant:linear-gradient(180deg,#140726 0%,#3A0F5C 38%,#B0197A 72%,#FF5A3C 100%);
+  --neon:linear-gradient(90deg,var(--magenta),var(--orange));
+}
+body{margin:0;background:var(--nuit);color:var(--blanc);font-family:var(--texte)}
+.hud{font-family:var(--choc);font-weight:900;font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--cyan)}
+.titre{font-family:var(--choc);font-weight:900;text-transform:uppercase;line-height:1.02;font-size:clamp(28px,5vw,44px);margin:0 0 14px}
+.ouverture{background:var(--couchant);padding:28px 26px 0;position:relative;overflow:hidden}
+.ouverture .compte{font-family:var(--choc);font-weight:900;color:var(--jaune);font-size:clamp(96px,20vw,180px);line-height:.92;text-shadow:5px 5px 0 var(--magenta)}
+.bandeau{background:var(--neon);font-family:var(--choc);font-weight:900;letter-spacing:3px;text-transform:uppercase;padding:12px 28px;font-size:18px}
+.panneau{background:var(--panneau);padding:26px 28px}
+.ligne{background:var(--panneau2);display:grid;grid-template-columns:46px 1fr 70px;gap:8px;padding:12px 14px;margin-bottom:6px}
+.ligne .rang{font-family:var(--choc);font-weight:900;font-size:40px;color:var(--jaune)}
+.ligne .points{font-family:var(--choc);font-weight:900;font-size:34px;text-align:right}
+.jauge{display:flex;gap:4px}.jauge i{width:16px;height:10px;background:var(--ombre)}.jauge i.on{background:var(--jaune)}
+.mission{background:var(--nuit);padding:16px}
+.mission .etiquette{font-family:var(--choc);font-weight:900;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--magenta)}
+.bouton{display:inline-block;background:linear-gradient(90deg,var(--jaune),var(--orange));color:var(--nuit);font-family:var(--choc);font-weight:900;font-size:20px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;padding:18px 22px}
+
+:root{--choc:Impact,Anton,"HelveticaNeue-CondensedBlack","Arial Narrow Bold","Arial Black",sans-serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--nuit);color:var(--blanc)}
+body{font-family:var(--texte);font-size:16px;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header.band{background:var(--couchant);overflow:hidden;position:relative}
+header.band .wrap{padding-top:24px;padding-bottom:0;position:relative;z-index:2}
+header.band .ville{display:block;width:100%;height:120px;margin-top:-40px;position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.top svg{height:30px;width:auto}
+.top nav a{font-family:var(--choc);font-weight:900;letter-spacing:2px;text-transform:uppercase;text-decoration:none;margin-left:20px;color:var(--cyan)}
+.top nav a:hover{color:var(--jaune)}
+.kicker{font-family:var(--choc);font-weight:900;font-size:14px;letter-spacing:4px;text-transform:uppercase;color:var(--cyan);margin-top:30px}
+h1{font-family:var(--choc);font-weight:900;text-transform:uppercase;font-size:clamp(40px,6vw,72px);line-height:.98;margin-top:10px;text-shadow:4px 4px 0 var(--magenta)}
+.sub{font-size:20px;font-weight:700;margin-top:12px}
+.stamp{margin-top:8px;font-size:14px;color:var(--brume)}
+main{background:var(--nuit)}
+main .wrap{padding-top:34px;padding-bottom:60px}
+h2{font-family:var(--choc);font-weight:900;text-transform:uppercase;font-size:clamp(26px,3.4vw,36px);line-height:1.05;margin:46px 0 16px;letter-spacing:.5px}
+h3{font-family:var(--choc);font-weight:900;text-transform:uppercase;font-size:20px;margin:22px 0 8px}
+p{margin-bottom:10px}
+.muted{color:var(--brume);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--panneau)}
+th{text-align:left;font-family:var(--choc);font-weight:900;letter-spacing:1px;text-transform:uppercase;color:var(--cyan);padding:12px 10px;border-bottom:3px solid var(--cyan);vertical-align:bottom;white-space:nowrap}
+td{padding:11px 10px;border-bottom:1px solid var(--ombre);vertical-align:top}
+td.n,th.n{text-align:right}
+tr.hl td{background:var(--panneau2)}
+td.rank{font-family:var(--choc);font-weight:900;font-size:26px;width:52px;color:var(--jaune)}
+.up{font-weight:700;color:var(--cyan)}
+.down{color:var(--magenta);font-weight:700}
+.scroll{overflow-x:auto}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{display:block;text-decoration:none;background:var(--panneau2)}
+.card img{width:100%;display:block}
+.card .t{padding:12px 14px;font-size:14px}
+.card .t b{font-weight:700;color:var(--jaune)}
+.card .go{display:block;margin-top:6px;font-weight:700;color:var(--cyan);text-decoration:underline}
+.cell-ok{background:var(--jaune);color:var(--nuit);font-weight:700}
+.cell-no{color:var(--brume)}
+.cell-wait{color:var(--ombre)}
+.flag{display:inline-block;background:var(--magenta);color:var(--blanc);font-weight:700;font-size:12px;padding:2px 8px}
+svg.chart text{font-family:var(--texte);font-size:12px;fill:var(--brume)}
+.rules{background:var(--panneau);padding:22px 26px}
+.rules ol,ol.todo{padding-left:22px}ol.todo li{margin-bottom:6px}
+.rules li{margin-bottom:8px}
+footer{background:#06030D;color:var(--brume)}
+footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+footer svg{height:24px;width:auto}
+a.site{color:inherit;text-decoration:underline;text-decoration-color:var(--cyan);text-decoration-thickness:2px;text-underline-offset:3px}a.site:hover{color:var(--cyan)}a.fiche{font-size:12px;color:var(--brume);margin-left:4px}
+.lane .lk,.step .go{text-decoration:underline}
+
+.score{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end;margin-top:22px}
+.score .cl{font-family:var(--choc);font-weight:900;letter-spacing:4px;text-transform:uppercase;color:var(--cyan);font-size:16px}
+.score .compte{font-family:var(--choc);font-weight:900;color:var(--jaune);font-size:clamp(76px,13vw,168px);line-height:.92;text-shadow:5px 5px 0 var(--magenta);font-variant-numeric:tabular-nums;white-space:nowrap}
+.score .giant{font-family:var(--choc);font-weight:900;color:var(--jaune);font-size:clamp(130px,20vw,240px);line-height:.85;text-shadow:6px 6px 0 var(--magenta);white-space:nowrap}
+.score .giant small{font-size:.2em;margin-left:10px;color:#fff;text-shadow:none;vertical-align:top;display:inline-block;margin-top:.6em}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.fact{background:rgba(11,6,24,.72);padding:12px 14px}
+.fact .v{font-family:var(--choc);font-weight:900;font-size:36px;line-height:1.05;color:#fff}
+.fact .l{font-size:13px;color:var(--brume);margin-top:2px}
+.fact.mag .v{color:var(--magenta)}.fact.cy .v{color:var(--cyan)}.fact.ja .v{color:var(--jaune)}
+.ticker{background:var(--neon);color:#fff;overflow:hidden;white-space:nowrap;position:relative}
+.ticker .lab{position:absolute;left:0;top:0;bottom:0;display:flex;align-items:center;padding:0 18px;background:var(--nuit);color:var(--jaune);font-family:var(--choc);font-weight:900;font-size:16px;text-transform:uppercase;letter-spacing:3px;z-index:2}
+.ticker .rail{display:inline-flex;gap:46px;padding:14px 0 14px 200px;animation:defile var(--duree,40s) linear infinite}
+.ticker:hover .rail{animation-play-state:paused}
+.ticker .it{font-family:var(--choc);font-weight:900;font-size:17px;letter-spacing:2px;text-transform:uppercase}.ticker .it b{color:var(--jaune)}.ticker .it .p{color:var(--nuit);margin-left:6px}
+@keyframes defile{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.podium{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:10px;align-items:end;margin-top:10px}
+.step{display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;overflow:hidden;position:relative;padding:18px 18px 16px;background:var(--panneau2)}
+.step .r{font-family:var(--choc);font-weight:900;line-height:.8;position:absolute;right:8px;bottom:-4px;text-shadow:5px 5px 0 var(--nuit)}
+.step .d{font-family:var(--choc);font-weight:900;text-transform:uppercase;font-size:22px;line-height:1.1;position:relative}
+.step .t{font-size:14px;position:relative;color:var(--brume)}
+.step .pts{font-family:var(--choc);font-weight:900;font-size:50px;line-height:1;margin-top:10px;position:relative}
+.step .ev{font-size:14px;font-weight:700;margin-top:4px;position:relative}
+.step.s1{height:330px;border-top:6px solid var(--jaune)}.step.s1 .r{font-size:280px;color:var(--jaune)}
+.step.s2{height:270px;border-top:6px solid var(--cyan)}.step.s2 .r{font-size:220px;color:var(--cyan)}
+.step.s3{height:225px;border-top:6px solid var(--magenta)}.step.s3 .r{font-size:190px;color:var(--magenta)}
+.step .go{position:relative;font-size:14px;font-weight:700;color:var(--cyan);text-decoration:underline;margin-top:8px}
+.jeu{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.jeu aside img{width:100%;height:auto;display:block}
+.jeu aside p{font-size:13px;color:var(--brume);margin-top:8px}
+.lane{display:grid;grid-template-columns:56px minmax(0,1.4fr) minmax(0,1.6fr) 100px 110px;gap:14px;align-items:center;padding:12px 14px;margin-bottom:6px;text-decoration:none;position:relative;background:var(--panneau2)}
+.lane:hover{background:var(--ombre)}
+.lane .rk{font-family:var(--choc);font-weight:900;font-size:42px;line-height:1;color:#fff}
+.lane:nth-child(1) .rk{color:var(--jaune)}.lane:nth-child(2) .rk{color:var(--cyan)}.lane:nth-child(3) .rk{color:var(--magenta)}
+.lane .nm b{font-weight:700;font-size:17px;display:block}.lane .nm span{font-size:13px;color:var(--brume)}
+.lane .nm .ix{display:block;margin-top:4px;font-family:var(--choc);font-weight:900;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--cyan)}.lane .nm .ix.ferme{color:var(--magenta)}
+.niv{display:flex;align-items:center;gap:10px}
+.niv img{width:40px;height:40px;display:block}
+.niv .nn{font-family:var(--choc);font-weight:900;font-size:14px;letter-spacing:2px;text-transform:uppercase}
+.niv .jauge{margin-top:5px}
+.gap{display:block;font-size:12px;color:var(--brume);margin-top:4px}
+.lane .pt{text-align:right}.lane .pt b{font-family:var(--choc);font-weight:900;font-size:38px;line-height:1;display:block}
+.lane .pt .td{color:var(--magenta);font-weight:700;font-size:13px}
+.lane .sp svg{width:110px;height:32px;display:block}
+.lane .mv{font-size:12px;font-weight:700;color:var(--brume)}
+.lane .mv.up{color:var(--cyan)}.lane .mv.down{color:var(--magenta)}
+.lane .lk{font-size:12px;font-weight:700;color:var(--cyan);text-decoration:underline;display:block;margin-top:3px}
+.niveaux{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.niveaux div{background:var(--panneau);text-align:center;padding:12px 8px}
+.niveaux img{width:110px;height:110px;display:block;margin:0 auto}
+.niveaux b{display:block;font-family:var(--choc);font-weight:900;color:var(--jaune);font-size:18px;letter-spacing:1px;text-transform:uppercase;margin-top:4px}
+.niveaux span{font-size:13px;color:var(--brume)}
+.missions{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.alerte{background:var(--jaune);color:var(--nuit);display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:14px 28px}
+.alerte .tag{background:var(--magenta);color:#fff;font-family:var(--choc);font-weight:900;font-size:16px;letter-spacing:3px;text-transform:uppercase;padding:6px 12px}
+.alerte p{margin:0;font-weight:700;font-size:16px;flex:1 1 320px}
+.alerte a{color:var(--nuit);font-family:var(--choc);font-weight:900;font-size:16px;letter-spacing:1px;text-transform:uppercase}
+.boss{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;background:var(--panneau);padding:24px 24px 22px;position:relative;overflow:hidden;outline:2px dashed var(--cyan);outline-offset:-2px}
+.boss .hc{position:absolute;right:10px;bottom:-30px;font-family:var(--choc);font-weight:900;font-size:220px;line-height:1;color:var(--panneau2);pointer-events:none}
+.boss .hud2{font-family:var(--choc);font-weight:900;letter-spacing:4px;text-transform:uppercase;color:var(--cyan);font-size:15px}
+.boss .dom{font-family:var(--choc);font-weight:900;text-transform:uppercase;color:var(--jaune);font-size:clamp(40px,7vw,72px);line-height:1;margin:8px 0 10px;text-shadow:4px 4px 0 var(--magenta);word-break:break-word;position:relative}
+.boss p{margin:0 0 10px;color:#fff;position:relative}
+.boss .lk{color:var(--cyan);font-weight:700;position:relative}
+.boss .facts{position:relative;align-self:end}
+@media (max-width:900px){.boss{grid-template-columns:1fr}.boss .hc{font-size:150px}}
+.mi{background:var(--panneau);padding:16px;display:flex;flex-direction:column;gap:8px}
+.mi h3{margin:0;font-size:22px;line-height:1.05}
+.mi .mission{padding:10px 12px}
+.mi .mission p{margin:2px 0 0;font-size:14px}
+.mi .st{font-family:var(--choc);font-weight:900;letter-spacing:2px;text-transform:uppercase;font-size:15px;color:var(--jaune);margin-top:auto}
+.mi .st.ouv{color:var(--cyan)}
+.engines{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.eng{background:var(--panneau);padding:16px;border-top:4px solid var(--ombre)}
+.eng .n{font-family:var(--choc);font-weight:900;text-transform:uppercase;letter-spacing:1px;font-size:22px}
+.eng .w{font-family:var(--choc);font-weight:900;font-size:64px;line-height:1;color:var(--jaune);margin-top:6px}
+.eng .w small{display:block;font-family:var(--texte);font-weight:700;font-size:14px;color:#fff;margin-top:6px}
+.eng .c{font-size:14px;margin-top:6px;color:var(--brume)}.eng .s{font-size:14px;margin-top:8px;font-weight:700;color:var(--cyan)}
+.eng.today{border-top-color:var(--jaune);background:var(--panneau2)}
+.cta{margin:22px 0 4px}
+svg.chart{background:var(--panneau);padding:10px}
+.chart polyline{stroke-dasharray:var(--len,3000);stroke-dashoffset:var(--len,3000);animation:trace 1.8s ease-out forwards}
+@keyframes trace{to{stroke-dashoffset:0}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.ticker .rail{animation:none}.chart polyline{animation:none;stroke-dashoffset:0}.reveal{opacity:1;transform:none;transition:none}}
+@media (max-width:980px){.jeu{grid-template-columns:1fr}.jeu aside{max-width:520px}.missions{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){
+ .score{grid-template-columns:1fr}
+ .podium{grid-template-columns:1fr;gap:8px}.step.s1,.step.s2,.step.s3{height:auto;min-height:150px}
+ .step.s1 .r,.step.s2 .r,.step.s3 .r{font-size:150px}
+ .lane{grid-template-columns:44px minmax(0,1fr) auto;grid-template-areas:"rk nm pt" "rk nv nv" "rk sp mv";gap:8px 12px}
+ .lane .rk{grid-area:rk;font-size:32px}.lane .nm{grid-area:nm}.lane .pt{grid-area:pt}.lane .nvw{grid-area:nv}.lane .sp{grid-area:sp}.lane .mvw{grid-area:mv;text-align:right}
+ .engines{grid-template-columns:1fr 1fr}.niveaux{grid-template-columns:repeat(3,1fr)}.niveaux img{width:80px;height:80px}
+ .ticker .rail{padding-left:150px}
+ .lane .sp{display:none}.lane{grid-template-areas:"rk nm pt" "rk nv nv" "rk mv mv"}
+}
+@media (max-width:560px){.missions{grid-template-columns:1fr}}
+
+@media (max-width:760px){
+ .sub{font-size:17px}
+ .grid2{grid-template-columns:1fr}
+ .wrap{padding:0 16px}
+ .top nav a{margin:0 14px 0 0}
+ th,td{font-size:14px}
+ header.band .ville{height:70px;margin-top:-20px}
+}
+</style></head><body>
+<header class="band"><div class="wrap"><div class="top"><svg role="img" aria-label="Influa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 229.7 65.6"><g fill="#FFFFFF"><polygon points="52.5 0 52.5 34 26 0 23.5 0 23.5 38 26 38 26 4 52.5 38 54.9 38 54.9 0 52.5 0"/><polygon points="213 0 197.3 38 199.8 38 213 6.4 226.2 38 228.7 38 213 0"/><polygon fill="#FFFFFF" points="105.6 0 79.1 0 79.1 0 76.6 0 74.2 0 74.2 16.5 79.1 16.5 79.1 4.9 101.5 4.9 105.6 0"/><polygon fill="#FFFFFF" points="74.2 21.5 74.2 38 76.6 38 79.1 38 79.1 21.5 74.2 21.5"/><path d="M186.3,21.2V0h-2.5v23.4c-.5,6.8-6.2,12.2-13.2,12.2s-13.1-5.8-13.2-12.9h0V0h-2.5v22.7h0c.2,8.5,7.1,15.4,15.7,15.4s15.1-6.4,15.7-14.6h0v-2.4h0v.1Z"/><path d="M1.8,38.1V0h2.7v38.1H1.8Z"/><polygon points="119.1 35.6 119.1 0 116.6 0 116.6 35.6 116.6 38 119.1 38 143.9 38 143.9 35.6 119.1 35.6"/></g><g fill="#FFFFFF"><path d="M9.7,65.5h-.6l-2.4-8.4c-.2-.7-.3-1.300-.4-1.7,0,.4-.2.9-.3,1.5s-.9,3.4-2.4,8.6h-.6l-3-10.9h.8l1.9,7c0,.3,0,.5.2.8,0,.2,0,.5.2.7v1.2c0-.7.4-1.7.8-3.1l1.9-6.6h.8l2.2,7.6c.3.9.4,1.6.5,2.1,0-.4,0-.7.2-1.1,0-.4.9-3.3,2.3-8.6h.8l-3,10.9h.1Z"/><path d="M32.9,65.5h-6v-10.9h6v.7h-5.2v4.1h4.9v.7h-4.9v4.7h5.2v.7h0Z"/><path d="M47.7,54.6h3c1.3,0,2.3.2,3,.7.6.5.9,1.1.9,2.1s-.2,1.2-.6,1.6-.9.7-1.7.8h0c.9.2,1.5.4,1.9.9.4.4.6,1,.6,1.8s-.3,1.8-1,2.3-1.6.8-2.8.8h-3.3v-10.9h0v-.1ZM48.5,59.4h2.4c1,0,1.8-.2,2.2-.5.5-.3.7-.9.7-1.6s-.3-1.3-.8-1.6c-.5-.3-1.3-.5-2.3-.5h-2.2s0,4.2,0,4.2ZM48.5,60.1v4.7h2.6c2,0,3-.8,3-2.5s-1.1-2.2-3.2-2.2h-2.4Z"/><path d="M90.5,55.1c-1.4,0-2.4.4-3.2,1.3s-1.2,2.1-1.2,3.6.4,2.8,1.1,3.6c.7.9,1.8,1.3,3.2,1.3s1.8,0,2.5-.4v.7c-.7.3-1.6.4-2.7.4s-2.7-.5-3.6-1.5c-.9-1-1.3-2.4-1.3-4.1s.2-2.1.6-2.9,1-1.5,1.8-2,1.7-.7,2.7-.7,2,.2,2.9.6l-.3.7c-.8-.4-1.6-.6-2.5-.6Z"/><path d="M116.8,60c0,1.7-.4,3.1-1.3,4.1-.9,1-2.1,1.5-3.6,1.5s-2.7-.5-3.6-1.5c-.9-1-1.3-2.4-1.3-4.1s.4-3.1,1.3-4.1c.9-1,2.1-1.5,3.6-1.5s2.7.5,3.6,1.5c.9,1,1.3,2.4,1.3,4.1ZM107.9,60c0,1.6.3,2.8,1,3.6.7.9,1.7,1.3,3,1.3s2.300-.4,3-1.3c.7-.8,1-2.1,1-3.6s-.3-2.8-1-3.6c-.7-.8-1.7-1.3-3-1.3s-2.3.4-3,1.3c-.7.8-1.1,2-1.1,3.6h.1Z"/><path d="M136.4,65.5l-4.1-10.1h0v10.1h-.7v-10.9h1.2l3.9,9.6h0l3.9-9.6h1.1v10.9h-.8v-10.1h0l-4.1,10.1h-.5.1Z"/><path d="M163.7,57.7c0,1.1-.4,1.9-1.1,2.4-.7.6-1.7.8-3,.8h-1.7v4.5h-.8v-10.9h2.7c2.6,0,3.9,1,3.9,3.1h0v.1ZM157.9,60.3h1.5c1.2,0,2.1-.2,2.7-.6.5-.4.8-1.1.8-2s-.3-1.5-.8-1.9-1.3-.6-2.4-.6h-1.8v5.1Z"/><path d="M183.6,61.6h-4.4l-1.5,3.8h-.8l4.4-11h.5l4.3,11h-.9l-1.5-3.8h-.1ZM179.5,61h3.9l-1.5-3.9c-.1-.3-.3-.7-.4-1.3-.1.5-.3.9-.4,1.3l-1.5,3.9h-.1Z"/><path d="M207.8,65.5h-.8l-6.5-9.7h0v9.7h-.7v-10.9h.8l6.5,9.7h0v-9.7h.7v10.9Z"/><path d="M225.7,60.5l3.2-6h.8l-3.6,6.7v4.2h-.8v-4.2l-3.6-6.8h.9l3.2,6h-.1v.1Z"/></g></svg>
+<nav><a href="../../index.html">Classement</a><a href="../../jours.html">Journées</a><a href="../../audit/index.html">Audit</a><a href="../../regles.html">Règles</a></nav></div>
+<p class="kicker">Challenge GEO Inseec, audit technique</p><h1>Audit technique des 6 sites</h1><p class="sub">Indexation, GEO, données structurées, mesure et visibilité.</p><p class="stamp">Relevé du 15 décembre 2026. Classement du 14 décembre 2026.</p></div><svg class="ville" viewBox="0 0 1075 260" preserveAspectRatio="none" aria-hidden="true"><path fill="#0B0618" d="M0 260V170h40v-30h30v50h40V90h20V60h30v130h40v-60h50v40h30V40h15V20h15v20h15v150h40v-70h60v80h30V100h50v90h40v-50h30v-40h20v90h40V70h25V50h20v20h25v120h40v-60h50v70h30V110h40v80h40v-40h60v40h40V80h30v110h40v70z"/></svg></header><main><div class="wrap"><style>
+.rappel{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 6px}
+.rappel div{background:var(--panneau);border:1px solid var(--ombre);border-radius:8px;padding:10px 14px;font-size:13px;color:var(--brume)}
+.rappel b{color:var(--cyan)}
+.tbl-wrap{overflow-x:auto}
+.auditt th{font-family:var(--choc);font-weight:900;text-transform:uppercase;letter-spacing:.5px;font-size:11px;color:var(--brume);text-align:left;padding:9px 8px;border-bottom:1px solid var(--ombre)}
+.auditt td{padding:11px 8px;border-bottom:1px solid var(--ombre);vertical-align:middle}
+.auditt td.c{text-align:center;white-space:nowrap;color:var(--brume)}
+.auditt .nm a{color:var(--blanc);text-decoration:underline;text-decoration-color:var(--cyan);font-weight:700}
+.auditt .nm .th{display:block;color:var(--brume);font-size:11px;text-transform:none;font-weight:400}
+.auditt .pt{font-family:var(--choc);font-weight:900;font-size:22px;color:var(--jaune);text-align:center}
+.rg{font-family:var(--choc);font-weight:900;color:var(--nuit);width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:16px;background:var(--brume)}
+.rg1{background:var(--jaune)}.rg2{background:var(--cyan)}.rg3{background:var(--magenta);color:#fff}.rg4,.rg5{background:var(--ombre);color:#fff}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.pill.good{background:rgba(23,227,255,.16);color:var(--cyan)}.pill.warn{background:rgba(255,210,63,.16);color:var(--jaune)}.pill.bad{background:rgba(255,46,136,.18);color:var(--magenta)}
+.transv{display:grid;grid-template-columns:1fr;gap:14px;margin-top:6px}
+@media(min-width:720px){.transv{grid-template-columns:1fr 1fr}}
+.bloc{background:var(--panneau);border:1px solid var(--ombre);border-radius:12px;padding:18px 20px}
+.bloc .lbl{font-family:var(--choc);font-weight:900;text-transform:uppercase;letter-spacing:1px;font-size:13px;margin-bottom:10px}
+.bloc.pos .lbl{color:var(--cyan)}.bloc.neg .lbl{color:var(--magenta)}
+.bloc ul{margin:0;padding-left:18px}.bloc li{margin-bottom:8px;color:var(--brume);font-size:14px}
+.fiche{background:var(--panneau);border:1px solid var(--ombre);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+.fh{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--ombre);padding-bottom:12px}
+.fht{flex:1}.fht h3{margin:0;font-size:18px;text-transform:none;font-family:var(--texte);font-weight:800}
+.fht a{color:var(--cyan);font-size:13px;text-decoration:none}.fht .th{display:block;color:var(--brume);font-size:12px}
+.fpts{font-size:12px;color:var(--brume);text-align:right}.fpts b{display:block;font-family:var(--choc);font-weight:900;font-size:28px;color:var(--jaune)}
+figure.preuve{margin:14px 0 0;background:var(--nuit);border:1px solid var(--ombre);border-radius:10px;overflow:hidden}
+figure.preuve img{display:block;width:100%;height:auto}
+figure.preuve figcaption{font-size:12.5px;color:var(--brume);padding:9px 14px;border-top:1px solid var(--ombre)}
+figure.grande{margin:14px 0 0}figure.grande img{display:block;width:100%;height:auto;border:1px solid var(--ombre);border-radius:10px}
+figure.grande figcaption{font-size:12.5px;color:var(--brume);margin-top:8px}
+.cols{display:grid;grid-template-columns:1fr;gap:16px;margin-top:14px}
+@media(min-width:680px){.cols{grid-template-columns:1fr 1fr}}
+.col .lbl{font-family:var(--choc);font-weight:900;text-transform:uppercase;letter-spacing:1px;font-size:13px;margin-bottom:10px}
+.col ul{margin:0;padding-left:18px}.col li{margin-bottom:8px;color:var(--brume);font-size:14px}
+.col.forts .lbl{color:var(--cyan)}.col.axes .lbl{color:var(--magenta)}
+.note{color:var(--brume);font-size:12px;margin-top:10px}
+.cartes{display:grid;grid-template-columns:1fr;gap:14px;margin-top:10px}
+@media(min-width:680px){.cartes{grid-template-columns:1fr 1fr}}
+.cartea{display:block;background:var(--panneau);border:1px solid var(--ombre);border-radius:12px;padding:20px 22px;text-decoration:none;color:inherit}
+.cartea:hover{border-color:var(--cyan)}
+.cartea .k{font-family:var(--choc);font-weight:900;text-transform:uppercase;letter-spacing:2px;font-size:11px;color:var(--cyan)}
+.cartea h3{margin:6px 0;text-transform:none;font-family:var(--texte);font-weight:800;font-size:19px}
+.cartea p{color:var(--brume);font-size:14px;margin:0 0 8px}
+.cartea .d{color:var(--jaune);font-size:12px;font-weight:700}
+</style>
+<div class="rappel"><div>Barème : <b>1 citation = 1 point</b>, par question, par moteur, chaque jour</div><div>Classement au <b>14 décembre 2026</b></div><div>Relevé technique du <b>15 décembre 2026</b></div></div>
+
+<h2>Synthèse comparative</h2>
+<div class="tbl-wrap"><table class="auditt"><thead><tr><th>Rang</th><th>Site</th><th>Points</th><th>Indexation</th><th>Vues Google</th><th>Title</th><th>Meta</th><th>Schema GEO</th><th>Mesure</th></tr></thead><tbody><tr>
+<td><span class="rg rg1">1</span></td>
+<td class="nm"><a href="https://yeuxdusport.fr/" target="_blank" rel="noopener">yeuxdusport.fr</a><span class="th">Vision et sport</span></td>
+<td class="pt">320</td>
+<td><span class="pill good">Indexé</span></td>
+<td class="c">72 / 72</td>
+<td><span class="pill good">OK</span></td>
+<td><span class="pill good">OK</span></td>
+<td><span class="pill warn">FAQ</span></td>
+<td><span class="pill warn">À installer</span></td></tr><tr>
+<td><span class="rg rg2">2</span></td>
+<td class="nm"><a href="https://styleetlunettes.fr/" target="_blank" rel="noopener">styleetlunettes.fr</a><span class="th">Mode et choix des montures</span></td>
+<td class="pt">61</td>
+<td><span class="pill good">Indexé</span></td>
+<td class="c">110 / 114</td>
+<td><span class="pill warn">Trop long</span></td>
+<td><span class="pill good">OK</span></td>
+<td><span class="pill good">Riche</span></td>
+<td><span class="pill warn">À installer</span></td></tr><tr>
+<td><span class="rg rg3">3</span></td>
+<td class="nm"><a href="https://yeuxausoleil.fr/" target="_blank" rel="noopener">yeuxausoleil.fr</a><span class="th">Protection solaire des yeux</span></td>
+<td class="pt">52</td>
+<td><span class="pill good">Indexé</span></td>
+<td class="c">25 / 25</td>
+<td><span class="pill good">OK</span></td>
+<td><span class="pill good">OK</span></td>
+<td><span class="pill warn">FAQ</span></td>
+<td><span class="pill warn">À installer</span></td></tr><tr>
+<td><span class="rg rg4">4</span></td>
+<td class="nm"><a href="https://lesyeuxdesenfants.fr/" target="_blank" rel="noopener">lesyeuxdesenfants.fr</a><span class="th">La vue des enfants</span></td>
+<td class="pt">31</td>
+<td><span class="pill good">Indexé</span></td>
+<td class="c">7 / 41</td>
+<td><span class="pill good">OK</span></td>
+<td><span class="pill warn">Courte</span></td>
+<td><span class="pill warn">FAQ</span></td>
+<td><span class="pill warn">À installer</span></td></tr><tr>
+<td><span class="rg rg5">5</span></td>
+<td class="nm"><a href="https://guidelentilles.fr/" target="_blank" rel="noopener">guidelentilles.fr</a><span class="th">Les lentilles de contact</span></td>
+<td class="pt">0</td>
+<td><span class="pill warn">Indexation faible</span></td>
+<td class="c">0 / 12</td>
+<td><span class="pill bad">Par défaut</span></td>
+<td><span class="pill bad">Absente</span></td>
+<td><span class="pill bad">Absente</span></td>
+<td><span class="pill warn">À installer</span></td></tr><tr>
+<td><span class="rg rg5">5</span></td>
+<td class="nm"><a href="https://prendresoindesesyeux.fr/" target="_blank" rel="noopener">prendresoindesesyeux.fr</a><span class="th">Santé et prévention</span></td>
+<td class="pt">0</td>
+<td><span class="pill bad">Fermé aux moteurs</span></td>
+<td class="c">fermé</td>
+<td><span class="pill bad">Par défaut</span></td>
+<td><span class="pill bad">Absente</span></td>
+<td><span class="pill bad">Absente</span></td>
+<td><span class="pill warn">À installer</span></td></tr></tbody></table></div>
+<p class="note">Vues Google : pages vues par Google sur pages publiées, dernier relevé du Radar. Schema GEO : données structurées utiles aux moteurs, FAQPage et fiche locale. Mesure : balise GA4 ou GTM au chargement, qui peut être différée par le bandeau de consentement.</p>
+
+<figure class="grande"><img src="shots/shot-radar.jpg" alt="Classement du Radar GEO Influa au 14 décembre 2026" loading="lazy"><figcaption>Preuve des points et de l'indexation : classement du Radar et pages indexées par Google au 14 décembre 2026.</figcaption></figure>
+
+<h2>Constats transversaux</h2>
+<div class="transv">
+<div class="bloc pos"><p class="lbl">Points forts communs</p><ul>
+<li>Les 6 sites répondent en HTTPS, certificats valides, WordPress et extensions à jour.</li>
+<li>Un seul H1 par page, robots.txt en place, Search Console reliée en propriété de domaine pour les 6.</li>
+<li>4 sites sur 6 ont un socle GEO réel : title et meta dans la cible, questions et réponses balisées.</li></ul></div>
+<div class="bloc neg"><p class="lbl">Axes communs</p><ul>
+<li>Aucune balise GA4 ni GTM détectée sur les 6 sites. La mesure prévue en semaine 3 reste à poser.</li>
+<li>Une seule fiche locale structurée reliant Atol Bordeaux Lac, sur <a class="site" href="https://styleetlunettes.fr/" target="_blank" rel="noopener">styleetlunettes.fr</a>. Le bonus de citation locale est sous-exploité.</li>
+<li>2 sites, <a class="site" href="https://prendresoindesesyeux.fr/" target="_blank" rel="noopener">prendresoindesesyeux.fr</a> et <a class="site" href="https://guidelentilles.fr/" target="_blank" rel="noopener">guidelentilles.fr</a>, sont très en retard : indexation nulle et métadonnées par défaut.</li></ul></div></div>
+
+<h2>Fiche par site</h2>
+<section class="fiche">
+<div class="fh"><span class="rg rg1">1</span>
+<div class="fht"><h3>Yeux du Sport</h3><a href="https://yeuxdusport.fr/" target="_blank" rel="noopener">yeuxdusport.fr</a><span class="th">Vision et sport</span></div>
+<div class="fpts"><b>320</b>points</div></div>
+<figure class="preuve"><img src="shots/shot-sport.jpg" alt="Accueil de yeuxdusport.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil indexé : title optimisé, contenu riche, FAQ balisée sur les pages internes.</figcaption></figure>
+<div class="cols"><div class="col forts"><p class="lbl">Points forts</p><ul><li>Site indexé, 72 pages publiées, 72 vues par Google. En tête du classement avec 320 points.</li><li>Balise title de 45 caractères, mot-clé en tête et mention Bordeaux. Meta description de 151 caractères.</li><li>Un seul H1, 8 H2 en accueil, blocs FAQ balisés sur les pages internes.</li><li>Search Console reliée, propriété de domaine, source du nombre de pages indexées.</li></ul></div>
+<div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>Aucune balise GA4 ni GTM détectée. Installer la mesure pour suivre les visites venues des moteurs IA.</li><li>Aucune donnée structurée locale. Ajouter un balisage Optician ou LocalBusiness citant Atol Bordeaux Lac sur les pages locales, pour le bonus de citation locale.</li><li>Étendre le balisage FAQPage à l&#x27;accueil et aux pages locales à intention transactionnelle.</li></ul></div></div></section><section class="fiche">
+<div class="fh"><span class="rg rg2">2</span>
+<div class="fht"><h3>Style et Lunettes</h3><a href="https://styleetlunettes.fr/" target="_blank" rel="noopener">styleetlunettes.fr</a><span class="th">Mode et choix des montures</span></div>
+<div class="fpts"><b>61</b>points</div></div>
+<figure class="preuve"><img src="shots/shot-style.jpg" alt="Accueil de styleetlunettes.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil : outil d&#x27;analyse du visage et fiche locale structurée reliée à Atol.</figcaption></figure>
+<div class="cols"><div class="col forts"><p class="lbl">Points forts</p><ul><li>Site le plus fourni, 114 pages, 110 vues par Google. Deuxième au classement avec 61 points.</li><li>Balisage le plus riche des 6 : FAQPage, Optician, Offer, adresse et horaires, soit une fiche locale complète.</li><li>Outil interactif d&#x27;analyse du visage, 10 H2 en accueil, meta description de 143 caractères.</li><li>Search Console reliée, propriété de domaine.</li></ul></div>
+<div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>Balise title de 89 caractères, tronquée dans les résultats. La ramener sous 60 caractères, mot-clé en tête.</li><li>Aucune balise GA4 ni GTM détectée. Installer la mesure.</li><li>Capitaliser sur le socle local : relier chaque donnée Optician à Atol Bordeaux Lac pour le bonus local.</li></ul></div></div></section><section class="fiche">
+<div class="fh"><span class="rg rg3">3</span>
+<div class="fht"><h3>Les Yeux au Soleil</h3><a href="https://yeuxausoleil.fr/" target="_blank" rel="noopener">yeuxausoleil.fr</a><span class="th">Protection solaire des yeux</span></div>
+<div class="fpts"><b>52</b>points</div></div>
+<figure class="preuve"><img src="shots/shot-soleil.jpg" alt="Accueil de yeuxausoleil.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil : nom du site déclaré, sources officielles, questions et réponses balisées.</figcaption></figure>
+<div class="cols"><div class="col forts"><p class="lbl">Points forts</p><ul><li>Nom du site déclaré, 25 pages, 25 vues par Google. Troisième au classement avec 52 points.</li><li>Balise title de 56 caractères, title et meta dans la cible.</li><li>Questions et réponses balisées, sources officielles citées, signaux E-E-A-T présents.</li><li>Search Console reliée, propriété de domaine.</li></ul></div>
+<div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>Regrouper les Question et Answer dans un conteneur FAQPage pour un affichage enrichi dans les résultats.</li><li>Aucune balise GA4 ni GTM détectée. Installer la mesure.</li><li>Ajouter un balisage local citant Atol Bordeaux Lac sur les pages à intention transactionnelle.</li></ul></div></div></section><section class="fiche">
+<div class="fh"><span class="rg rg4">4</span>
+<div class="fht"><h3>Les Yeux des Enfants</h3><a href="https://lesyeuxdesenfants.fr/" target="_blank" rel="noopener">lesyeuxdesenfants.fr</a><span class="th">La vue des enfants</span></div>
+<div class="fpts"><b>31</b>points</div></div>
+<figure class="preuve"><img src="shots/shot-enfants.jpg" alt="Accueil de lesyeuxdesenfants.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil : auteur et date de mise à jour affichés, 41 pages publiées.</figcaption></figure>
+<div class="cols"><div class="col forts"><p class="lbl">Points forts</p><ul><li>Nom du site déclaré, forte progression à 41 pages. Quatrième au classement avec 31 points.</li><li>Balise title de 56 caractères. Blocs FAQ balisés sur les pages internes.</li><li>Auteur et date de mise à jour affichés, signaux E-E-A-T présents.</li><li>Search Console reliée, propriété de domaine.</li></ul></div>
+<div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>7 pages vues par Google sur 41 au dernier relevé : l&#x27;indexation des nouvelles pages est en cours, à surveiller.</li><li>Meta description de 136 caractères, un peu courte. Viser 140 à 155 caractères avec un bénéfice.</li><li>Aucune balise GA4 ni GTM détectée. Installer la mesure. Ajouter un balisage local Atol.</li></ul></div></div></section><section class="fiche">
+<div class="fh"><span class="rg rg5">5</span>
+<div class="fht"><h3>Guide Lentilles</h3><a href="https://guidelentilles.fr/" target="_blank" rel="noopener">guidelentilles.fr</a><span class="th">Les lentilles de contact</span></div>
+<div class="fpts"><b>0</b>points</div></div>
+<figure class="preuve"><img src="shots/shot-lentilles.jpg" alt="Accueil de guidelentilles.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil : contenu présent, title par défaut, aucune meta description.</figcaption></figure>
+<div class="cols"><div class="col forts"><p class="lbl">Points forts</p><ul><li>Site ouvert aux moteurs, 12 pages publiées, contenu présent en accueil.</li><li>HTTPS et certificat valides, sitemap déclaré et lu.</li></ul></div>
+<div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>0 page vue par Google au dernier relevé, 0 point. L&#x27;indexation reste à zéro.</li><li>Balise title par défaut, égale au domaine, et aucune meta description. Rédiger title et meta sur chaque page.</li><li>Aucune donnée structurée. Ajouter un balisage FAQPage sur les pages de comparaison.</li><li>Vérifier la Search Console et publier le comparatif journalières, mensuelles, rigides prévu au cahier.</li></ul></div></div></section><section class="fiche">
+<div class="fh"><span class="rg rg5">5</span>
+<div class="fht"><h3>Prendre soin de ses yeux</h3><a href="https://prendresoindesesyeux.fr/" target="_blank" rel="noopener">prendresoindesesyeux.fr</a><span class="th">Santé et prévention</span></div>
+<div class="fpts"><b>0</b>points</div></div>
+<figure class="preuve"><img src="shots/shot-soins.jpg" alt="Accueil de prendresoindesesyeux.fr le 15 décembre 2026" loading="lazy"><figcaption>Accueil : site fermé aux moteurs, aucune page publiée, titre par défaut.</figcaption></figure>
+<div class="cols"><div class="col forts"><p class="lbl">Points forts</p><ul><li>Site rétabli ce matin après une panne d&#x27;extension. HTTPS et certificat valides.</li><li>WordPress et extensions à jour, socle sain pour démarrer.</li></ul></div>
+<div class="col axes"><p class="lbl">Axes de progrès</p><ul><li>Site fermé aux moteurs : balise noindex active. L&#x27;ouvrir dans Réglages, Lecture.</li><li>Aucune page publiée hors la page de confidentialité. Publier les premières pages du thème santé.</li><li>Balise title par défaut, aucune meta description, aucune donnée structurée. Tout reste à rédiger.</li><li>Vérifier la Search Console et déclarer le nom du site au Radar.</li></ul></div></div></section>
+</div></main>
+<footer><div class="wrap"><div><svg role="img" aria-label="Influa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 229.7 65.6"><g fill="#FFFFFF"><polygon points="52.5 0 52.5 34 26 0 23.5 0 23.5 38 26 38 26 4 52.5 38 54.9 38 54.9 0 52.5 0"/><polygon points="213 0 197.3 38 199.8 38 213 6.4 226.2 38 228.7 38 213 0"/><polygon fill="#FFFFFF" points="105.6 0 79.1 0 79.1 0 76.6 0 74.2 0 74.2 16.5 79.1 16.5 79.1 4.9 101.5 4.9 105.6 0"/><polygon fill="#FFFFFF" points="74.2 21.5 74.2 38 76.6 38 79.1 38 79.1 21.5 74.2 21.5"/><path d="M186.3,21.2V0h-2.5v23.4c-.5,6.8-6.2,12.2-13.2,12.2s-13.1-5.8-13.2-12.9h0V0h-2.5v22.7h0c.2,8.5,7.1,15.4,15.7,15.4s15.1-6.4,15.7-14.6h0v-2.4h0v.1Z"/><path d="M1.8,38.1V0h2.7v38.1H1.8Z"/><polygon points="119.1 35.6 119.1 0 116.6 0 116.6 35.6 116.6 38 119.1 38 143.9 38 143.9 35.6 119.1 35.6"/></g><g fill="#FFFFFF"><path d="M9.7,65.5h-.6l-2.4-8.4c-.2-.7-.3-1.300-.4-1.7,0,.4-.2.9-.3,1.5s-.9,3.4-2.4,8.6h-.6l-3-10.9h.8l1.9,7c0,.3,0,.5.2.8,0,.2,0,.5.2.7v1.2c0-.7.4-1.7.8-3.1l1.9-6.6h.8l2.2,7.6c.3.9.4,1.6.5,2.1,0-.4,0-.7.2-1.1,0-.4.9-3.3,2.3-8.6h.8l-3,10.9h.1Z"/><path d="M32.9,65.5h-6v-10.9h6v.7h-5.2v4.1h4.9v.7h-4.9v4.7h5.2v.7h0Z"/><path d="M47.7,54.6h3c1.3,0,2.3.2,3,.7.6.5.9,1.1.9,2.1s-.2,1.2-.6,1.6-.9.7-1.7.8h0c.9.2,1.5.4,1.9.9.4.4.6,1,.6,1.8s-.3,1.8-1,2.3-1.6.8-2.8.8h-3.3v-10.9h0v-.1ZM48.5,59.4h2.4c1,0,1.8-.2,2.2-.5.5-.3.7-.9.7-1.6s-.3-1.3-.8-1.6c-.5-.3-1.3-.5-2.3-.5h-2.2s0,4.2,0,4.2ZM48.5,60.1v4.7h2.6c2,0,3-.8,3-2.5s-1.1-2.2-3.2-2.2h-2.4Z"/><path d="M90.5,55.1c-1.4,0-2.4.4-3.2,1.3s-1.2,2.1-1.2,3.6.4,2.8,1.1,3.6c.7.9,1.8,1.3,3.2,1.3s1.8,0,2.5-.4v.7c-.7.3-1.6.4-2.7.4s-2.7-.5-3.6-1.5c-.9-1-1.3-2.4-1.3-4.1s.2-2.1.6-2.9,1-1.5,1.8-2,1.7-.7,2.7-.7,2,.2,2.9.6l-.3.7c-.8-.4-1.6-.6-2.5-.6Z"/><path d="M116.8,60c0,1.7-.4,3.1-1.3,4.1-.9,1-2.1,1.5-3.6,1.5s-2.7-.5-3.6-1.5c-.9-1-1.3-2.4-1.3-4.1s.4-3.1,1.3-4.1c.9-1,2.1-1.5,3.6-1.5s2.7.5,3.6,1.5c.9,1,1.3,2.4,1.3,4.1ZM107.9,60c0,1.6.3,2.8,1,3.6.7.9,1.7,1.3,3,1.3s2.300-.4,3-1.3c.7-.8,1-2.1,1-3.6s-.3-2.8-1-3.6c-.7-.8-1.7-1.3-3-1.3s-2.3.4-3,1.3c-.7.8-1.1,2-1.1,3.6h.1Z"/><path d="M136.4,65.5l-4.1-10.1h0v10.1h-.7v-10.9h1.2l3.9,9.6h0l3.9-9.6h1.1v10.9h-.8v-10.1h0l-4.1,10.1h-.5.1Z"/><path d="M163.7,57.7c0,1.1-.4,1.9-1.1,2.4-.7.6-1.7.8-3,.8h-1.7v4.5h-.8v-10.9h2.7c2.6,0,3.9,1,3.9,3.1h0v.1ZM157.9,60.3h1.5c1.2,0,2.1-.2,2.7-.6.5-.4.8-1.1.8-2s-.3-1.5-.8-1.9-1.3-.6-2.4-.6h-1.8v5.1Z"/><path d="M183.6,61.6h-4.4l-1.5,3.8h-.8l4.4-11h.5l4.3,11h-.9l-1.5-3.8h-.1ZM179.5,61h3.9l-1.5-3.9c-.1-.3-.3-.7-.4-1.3-.1.5-.3.9-.4,1.3l-1.5,3.9h-.1Z"/><path d="M207.8,65.5h-.8l-6.5-9.7h0v9.7h-.7v-10.9h.8l6.5,9.7h0v-9.7h.7v10.9Z"/><path d="M225.7,60.5l3.2-6h.8l-3.6,6.7v4.2h-.8v-4.2l-3.6-6.8h.9l3.2,6h-.1v.1Z"/></g></svg>
+</div><div>Radar GEO du Challenge GEO Inseec MSC M1 Marketing Digital et Big Data, 2026-2027. Influa, marque du groupe IA GROUP.</div></div></footer>
+</body></html>
