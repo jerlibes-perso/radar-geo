@@ -984,5 +984,63 @@
    "site_ferme": false,
    "source": "sitemap"
   }
+ },
+ "2026-12-17": {
+  "atol": {
+   "adresses": 355,
+   "indexables": 355,
+   "indexees": 292,
+   "joignable": true,
+   "site_ferme": false,
+   "source": "sitemap"
+  },
+  "enfants": {
+   "adresses": 41,
+   "indexables": 41,
+   "indexees": 41,
+   "joignable": true,
+   "site_ferme": false,
+   "source": "sitemap"
+  },
+  "lentilles": {
+   "adresses": 52,
+   "indexables": 52,
+   "indexees": 0,
+   "joignable": true,
+   "site_ferme": false,
+   "source": "sitemap"
+  },
+  "soins": {
+   "adresses": 1,
+   "indexables": 0,
+   "indexees": null,
+   "joignable": true,
+   "site_ferme": true,
+   "source": "accueil"
+  },
+  "soleil": {
+   "adresses": 25,
+   "indexables": 25,
+   "indexees": 25,
+   "joignable": true,
+   "site_ferme": false,
+   "source": "sitemap"
+  },
+  "sport": {
+   "adresses": 72,
+   "indexables": 72,
+   "indexees": 72,
+   "joignable": true,
+   "site_ferme": false,
+   "source": "sitemap"
+  },
+  "style": {
+   "adresses": 114,
+   "indexables": 114,
+   "indexees": 113,
+   "joignable": true,
+   "site_ferme": false,
+   "source": "sitemap"
+  }
  }
 }
