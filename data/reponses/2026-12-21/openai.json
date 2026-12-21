@@ -8,7 +8,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:21+01:00"
+  "heure": "2026-12-21T23:33:17+01:00"
  },
  {
   "qid": "sport-02",
@@ -19,7 +19,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:23+01:00"
+  "heure": "2026-12-21T23:33:19+01:00"
  },
  {
   "qid": "sport-03",
@@ -30,7 +30,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:25+01:00"
+  "heure": "2026-12-21T23:33:21+01:00"
  },
  {
   "qid": "sport-04",
@@ -41,7 +41,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:26+01:00"
+  "heure": "2026-12-21T23:33:22+01:00"
  },
  {
   "qid": "sport-05",
@@ -52,7 +52,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:27+01:00"
+  "heure": "2026-12-21T23:33:23+01:00"
  },
  {
   "qid": "sport-06",
@@ -63,7 +63,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:28+01:00"
+  "heure": "2026-12-21T23:33:24+01:00"
  },
  {
   "qid": "sport-07",
@@ -74,7 +74,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:29+01:00"
+  "heure": "2026-12-21T23:33:25+01:00"
  },
  {
   "qid": "sport-08",
@@ -85,7 +85,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:30+01:00"
+  "heure": "2026-12-21T23:33:26+01:00"
  },
  {
   "qid": "sport-09",
@@ -96,7 +96,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:31+01:00"
+  "heure": "2026-12-21T23:33:27+01:00"
  },
  {
   "qid": "sport-10",
@@ -107,7 +107,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:32+01:00"
+  "heure": "2026-12-21T23:33:27+01:00"
  },
  {
   "qid": "sport-11",
@@ -118,7 +118,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:34+01:00"
+  "heure": "2026-12-21T23:33:28+01:00"
  },
  {
   "qid": "sport-12",
@@ -129,7 +129,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:35+01:00"
+  "heure": "2026-12-21T23:33:29+01:00"
  },
  {
   "qid": "sport-13",
@@ -140,7 +140,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:35+01:00"
+  "heure": "2026-12-21T23:33:30+01:00"
  },
  {
   "qid": "sport-14",
@@ -151,7 +151,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:36+01:00"
+  "heure": "2026-12-21T23:33:31+01:00"
  },
  {
   "qid": "sport-15",
@@ -162,7 +162,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:37+01:00"
+  "heure": "2026-12-21T23:33:32+01:00"
  },
  {
   "qid": "sport-16",
@@ -173,7 +173,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:38+01:00"
+  "heure": "2026-12-21T23:33:32+01:00"
  },
  {
   "qid": "sport-17",
@@ -184,7 +184,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:38+01:00"
+  "heure": "2026-12-21T23:33:33+01:00"
  },
  {
   "qid": "sport-18",
@@ -195,7 +195,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:39+01:00"
+  "heure": "2026-12-21T23:33:34+01:00"
  },
  {
   "qid": "sport-19",
@@ -206,7 +206,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:40+01:00"
+  "heure": "2026-12-21T23:33:35+01:00"
  },
  {
   "qid": "sport-20",
@@ -217,7 +217,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:41+01:00"
+  "heure": "2026-12-21T23:33:36+01:00"
  },
  {
   "qid": "enfants-01",
@@ -228,7 +228,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:42+01:00"
+  "heure": "2026-12-21T23:33:36+01:00"
  },
  {
   "qid": "enfants-02",
@@ -239,7 +239,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:43+01:00"
+  "heure": "2026-12-21T23:33:37+01:00"
  },
  {
   "qid": "enfants-03",
@@ -250,7 +250,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:44+01:00"
+  "heure": "2026-12-21T23:33:38+01:00"
  },
  {
   "qid": "enfants-04",
@@ -261,7 +261,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:44+01:00"
+  "heure": "2026-12-21T23:33:39+01:00"
  },
  {
   "qid": "enfants-05",
@@ -272,7 +272,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:46+01:00"
+  "heure": "2026-12-21T23:33:40+01:00"
  },
  {
   "qid": "enfants-06",
@@ -283,7 +283,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:46+01:00"
+  "heure": "2026-12-21T23:33:40+01:00"
  },
  {
   "qid": "enfants-07",
@@ -294,7 +294,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:47+01:00"
+  "heure": "2026-12-21T23:33:41+01:00"
  },
  {
   "qid": "enfants-08",
@@ -305,7 +305,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:48+01:00"
+  "heure": "2026-12-21T23:33:42+01:00"
  },
  {
   "qid": "enfants-09",
@@ -316,7 +316,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:49+01:00"
+  "heure": "2026-12-21T23:33:43+01:00"
  },
  {
   "qid": "enfants-10",
@@ -327,7 +327,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:50+01:00"
+  "heure": "2026-12-21T23:33:44+01:00"
  },
  {
   "qid": "enfants-11",
@@ -338,7 +338,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:51+01:00"
+  "heure": "2026-12-21T23:33:44+01:00"
  },
  {
   "qid": "enfants-12",
@@ -349,7 +349,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:51+01:00"
+  "heure": "2026-12-21T23:33:45+01:00"
  },
  {
   "qid": "enfants-13",
@@ -360,7 +360,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:52+01:00"
+  "heure": "2026-12-21T23:33:46+01:00"
  },
  {
   "qid": "enfants-14",
@@ -371,7 +371,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:53+01:00"
+  "heure": "2026-12-21T23:33:47+01:00"
  },
  {
   "qid": "enfants-15",
@@ -382,7 +382,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:54+01:00"
+  "heure": "2026-12-21T23:33:48+01:00"
  },
  {
   "qid": "enfants-16",
@@ -393,7 +393,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:55+01:00"
+  "heure": "2026-12-21T23:33:49+01:00"
  },
  {
   "qid": "enfants-17",
@@ -404,7 +404,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:56+01:00"
+  "heure": "2026-12-21T23:33:50+01:00"
  },
  {
   "qid": "enfants-18",
@@ -415,7 +415,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:56+01:00"
+  "heure": "2026-12-21T23:33:50+01:00"
  },
  {
   "qid": "enfants-19",
@@ -426,7 +426,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:57+01:00"
+  "heure": "2026-12-21T23:33:51+01:00"
  },
  {
   "qid": "enfants-20",
@@ -437,7 +437,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:58+01:00"
+  "heure": "2026-12-21T23:33:52+01:00"
  },
  {
   "qid": "style-01",
@@ -448,7 +448,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:58:59+01:00"
+  "heure": "2026-12-21T23:33:53+01:00"
  },
  {
   "qid": "style-02",
@@ -459,7 +459,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:00+01:00"
+  "heure": "2026-12-21T23:33:54+01:00"
  },
  {
   "qid": "style-03",
@@ -470,7 +470,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:01+01:00"
+  "heure": "2026-12-21T23:33:55+01:00"
  },
  {
   "qid": "style-04",
@@ -481,7 +481,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:01+01:00"
+  "heure": "2026-12-21T23:33:55+01:00"
  },
  {
   "qid": "style-05",
@@ -492,7 +492,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:02+01:00"
+  "heure": "2026-12-21T23:33:56+01:00"
  },
  {
   "qid": "style-06",
@@ -503,7 +503,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:03+01:00"
+  "heure": "2026-12-21T23:33:57+01:00"
  },
  {
   "qid": "style-07",
@@ -514,7 +514,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:04+01:00"
+  "heure": "2026-12-21T23:33:58+01:00"
  },
  {
   "qid": "style-08",
@@ -525,7 +525,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:04+01:00"
+  "heure": "2026-12-21T23:33:58+01:00"
  },
  {
   "qid": "style-09",
@@ -536,7 +536,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:05+01:00"
+  "heure": "2026-12-21T23:33:59+01:00"
  },
  {
   "qid": "style-10",
@@ -547,7 +547,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:06+01:00"
+  "heure": "2026-12-21T23:34:00+01:00"
  },
  {
   "qid": "style-11",
@@ -558,7 +558,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:07+01:00"
+  "heure": "2026-12-21T23:34:01+01:00"
  },
  {
   "qid": "style-12",
@@ -569,7 +569,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:07+01:00"
+  "heure": "2026-12-21T23:34:02+01:00"
  },
  {
   "qid": "style-13",
@@ -580,7 +580,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:08+01:00"
+  "heure": "2026-12-21T23:34:02+01:00"
  },
  {
   "qid": "style-14",
@@ -591,7 +591,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:09+01:00"
+  "heure": "2026-12-21T23:34:03+01:00"
  },
  {
   "qid": "style-15",
@@ -602,7 +602,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:10+01:00"
+  "heure": "2026-12-21T23:34:04+01:00"
  },
  {
   "qid": "style-16",
@@ -613,7 +613,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:11+01:00"
+  "heure": "2026-12-21T23:34:05+01:00"
  },
  {
   "qid": "style-17",
@@ -624,7 +624,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:11+01:00"
+  "heure": "2026-12-21T23:34:06+01:00"
  },
  {
   "qid": "style-18",
@@ -635,7 +635,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:12+01:00"
+  "heure": "2026-12-21T23:34:07+01:00"
  },
  {
   "qid": "style-19",
@@ -646,7 +646,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:13+01:00"
+  "heure": "2026-12-21T23:34:08+01:00"
  },
  {
   "qid": "style-20",
@@ -657,7 +657,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:14+01:00"
+  "heure": "2026-12-21T23:34:08+01:00"
  },
  {
   "qid": "soins-01",
@@ -668,7 +668,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:15+01:00"
+  "heure": "2026-12-21T23:34:09+01:00"
  },
  {
   "qid": "soins-02",
@@ -679,7 +679,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:16+01:00"
+  "heure": "2026-12-21T23:34:10+01:00"
  },
  {
   "qid": "soins-03",
@@ -690,7 +690,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:17+01:00"
+  "heure": "2026-12-21T23:34:11+01:00"
  },
  {
   "qid": "soins-04",
@@ -701,7 +701,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:17+01:00"
+  "heure": "2026-12-21T23:34:12+01:00"
  },
  {
   "qid": "soins-05",
@@ -712,7 +712,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:18+01:00"
+  "heure": "2026-12-21T23:34:12+01:00"
  },
  {
   "qid": "soins-06",
@@ -723,7 +723,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:19+01:00"
+  "heure": "2026-12-21T23:34:13+01:00"
  },
  {
   "qid": "soins-07",
@@ -734,7 +734,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:20+01:00"
+  "heure": "2026-12-21T23:34:14+01:00"
  },
  {
   "qid": "soins-08",
@@ -745,7 +745,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:21+01:00"
+  "heure": "2026-12-21T23:34:15+01:00"
  },
  {
   "qid": "soins-09",
@@ -756,7 +756,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:22+01:00"
+  "heure": "2026-12-21T23:34:16+01:00"
  },
  {
   "qid": "soins-10",
@@ -767,7 +767,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:22+01:00"
+  "heure": "2026-12-21T23:34:17+01:00"
  },
  {
   "qid": "soins-11",
@@ -778,7 +778,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:23+01:00"
+  "heure": "2026-12-21T23:34:18+01:00"
  },
  {
   "qid": "soins-12",
@@ -789,7 +789,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:24+01:00"
+  "heure": "2026-12-21T23:34:18+01:00"
  },
  {
   "qid": "soins-13",
@@ -800,7 +800,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:25+01:00"
+  "heure": "2026-12-21T23:34:19+01:00"
  },
  {
   "qid": "soins-14",
@@ -811,7 +811,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:26+01:00"
+  "heure": "2026-12-21T23:34:20+01:00"
  },
  {
   "qid": "soins-15",
@@ -822,7 +822,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:26+01:00"
+  "heure": "2026-12-21T23:34:21+01:00"
  },
  {
   "qid": "soins-16",
@@ -833,7 +833,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:27+01:00"
+  "heure": "2026-12-21T23:34:22+01:00"
  },
  {
   "qid": "soins-17",
@@ -844,7 +844,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:28+01:00"
+  "heure": "2026-12-21T23:34:22+01:00"
  },
  {
   "qid": "soins-18",
@@ -855,7 +855,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:29+01:00"
+  "heure": "2026-12-21T23:34:23+01:00"
  },
  {
   "qid": "soins-19",
@@ -866,7 +866,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:30+01:00"
+  "heure": "2026-12-21T23:34:24+01:00"
  },
  {
   "qid": "soins-20",
@@ -877,7 +877,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:30+01:00"
+  "heure": "2026-12-21T23:34:25+01:00"
  },
  {
   "qid": "lentilles-01",
@@ -888,7 +888,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:31+01:00"
+  "heure": "2026-12-21T23:34:26+01:00"
  },
  {
   "qid": "lentilles-02",
@@ -899,7 +899,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:32+01:00"
+  "heure": "2026-12-21T23:34:27+01:00"
  },
  {
   "qid": "lentilles-03",
@@ -910,7 +910,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:33+01:00"
+  "heure": "2026-12-21T23:34:27+01:00"
  },
  {
   "qid": "lentilles-04",
@@ -921,7 +921,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:34+01:00"
+  "heure": "2026-12-21T23:34:28+01:00"
  },
  {
   "qid": "lentilles-05",
@@ -932,7 +932,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:34+01:00"
+  "heure": "2026-12-21T23:34:29+01:00"
  },
  {
   "qid": "lentilles-06",
@@ -943,7 +943,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:35+01:00"
+  "heure": "2026-12-21T23:34:30+01:00"
  },
  {
   "qid": "lentilles-07",
@@ -954,7 +954,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:36+01:00"
+  "heure": "2026-12-21T23:34:31+01:00"
  },
  {
   "qid": "lentilles-08",
@@ -965,7 +965,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:37+01:00"
+  "heure": "2026-12-21T23:34:31+01:00"
  },
  {
   "qid": "lentilles-09",
@@ -976,7 +976,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:38+01:00"
+  "heure": "2026-12-21T23:34:32+01:00"
  },
  {
   "qid": "lentilles-10",
@@ -987,7 +987,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:38+01:00"
+  "heure": "2026-12-21T23:34:33+01:00"
  },
  {
   "qid": "lentilles-11",
@@ -998,7 +998,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:39+01:00"
+  "heure": "2026-12-21T23:34:34+01:00"
  },
  {
   "qid": "lentilles-12",
@@ -1009,7 +1009,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:40+01:00"
+  "heure": "2026-12-21T23:34:34+01:00"
  },
  {
   "qid": "lentilles-13",
@@ -1020,7 +1020,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:41+01:00"
+  "heure": "2026-12-21T23:34:35+01:00"
  },
  {
   "qid": "lentilles-14",
@@ -1031,7 +1031,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:41+01:00"
+  "heure": "2026-12-21T23:34:36+01:00"
  },
  {
   "qid": "lentilles-15",
@@ -1042,7 +1042,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:42+01:00"
+  "heure": "2026-12-21T23:34:37+01:00"
  },
  {
   "qid": "lentilles-16",
@@ -1053,7 +1053,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:43+01:00"
+  "heure": "2026-12-21T23:34:37+01:00"
  },
  {
   "qid": "lentilles-17",
@@ -1064,7 +1064,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:44+01:00"
+  "heure": "2026-12-21T23:34:38+01:00"
  },
  {
   "qid": "lentilles-18",
@@ -1075,7 +1075,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:45+01:00"
+  "heure": "2026-12-21T23:34:39+01:00"
  },
  {
   "qid": "lentilles-19",
@@ -1086,7 +1086,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:46+01:00"
+  "heure": "2026-12-21T23:34:40+01:00"
  },
  {
   "qid": "lentilles-20",
@@ -1097,7 +1097,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:47+01:00"
+  "heure": "2026-12-21T23:34:41+01:00"
  },
  {
   "qid": "soleil-01",
@@ -1108,7 +1108,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:47+01:00"
+  "heure": "2026-12-21T23:34:41+01:00"
  },
  {
   "qid": "soleil-02",
@@ -1119,7 +1119,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:48+01:00"
+  "heure": "2026-12-21T23:34:42+01:00"
  },
  {
   "qid": "soleil-03",
@@ -1130,7 +1130,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:49+01:00"
+  "heure": "2026-12-21T23:34:43+01:00"
  },
  {
   "qid": "soleil-04",
@@ -1141,7 +1141,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:50+01:00"
+  "heure": "2026-12-21T23:34:44+01:00"
  },
  {
   "qid": "soleil-05",
@@ -1152,7 +1152,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:51+01:00"
+  "heure": "2026-12-21T23:34:45+01:00"
  },
  {
   "qid": "soleil-06",
@@ -1163,7 +1163,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:51+01:00"
+  "heure": "2026-12-21T23:34:45+01:00"
  },
  {
   "qid": "soleil-07",
@@ -1174,7 +1174,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:52+01:00"
+  "heure": "2026-12-21T23:34:46+01:00"
  },
  {
   "qid": "soleil-08",
@@ -1185,7 +1185,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:53+01:00"
+  "heure": "2026-12-21T23:34:47+01:00"
  },
  {
   "qid": "soleil-09",
@@ -1196,7 +1196,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:54+01:00"
+  "heure": "2026-12-21T23:34:48+01:00"
  },
  {
   "qid": "soleil-10",
@@ -1207,7 +1207,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:55+01:00"
+  "heure": "2026-12-21T23:34:49+01:00"
  },
  {
   "qid": "soleil-11",
@@ -1218,7 +1218,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:55+01:00"
+  "heure": "2026-12-21T23:34:49+01:00"
  },
  {
   "qid": "soleil-12",
@@ -1229,7 +1229,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:56+01:00"
+  "heure": "2026-12-21T23:34:50+01:00"
  },
  {
   "qid": "soleil-13",
@@ -1240,7 +1240,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:57+01:00"
+  "heure": "2026-12-21T23:34:51+01:00"
  },
  {
   "qid": "soleil-14",
@@ -1251,7 +1251,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:58+01:00"
+  "heure": "2026-12-21T23:34:51+01:00"
  },
  {
   "qid": "soleil-15",
@@ -1262,7 +1262,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:59+01:00"
+  "heure": "2026-12-21T23:34:52+01:00"
  },
  {
   "qid": "soleil-16",
@@ -1273,7 +1273,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T15:59:59+01:00"
+  "heure": "2026-12-21T23:34:53+01:00"
  },
  {
   "qid": "soleil-17",
@@ -1284,7 +1284,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T16:00:00+01:00"
+  "heure": "2026-12-21T23:34:54+01:00"
  },
  {
   "qid": "soleil-18",
@@ -1295,7 +1295,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T16:00:01+01:00"
+  "heure": "2026-12-21T23:34:55+01:00"
  },
  {
   "qid": "soleil-19",
@@ -1306,7 +1306,7 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T16:00:02+01:00"
+  "heure": "2026-12-21T23:34:56+01:00"
  },
  {
   "qid": "soleil-20",
@@ -1317,6 +1317,6 @@
   "texte": "",
   "sources": [],
   "erreur": "HTTP 404 : {\n  \"error\": {\n    \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}",
-  "heure": "2026-12-21T16:00:02+01:00"
+  "heure": "2026-12-21T23:34:57+01:00"
  }
 ]
