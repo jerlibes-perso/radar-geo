@@ -35,7 +35,7 @@
    "jour": "lundi",
    "semaines": "paires",
    "poids": 14,
-   "modele": "gpt-5-mini",
+   "modele": "gpt-6.1-terra",
    "plafond_mensuel_eur": 4
   },
   {
