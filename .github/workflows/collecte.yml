@@ -9,6 +9,14 @@ on:
         description: "Relancer la collecte du jour même si l'heure ne correspond pas"
         type: boolean
         default: true
+      date:
+        description: "Jour à relever (AAAA-MM-JJ), vide pour aujourd'hui"
+        type: string
+        default: ""
+      moteurs:
+        description: "Moteurs à relever (ex. openai), vide pour les moteurs du jour"
+        type: string
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -32,8 +40,10 @@ jobs:
           PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           MISTRAL_KEY: ${{ secrets.MISTRAL_KEY }}
+          JOUR: ${{ inputs.date }}
+          MOTEURS: ${{ inputs.moteurs }}
         run: |
-          python -m radar.collect
+          python -m radar.collect ${JOUR:+--date "$JOUR"} ${MOTEURS:+--moteurs "$MOTEURS"}
       - name: Pages indexables
         if: steps.collecte.outputs.attente != '1'
         env:
