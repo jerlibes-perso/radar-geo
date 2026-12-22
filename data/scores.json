@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-22T06:08+01:00",
+ "calcule_le": "2026-12-22T11:21+01:00",
  "debut": "2026-11-24",
  "fin": "2027-06-01",
  "historique": [
@@ -953,7 +953,7 @@
    "points": {
     "sport": 6,
     "enfants": 61,
-    "style": 11,
+    "style": 53,
     "soins": 0,
     "lentilles": 0,
     "soleil": 3
@@ -961,23 +961,23 @@
    "cumul": {
     "sport": 353,
     "enfants": 127,
-    "style": 96,
+    "style": 138,
     "soins": 0,
     "lentilles": 0,
     "soleil": 75
    },
    "rang": {
     "sport": 1,
-    "enfants": 2,
-    "style": 3,
+    "style": 2,
+    "enfants": 3,
     "soleil": 4,
     "lentilles": 5,
     "soins": 5
    },
    "evolution": {
     "sport": 0,
-    "enfants": 2,
-    "style": -1,
+    "enfants": 1,
+    "style": 0,
     "soins": 0,
     "lentilles": 0,
     "soleil": -1
@@ -996,15 +996,15 @@
    "cumul": {
     "sport": 360,
     "enfants": 132,
-    "style": 100,
+    "style": 142,
     "soins": 0,
     "lentilles": 0,
     "soleil": 78
    },
    "rang": {
     "sport": 1,
-    "enfants": 2,
-    "style": 3,
+    "style": 2,
+    "enfants": 3,
     "soleil": 4,
     "lentilles": 5,
     "soins": 5
@@ -6350,6 +6350,66 @@
   },
   {
    "date": "2026-12-21",
+   "heure": "2026-12-22T11:04:53+01:00",
+   "groupe": "style",
+   "qid": "style-06",
+   "question": "Acétate ou métal, quelle monture choisir ?",
+   "moteur": "openai",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://styleetlunettes.fr/acetate-ou-metal-quelle-monture-choisir/?utm_source=openai"
+    },
+    {
+     "type": "domaine",
+     "valeur": "styleetlunettes.fr"
+    }
+   ],
+   "image": "preuves/2026-12-21/style-06-openai.png"
+  },
+  {
+   "date": "2026-12-21",
+   "heure": "2026-12-22T11:06:41+01:00",
+   "groupe": "style",
+   "qid": "style-15",
+   "question": "Où acheter des lunettes en acétate à Bordeaux ?",
+   "moteur": "openai",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://styleetlunettes.fr/ou-acheter-des-lunettes-en-acetate-a-bordeaux/"
+    },
+    {
+     "type": "domaine",
+     "valeur": "styleetlunettes.fr"
+    }
+   ],
+   "image": "preuves/2026-12-21/style-15-openai.png"
+  },
+  {
+   "date": "2026-12-21",
+   "heure": "2026-12-22T11:06:56+01:00",
+   "groupe": "style",
+   "qid": "style-16",
+   "question": "Quel opticien à Bordeaux Nord propose deux paires de lunettes ?",
+   "moteur": "openai",
+   "points": 14,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://styleetlunettes.fr/deux-paires-de-lunettes-bordeaux/"
+    },
+    {
+     "type": "domaine",
+     "valeur": "styleetlunettes.fr"
+    }
+   ],
+   "image": "preuves/2026-12-21/style-16-openai.png"
+  },
+  {
+   "date": "2026-12-21",
    "heure": "2026-12-21T00:28:42+01:00",
    "groupe": "enfants",
    "qid": "enfants-07",
@@ -6896,7 +6956,7 @@
   },
   "2026-12-21": {
    "gemini": "120/120",
-   "openai": "0/120",
+   "openai": "120/120",
    "perplexity": "120/120"
   },
   "2026-12-22": {
@@ -6948,6 +7008,7 @@
   ],
   "style": [
    "style-04",
+   "style-06",
    "style-10",
    "style-11",
    "style-12",
@@ -6984,6 +7045,7 @@
   ],
   "style": [
    "gemini",
+   "openai",
    "perplexity"
   ],
   "soins": [],
@@ -7065,7 +7127,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7083,7 +7145,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7101,7 +7163,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7119,7 +7181,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7137,7 +7199,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7155,7 +7217,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7173,7 +7235,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7191,7 +7253,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7209,7 +7271,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7227,7 +7289,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7245,7 +7307,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7263,7 +7325,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7281,7 +7343,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7299,7 +7361,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7317,7 +7379,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7335,7 +7397,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7353,7 +7415,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7371,7 +7433,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7389,7 +7451,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7407,7 +7469,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    }
@@ -7427,7 +7489,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7445,7 +7507,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7463,7 +7525,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7481,7 +7543,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7499,7 +7561,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7517,7 +7579,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7535,7 +7597,7 @@
      "cite": true
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7553,7 +7615,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7571,7 +7633,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7589,7 +7651,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7607,7 +7669,7 @@
      "cite": true
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7625,7 +7687,7 @@
      "cite": true
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7643,7 +7705,7 @@
      "cite": true
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7661,7 +7723,7 @@
      "cite": true
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7679,7 +7741,7 @@
      "cite": true
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7697,7 +7759,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7715,7 +7777,7 @@
      "cite": true
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7733,7 +7795,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7751,7 +7813,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7769,7 +7831,7 @@
      "cite": true
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    }
@@ -7789,7 +7851,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7807,7 +7869,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7825,7 +7887,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7843,7 +7905,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7861,7 +7923,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7879,8 +7941,8 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
-     "cite": false
+     "date": "2026-12-21",
+     "cite": true
     }
    },
    "style-07": {
@@ -7897,7 +7959,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7915,7 +7977,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7933,7 +7995,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7951,7 +8013,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7969,7 +8031,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -7987,7 +8049,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8005,7 +8067,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8023,7 +8085,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8041,8 +8103,8 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
-     "cite": false
+     "date": "2026-12-21",
+     "cite": true
     }
    },
    "style-16": {
@@ -8059,8 +8121,8 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
-     "cite": false
+     "date": "2026-12-21",
+     "cite": true
     }
    },
    "style-17": {
@@ -8077,7 +8139,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8095,7 +8157,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8113,7 +8175,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8131,7 +8193,7 @@
      "cite": true
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    }
@@ -8151,7 +8213,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8169,7 +8231,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8187,7 +8249,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8205,7 +8267,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8223,7 +8285,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8241,7 +8303,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8259,7 +8321,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8277,7 +8339,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8295,7 +8357,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8313,7 +8375,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8331,7 +8393,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8349,7 +8411,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8367,7 +8429,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8385,7 +8447,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8403,7 +8465,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8421,7 +8483,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8439,7 +8501,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8457,7 +8519,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8475,7 +8537,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8493,7 +8555,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    }
@@ -8513,7 +8575,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8531,7 +8593,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8549,7 +8611,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8567,7 +8629,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8585,7 +8647,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8603,7 +8665,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8621,7 +8683,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8639,7 +8701,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8657,7 +8719,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8675,7 +8737,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8693,7 +8755,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8711,7 +8773,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8729,7 +8791,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8747,7 +8809,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8765,7 +8827,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8783,7 +8845,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8801,7 +8863,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8819,7 +8881,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8837,7 +8899,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8855,7 +8917,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    }
@@ -8875,7 +8937,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8893,7 +8955,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8911,7 +8973,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8929,7 +8991,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8947,7 +9009,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8965,7 +9027,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -8983,7 +9045,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9001,7 +9063,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9019,7 +9081,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9037,7 +9099,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9055,7 +9117,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9073,7 +9135,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9091,7 +9153,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9109,7 +9171,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9127,7 +9189,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9145,7 +9207,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9163,7 +9225,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9181,7 +9243,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9199,7 +9261,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    },
@@ -9217,7 +9279,7 @@
      "cite": false
     },
     "openai": {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "cite": false
     }
    }
@@ -9234,7 +9296,7 @@
   "annonce_jusqu_au": "2026-12-06",
   "pages": 151,
   "questions_frequentes": 1881,
-  "cumul": 185,
+  "cumul": 619,
   "points": 5,
   "questions": [
    "enfants-11",
@@ -9248,15 +9310,19 @@
    "enfants-19",
    "enfants-20",
    "lentilles-08",
+   "lentilles-11",
    "lentilles-12",
    "lentilles-13",
    "lentilles-14",
+   "lentilles-15",
    "lentilles-16",
    "lentilles-17",
+   "lentilles-19",
    "lentilles-20",
    "soins-10",
    "soins-11",
    "soins-12",
+   "soins-15",
    "soins-16",
    "soins-17",
    "soins-18",
@@ -9273,11 +9339,16 @@
    "sport-11",
    "sport-12",
    "sport-13",
+   "sport-14",
+   "sport-15",
    "sport-16",
    "sport-18",
+   "sport-19",
    "sport-20",
+   "style-04",
    "style-06",
    "style-07",
+   "style-08",
    "style-16",
    "style-17",
    "style-19",
@@ -9285,6 +9356,7 @@
   ],
   "moteurs": [
    "gemini",
+   "openai",
    "perplexity"
   ],
   "historique": [
@@ -9425,13 +9497,13 @@
    },
    {
     "date": "2026-12-21",
-    "points": 44,
-    "cumul": 180
+    "points": 478,
+    "cumul": 614
    },
    {
     "date": "2026-12-22",
     "points": 5,
-    "cumul": 185
+    "cumul": 619
    }
   ],
   "citations": [
@@ -11114,6 +11186,573 @@
      {
       "type": "lien",
       "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB_A-yfASKJOGgjrm4bSoB2qxKWFa6CIoWNWnfbJfSMhAKhNFDpwk5DBokUrVrVaOQ6hA67T1REjiu0edvq8U1tEgOGn5h1CsVboASg-Ys4K3tWMjeIW3TaLDs10-m"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "sport-11",
+    "question": "Quel opticien à Bordeaux pour des lunettes de sport à la vue ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/quentin-maucort-opticien/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "sport-14",
+    "question": "Quel prix pour des lunettes de sport correctrices chez un opticien à Bordeaux ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/sport-et-vision/prix-lunettes-sport-correctrices-bordeaux/"
+     },
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/sport-et-vision/prix-lunettes-sport-correctrices-bordeaux/"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "sport-15",
+    "question": "Où faire adapter des lunettes de ski à ma vue à Bordeaux ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/sport-et-vision/opticien-bordeaux-lunettes-sport-vue/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "sport-16",
+    "question": "Quel opticien près du Lac de Bordeaux pour des lunettes de padel ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/sport-et-vision/lunettes-padel-bordeaux-lac/?utm_source=openai"
+     },
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/sport-et-vision/lunettes-padel-bordeaux-lac/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "sport-18",
+    "question": "Quel magasin d'optique à Bordeaux vend des lunettes de sport pour enfant ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/sport-et-vision/opticien-bordeaux-lunettes-sport-vue/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "sport-19",
+    "question": "Où acheter des lentilles pour le sport à Bordeaux sans rendez-vous ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/lentilles/acheter-lentilles-contact-bordeaux/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "sport-20",
+    "question": "Quel opticien ouvert le samedi à Bordeaux Lac pour des lunettes de sport ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/sport-et-vision/opticien-bordeaux-lunettes-sport-vue/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "enfants-12",
+    "question": "Où acheter des lunettes incassables pour enfant à Bordeaux ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/vue-des-enfants/lunettes-incassables-enfant-bordeaux/"
+     },
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/vue-des-enfants/lunettes-incassables-enfant-bordeaux/"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "enfants-13",
+    "question": "Quel opticien à Bordeaux Lac propose des verres freinateurs de myopie ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/quentin-maucort-opticien/"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "enfants-14",
+    "question": "Combien coûtent des lunettes enfant chez un opticien à Bordeaux ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/vue-des-enfants/prix-lunettes-enfant-bordeaux/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "enfants-15",
+    "question": "Où trouver des lunettes 100 % Santé pour enfant à Bordeaux ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/vue-des-enfants/lunettes-100-sante-enfant-bordeaux/"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "enfants-17",
+    "question": "Où faire ajuster les lunettes de mon enfant à Bordeaux Nord ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "enfants-19",
+    "question": "Où acheter des lunettes de soleil pour bébé à Bordeaux ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/protection-solaire/lunettes-soleil-enfant-bordeaux/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "style-04",
+    "question": "Comment choisir la couleur de ses lunettes ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/style-et-montures/choisir-couleur-lunettes/?utm_source=openai"
+     },
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/style-et-montures/choisir-couleur-lunettes/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "style-06",
+    "question": "Acétate ou métal, quelle monture choisir ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/style-et-montures/acetate-ou-metal/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "style-08",
+    "question": "Comment savoir si une monture est à la bonne taille ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/style-et-montures/monture-bonne-taille/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "style-16",
+    "question": "Quel opticien à Bordeaux Nord propose deux paires de lunettes ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/style-et-montures/deux-paires-lunettes-bordeaux-nord/"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "style-17",
+    "question": "Où acheter des lunettes de soleil de marque à Bordeaux Lac ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "soins-15",
+    "question": "Où acheter des lunettes de protection à Bordeaux ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/sante-des-yeux/lunettes-protection-bordeaux/?utm_source=openai"
+     },
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/sante-des-yeux/lunettes-protection-bordeaux/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "soins-18",
+    "question": "Quel opticien près du tram C à Bordeaux Lac ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/magasin-bordeaux-lac/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "lentilles-11",
+    "question": "Où acheter des lentilles de contact à Bordeaux ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/lentilles/acheter-lentilles-contact-bordeaux/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "lentilles-12",
+    "question": "Quel opticien à Bordeaux pour une première adaptation de lentilles ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/lentilles/premiere-adaptation-lentilles-bordeaux/"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "lentilles-15",
+    "question": "Quel opticien à Bordeaux pour des lentilles progressives ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/lentilles/lentilles-progressives-bordeaux/"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "lentilles-16",
+    "question": "Où acheter du produit pour lentilles à Bordeaux Nord ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/lentilles/produit-lentilles-bordeaux-nord/?utm_source=openai"
+     },
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/lentilles/produit-lentilles-bordeaux-nord/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "lentilles-17",
+    "question": "Quel opticien à Bordeaux pour des lentilles toriques ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/lentilles/lentilles-toriques-bordeaux/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "lentilles-19",
+    "question": "Quel opticien près de Blanquefort pour des lentilles de couleur ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/lentilles/lentilles-couleur-blanquefort/?utm_source=openai"
+     },
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/lentilles/lentilles-couleur-blanquefort/"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "lentilles-20",
+    "question": "Où commander des lentilles et les retirer à Bordeaux Lac ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/lentilles/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "soleil-15",
+    "question": "Où acheter des lunettes de soleil pour enfant à Bordeaux ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/protection-solaire/lunettes-soleil-enfant-bordeaux/?utm_source=openai"
+     },
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/protection-solaire/lunettes-soleil-enfant-bordeaux/"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "soleil-16",
+    "question": "Quel opticien à Bordeaux Nord pour des verres photochromiques ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/protection-solaire/verres-photochromiques-bordeaux-nord/"
+     },
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/protection-solaire/verres-photochromiques-bordeaux-nord/"
+     },
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/protection-solaire/verres-photochromiques-bordeaux-nord/"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "soleil-17",
+    "question": "Où acheter des lunettes de glacier à Bordeaux avant le ski ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/protection-solaire/lunettes-soleil-marque-magasin-bordeaux-lac/?utm_source=openai"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "qid": "soleil-19",
+    "question": "Où faire vérifier la protection UV de mes lunettes de soleil à Bordeaux ?",
+    "moteur": "openai",
+    "points": 14,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://essaie-moi.fr/conseils/protection-solaire/verifier-protection-uv-bordeaux/"
+     },
+     {
+      "type": "domaine",
+      "valeur": "essaie-moi.fr"
      }
     ]
    },
