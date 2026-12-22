@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-21T23:35+01:00",
+ "calcule_le": "2026-12-22T06:08+01:00",
  "debut": "2026-11-24",
  "fin": "2027-06-01",
  "historique": [
@@ -981,6 +981,41 @@
     "soins": 0,
     "lentilles": 0,
     "soleil": -1
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "points": {
+    "sport": 7,
+    "enfants": 5,
+    "style": 4,
+    "soins": 0,
+    "lentilles": 0,
+    "soleil": 3
+   },
+   "cumul": {
+    "sport": 360,
+    "enfants": 132,
+    "style": 100,
+    "soins": 0,
+    "lentilles": 0,
+    "soleil": 78
+   },
+   "rang": {
+    "sport": 1,
+    "enfants": 2,
+    "style": 3,
+    "soleil": 4,
+    "lentilles": 5,
+    "soins": 5
+   },
+   "evolution": {
+    "sport": 0,
+    "enfants": 0,
+    "style": 0,
+    "soins": 0,
+    "lentilles": 0,
+    "soleil": 0
    }
   }
  ],
@@ -6464,6 +6499,314 @@
     }
    ],
    "image": "preuves/2026-12-21/style-20-perplexity.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:52:10+01:00",
+   "groupe": "sport",
+   "qid": "sport-02",
+   "question": "Quelles lunettes de sport choisir quand on est myope ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKl2iy0Jh5RaB8Io_7Ng0fcXbH6Rkg8uXAvs4S6z9AZRCVMj40AwYZs0HmP8d-oeAyCJKlHJ62BdjmDD70wuINcS-cefoyh8Ldx7V7Q4Tz6C6wX19Q14tmiwip2VrY_4nUbw2K"
+    }
+   ],
+   "image": "preuves/2026-12-22/sport-02-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:52:14+01:00",
+   "groupe": "sport",
+   "qid": "sport-03",
+   "question": "Lentilles ou lunettes pour faire du sport ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSzbet0xRXbwMQOW1rkTO61gjxMejOs2oP3kBJA7dQRYfmG9r8wKI8wcthsSN7cbPmAF9iL5pD6fktWXH1mpxPomQt6Fjn7Gh4rK20xBP2GaagQC8e1F9fS0HNUuEYZoVTJ8VxB1DbQlI="
+    }
+   ],
+   "image": "preuves/2026-12-22/sport-03-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:52:28+01:00",
+   "groupe": "sport",
+   "qid": "sport-06",
+   "question": "Quelle catégorie de verre solaire pour le ski ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXYeueR3YoH3ZwvhZZAKEQDwgDaRZaRmkw6N7mCzAiTX8cZ2XMDTOtxP_Jn7rxOYuDcHkw3qijZp8IfmQtn-mwkBxtenzJsSAGPIne9G7gAZeFDX_V0i2ZSkXFz949U4jk41sl__Q19nY="
+    }
+   ],
+   "image": "preuves/2026-12-22/sport-06-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:52:42+01:00",
+   "groupe": "sport",
+   "qid": "sport-10",
+   "question": "Faut-il un examen de vue avant de reprendre le sport ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtLbf1-XI2Fof2_RMXPM5UujQX4nEHpIbR7Qac0at3U_Dkyn-dOxNYJOpsfJNfYtX1whxYexrjpZHmJrJthIgh_TZJdJ1ElBj3_paLMEw1VIh3jr61qExWuW5AqDqGkothmuWwo5HaMcYxejw="
+    },
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ1V124JDIuEjOGaf18zx9bskN_8TuMp9YGFbDUCEK4Suoc95YY1k9hMcJ8g__AvQ2ULPsTuKD9vItGK0mOoJtgucP5cROOpXdN69HXXrE43USckLUU-MwkFvldyqfnZAEg0jmw1eSFNA8"
+    }
+   ],
+   "image": "preuves/2026-12-22/sport-10-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:52:59+01:00",
+   "groupe": "sport",
+   "qid": "sport-15",
+   "question": "Où faire adapter des lunettes de ski à ma vue à Bordeaux ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhGndy9lDl7lCZV4YdmJj7FiGdD_ts1I2E2HlPO1IQzrUdHvLP6UdELYLoVZtytgZlDgAyc5hIWi6Q6-o9trhRYtbc67EKbUn_4OGP"
+    }
+   ],
+   "image": "preuves/2026-12-22/sport-15-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:53:05+01:00",
+   "groupe": "sport",
+   "qid": "sport-17",
+   "question": "Où essayer des lunettes de running à Bordeaux Nord ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7Z3XXRoJ8saukhiTSPEWF8GT7GoP0iPDUftx3PjhaBWH0lA6kmrIfyBDIlbSfxmVVzGDUTYcY4mEEakTj-P2kJpwJzPQr2e6aDKdAtB12BbohNODsXyoyafWDoar73zbphPJkc8eItUmficw="
+    }
+   ],
+   "image": "preuves/2026-12-22/sport-17-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:53:12+01:00",
+   "groupe": "sport",
+   "qid": "sport-19",
+   "question": "Où acheter des lentilles pour le sport à Bordeaux sans rendez-vous ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJXToaqEUU-Vlf_vvjJqwPJ8Nb-NLnC1I83jBBI5XBwq04ChNL-fn7Xd9peeq-3ME62y_aH61OHUyCoy1eSYy6ZL4MXHWEJtF3cZRitwVm8vzyv-tXwiIFk-gn-adZvirpNd9nFtEZUmVBI--ffK8PrMdwkQJllg=="
+    }
+   ],
+   "image": "preuves/2026-12-22/sport-19-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:53:20+01:00",
+   "groupe": "enfants",
+   "qid": "enfants-02",
+   "question": "Comment savoir si mon enfant voit mal ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnnicO8aVFHLy2SiXfMlvp3uBMV-p-2MubN3r9laZ1IsyV8VoR5czoeSoc_knj1g2AZWz9e6huwnMw4octOYMY5bWElIO_JERX-pC86L8H0M_ylK7hDRVHtHoacSS5vTfT0pgisI3bBKXN"
+    }
+   ],
+   "image": "preuves/2026-12-22/enfants-02-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:53:52+01:00",
+   "groupe": "enfants",
+   "qid": "enfants-10",
+   "question": "Comment faire porter ses lunettes à un tout-petit ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIeasYS2u4O3FrOarSh4wZbUNbputAGDvSb8UITe0zzYgocABPsVoNRbTQHMVQFczHJqmPFwrhHHZ2CWcYvujRTCn2Nn7LvWVNZaRp6MsFOL8QaC5CGmwdTYjT6D5-X-ZHP5IpVHM9TGduG4EwxID8GrmcIQ=="
+    }
+   ],
+   "image": "preuves/2026-12-22/enfants-10-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:54:00+01:00",
+   "groupe": "enfants",
+   "qid": "enfants-12",
+   "question": "Où acheter des lunettes incassables pour enfant à Bordeaux ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3kSJCNP_TGP7ki6_vnUG9FMNVE6dQXLq81VRdvc98qTFhjuXbNNw2-qvMQkMSQhmc9-ga4nuPAP1N1EwIeOJnM6zibgOkORT3tQwKTO-4xmcgMxrnkzR5TpS2aoCq_bI2nokn6jQj8dOBAelhNPUL_kOY-TokVw=="
+    }
+   ],
+   "image": "preuves/2026-12-22/enfants-12-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:54:03+01:00",
+   "groupe": "enfants",
+   "qid": "enfants-13",
+   "question": "Quel opticien à Bordeaux Lac propose des verres freinateurs de myopie ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNkIVZNRUd0qt9a7Vk-VTEQV4zgdOPBuIkDwQ1CPb431oG05nApdw-ErbSgwDVq8wkWN2PfE1SptPbdaZiyWtU7kwIXHVFqTI8QI26hBRtaF0unxjgj3bYvpG6KNeApU7sdN_DBvajkw=="
+    }
+   ],
+   "image": "preuves/2026-12-22/enfants-13-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:54:10+01:00",
+   "groupe": "enfants",
+   "qid": "enfants-15",
+   "question": "Où trouver des lunettes 100 % Santé pour enfant à Bordeaux ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFW083C6A25jhYa9LYB8XuYdlkP6BIWcwcZZxi4nIlcyqnFBfrdXylziVP01TqP6d5ksVuAa86Gacs3fS6AhIRfG49zzMRZIzRsi9aNTFslHMpLaJiwTt9aeBPAro6PlUn3BE5bO9JTUSmdP9-VcWGrGl7bLJMe"
+    }
+   ],
+   "image": "preuves/2026-12-22/enfants-15-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:55:02+01:00",
+   "groupe": "style",
+   "qid": "style-10",
+   "question": "Les lunettes oversize sont-elles adaptées aux verres forts ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHurnIQtg6jEPnDV-P3QJz5yUR9iXNEv-_4aAViSBU9fIfSCHBFuJlMIzGT5KhujkrJiJ1R52vb89tcaSiz0ZfVI-mjhc7Io49tLs9EQj90Qn8P6es93mqQ6iJVGlCIyt9wCH2mOcG9zDLMtzMvDnKw"
+    }
+   ],
+   "image": "preuves/2026-12-22/style-10-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:55:20+01:00",
+   "groupe": "style",
+   "qid": "style-15",
+   "question": "Où acheter des lunettes en acétate à Bordeaux ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk2JyK3IkrXMO4loR9YKZ1wIrYaKTSb_qtLEvhGmv2dB2ZrEdKIrzxt8cc9u4Uwh1B1v3xdz8jOjCVMy8MIEmte9DPKWUAGaAltwdJiELjto8NTialvz_9Gjd8RF-0PiKKvlwm2XNkCuR1mRyJNKXFXeoD_ulqHO7SwW4BlHMg"
+    }
+   ],
+   "image": "preuves/2026-12-22/style-15-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:55:23+01:00",
+   "groupe": "style",
+   "qid": "style-16",
+   "question": "Quel opticien à Bordeaux Nord propose deux paires de lunettes ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERFkj3LME3RvY4KSouPnI50gbqzDuSs9dfFmvqJHRHZbw-OMzVgCmlxmliyAgtr5C7QFqhTQT0dYaWgSbZEUBdX4UT0sO4Xali1YkqTdzC82Q6aM4yV5rTVszg9G0sbfNhmjH6tdpCjr9ryBuGF3IoO3M="
+    }
+   ],
+   "image": "preuves/2026-12-22/style-16-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:55:32+01:00",
+   "groupe": "style",
+   "qid": "style-19",
+   "question": "Où trouver des montures écoresponsables à Bordeaux ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2jz1uJeF3n_otfP393Drqq9h3YHAXeFuJSwPrGyAA6QC9cJXNCe6YnBPJdIR3--glk9hzKra2-jPTL3FGTJQhI48PoAdKHMyPe88P6ms18DBkjxiqPVJ0vc4dldrqekg9YtuBMVx9QwSJ3i6rVeF0Bcgt"
+    }
+   ],
+   "image": "preuves/2026-12-22/style-19-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:58:39+01:00",
+   "groupe": "soleil",
+   "qid": "soleil-15",
+   "question": "Où acheter des lunettes de soleil pour enfant à Bordeaux ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgTokjplCLCaUnx2YlGfrS5c1deHsF2fyTSoeJztOXsHfp4vwhkcJW2_F-hYyObKJt-VIILKi115db41T9SEaamwqtsy3gYK6Becy1sWjeHNN96DG9uJJsbnw4uYXQXG9XjcrgSmuvILCzJZ5lwsuHqjrsS0cSaA2NSEpUqSFvTdweECp7"
+    }
+   ],
+   "image": "preuves/2026-12-22/soleil-15-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:58:42+01:00",
+   "groupe": "soleil",
+   "qid": "soleil-16",
+   "question": "Quel opticien à Bordeaux Nord pour des verres photochromiques ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlm7TR6RIrPWNv-38Ws75E98JDTyT7m9UP97-kn_ZNEnmHt2t-zs8h-0tZYEan46o9Nu-hzlidXxCkdFuxz2IwyhHR5eTlYXZ01mcHgyIXqM0ufFM3LfluiebpdAPpIAXj4AX_Q5urw4UaFfrO4MI8EPZITE2kKezxku1rgJPg1Qg_1DA1VGs="
+    }
+   ],
+   "image": "preuves/2026-12-22/soleil-16-gemini.png"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "2026-12-22T04:58:44+01:00",
+   "groupe": "soleil",
+   "qid": "soleil-17",
+   "question": "Où acheter des lunettes de glacier à Bordeaux avant le ski ?",
+   "moteur": "gemini",
+   "points": 1,
+   "preuves": [
+    {
+     "type": "lien",
+     "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEImTtMYa07ubtJmQUqh5oExcSaBhtmtCIZ0IPvhzvwPoZu87iOl0GA4dQYoLjPG6wvqDPQYtuaMav6G4UMpCnmuh0LPhttzbqrMG8KPT6Ev4WkLQPBSPXDAJDeVudMcHa1_mbPUQylbLHO--Cs_T00jg6rbyjFjctDcFtF5-tkNA=="
+    }
+   ],
+   "image": "preuves/2026-12-22/soleil-17-gemini.png"
   }
  ],
  "etats": {
@@ -6555,6 +6898,9 @@
    "gemini": "120/120",
    "openai": "0/120",
    "perplexity": "120/120"
+  },
+  "2026-12-22": {
+   "gemini": "120/120"
   }
  },
  "questions": {
@@ -6707,7 +7053,7 @@
   "sport": {
    "sport-01": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -6725,7 +7071,7 @@
    },
    "sport-02": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -6743,8 +7089,8 @@
    },
    "sport-03": {
     "gemini": {
-     "date": "2026-12-21",
-     "cite": false
+     "date": "2026-12-22",
+     "cite": true
     },
     "anthropic": {
      "date": "2026-12-14",
@@ -6761,7 +7107,7 @@
    },
    "sport-04": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -6779,7 +7125,7 @@
    },
    "sport-05": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -6797,7 +7143,7 @@
    },
    "sport-06": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -6815,7 +7161,7 @@
    },
    "sport-07": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -6833,7 +7179,7 @@
    },
    "sport-08": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -6851,7 +7197,7 @@
    },
    "sport-09": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -6869,7 +7215,7 @@
    },
    "sport-10": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -6887,7 +7233,7 @@
    },
    "sport-11": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -6905,7 +7251,7 @@
    },
    "sport-12": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -6923,7 +7269,7 @@
    },
    "sport-13": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -6941,8 +7287,8 @@
    },
    "sport-14": {
     "gemini": {
-     "date": "2026-12-21",
-     "cite": true
+     "date": "2026-12-22",
+     "cite": false
     },
     "anthropic": {
      "date": "2026-12-14",
@@ -6959,8 +7305,8 @@
    },
    "sport-15": {
     "gemini": {
-     "date": "2026-12-21",
-     "cite": false
+     "date": "2026-12-22",
+     "cite": true
     },
     "anthropic": {
      "date": "2026-12-14",
@@ -6977,7 +7323,7 @@
    },
    "sport-16": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -6995,7 +7341,7 @@
    },
    "sport-17": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -7013,7 +7359,7 @@
    },
    "sport-18": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7031,7 +7377,7 @@
    },
    "sport-19": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -7049,7 +7395,7 @@
    },
    "sport-20": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7069,7 +7415,7 @@
   "enfants": {
    "enfants-01": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7087,7 +7433,7 @@
    },
    "enfants-02": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -7105,7 +7451,7 @@
    },
    "enfants-03": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7123,7 +7469,7 @@
    },
    "enfants-04": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7141,7 +7487,7 @@
    },
    "enfants-05": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7159,7 +7505,7 @@
    },
    "enfants-06": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7177,7 +7523,7 @@
    },
    "enfants-07": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7195,7 +7541,7 @@
    },
    "enfants-08": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7213,7 +7559,7 @@
    },
    "enfants-09": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7231,7 +7577,7 @@
    },
    "enfants-10": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -7249,7 +7595,7 @@
    },
    "enfants-11": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7267,7 +7613,7 @@
    },
    "enfants-12": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -7285,8 +7631,8 @@
    },
    "enfants-13": {
     "gemini": {
-     "date": "2026-12-21",
-     "cite": false
+     "date": "2026-12-22",
+     "cite": true
     },
     "anthropic": {
      "date": "2026-12-14",
@@ -7303,7 +7649,7 @@
    },
    "enfants-14": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7321,7 +7667,7 @@
    },
    "enfants-15": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -7339,7 +7685,7 @@
    },
    "enfants-16": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7357,7 +7703,7 @@
    },
    "enfants-17": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7375,7 +7721,7 @@
    },
    "enfants-18": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7393,8 +7739,8 @@
    },
    "enfants-19": {
     "gemini": {
-     "date": "2026-12-21",
-     "cite": true
+     "date": "2026-12-22",
+     "cite": false
     },
     "anthropic": {
      "date": "2026-12-14",
@@ -7411,7 +7757,7 @@
    },
    "enfants-20": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7431,7 +7777,7 @@
   "style": {
    "style-01": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7449,7 +7795,7 @@
    },
    "style-02": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7467,7 +7813,7 @@
    },
    "style-03": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7485,7 +7831,7 @@
    },
    "style-04": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7503,7 +7849,7 @@
    },
    "style-05": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7521,7 +7867,7 @@
    },
    "style-06": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7539,7 +7885,7 @@
    },
    "style-07": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7557,7 +7903,7 @@
    },
    "style-08": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7575,7 +7921,7 @@
    },
    "style-09": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7593,7 +7939,7 @@
    },
    "style-10": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -7611,7 +7957,7 @@
    },
    "style-11": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7629,7 +7975,7 @@
    },
    "style-12": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7647,7 +7993,7 @@
    },
    "style-13": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7665,7 +8011,7 @@
    },
    "style-14": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7683,8 +8029,8 @@
    },
    "style-15": {
     "gemini": {
-     "date": "2026-12-21",
-     "cite": false
+     "date": "2026-12-22",
+     "cite": true
     },
     "anthropic": {
      "date": "2026-12-14",
@@ -7701,7 +8047,7 @@
    },
    "style-16": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -7719,7 +8065,7 @@
    },
    "style-17": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7737,8 +8083,8 @@
    },
    "style-18": {
     "gemini": {
-     "date": "2026-12-21",
-     "cite": true
+     "date": "2026-12-22",
+     "cite": false
     },
     "anthropic": {
      "date": "2026-12-14",
@@ -7755,7 +8101,7 @@
    },
    "style-19": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -7773,7 +8119,7 @@
    },
    "style-20": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7793,7 +8139,7 @@
   "soins": {
    "soins-01": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7811,7 +8157,7 @@
    },
    "soins-02": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7829,7 +8175,7 @@
    },
    "soins-03": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7847,7 +8193,7 @@
    },
    "soins-04": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7865,7 +8211,7 @@
    },
    "soins-05": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7883,7 +8229,7 @@
    },
    "soins-06": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7901,7 +8247,7 @@
    },
    "soins-07": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7919,7 +8265,7 @@
    },
    "soins-08": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7937,7 +8283,7 @@
    },
    "soins-09": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7955,7 +8301,7 @@
    },
    "soins-10": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7973,7 +8319,7 @@
    },
    "soins-11": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -7991,7 +8337,7 @@
    },
    "soins-12": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8009,7 +8355,7 @@
    },
    "soins-13": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8027,7 +8373,7 @@
    },
    "soins-14": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8045,7 +8391,7 @@
    },
    "soins-15": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8063,7 +8409,7 @@
    },
    "soins-16": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8081,7 +8427,7 @@
    },
    "soins-17": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8099,7 +8445,7 @@
    },
    "soins-18": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8117,7 +8463,7 @@
    },
    "soins-19": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8135,7 +8481,7 @@
    },
    "soins-20": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8155,7 +8501,7 @@
   "lentilles": {
    "lentilles-01": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8173,7 +8519,7 @@
    },
    "lentilles-02": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8191,7 +8537,7 @@
    },
    "lentilles-03": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8209,7 +8555,7 @@
    },
    "lentilles-04": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8227,7 +8573,7 @@
    },
    "lentilles-05": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8245,7 +8591,7 @@
    },
    "lentilles-06": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8263,7 +8609,7 @@
    },
    "lentilles-07": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8281,7 +8627,7 @@
    },
    "lentilles-08": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8299,7 +8645,7 @@
    },
    "lentilles-09": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8317,7 +8663,7 @@
    },
    "lentilles-10": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8335,7 +8681,7 @@
    },
    "lentilles-11": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8353,7 +8699,7 @@
    },
    "lentilles-12": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8371,7 +8717,7 @@
    },
    "lentilles-13": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8389,7 +8735,7 @@
    },
    "lentilles-14": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8407,7 +8753,7 @@
    },
    "lentilles-15": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8425,7 +8771,7 @@
    },
    "lentilles-16": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8443,7 +8789,7 @@
    },
    "lentilles-17": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8461,7 +8807,7 @@
    },
    "lentilles-18": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8479,7 +8825,7 @@
    },
    "lentilles-19": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8497,7 +8843,7 @@
    },
    "lentilles-20": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8517,7 +8863,7 @@
   "soleil": {
    "soleil-01": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8535,7 +8881,7 @@
    },
    "soleil-02": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8553,7 +8899,7 @@
    },
    "soleil-03": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8571,7 +8917,7 @@
    },
    "soleil-04": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8589,7 +8935,7 @@
    },
    "soleil-05": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8607,7 +8953,7 @@
    },
    "soleil-06": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8625,7 +8971,7 @@
    },
    "soleil-07": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8643,7 +8989,7 @@
    },
    "soleil-08": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8661,7 +9007,7 @@
    },
    "soleil-09": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8679,7 +9025,7 @@
    },
    "soleil-10": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8697,7 +9043,7 @@
    },
    "soleil-11": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8715,7 +9061,7 @@
    },
    "soleil-12": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8733,7 +9079,7 @@
    },
    "soleil-13": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8751,7 +9097,7 @@
    },
    "soleil-14": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8769,8 +9115,8 @@
    },
    "soleil-15": {
     "gemini": {
-     "date": "2026-12-21",
-     "cite": false
+     "date": "2026-12-22",
+     "cite": true
     },
     "anthropic": {
      "date": "2026-12-14",
@@ -8787,7 +9133,7 @@
    },
    "soleil-16": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -8805,7 +9151,7 @@
    },
    "soleil-17": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": true
     },
     "anthropic": {
@@ -8823,7 +9169,7 @@
    },
    "soleil-18": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8841,8 +9187,8 @@
    },
    "soleil-19": {
     "gemini": {
-     "date": "2026-12-21",
-     "cite": true
+     "date": "2026-12-22",
+     "cite": false
     },
     "anthropic": {
      "date": "2026-12-14",
@@ -8859,7 +9205,7 @@
    },
    "soleil-20": {
     "gemini": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "cite": false
     },
     "anthropic": {
@@ -8888,8 +9234,8 @@
   "annonce_jusqu_au": "2026-12-06",
   "pages": 151,
   "questions_frequentes": 1881,
-  "cumul": 180,
-  "points": 44,
+  "cumul": 185,
+  "points": 5,
   "questions": [
    "enfants-11",
    "enfants-12",
@@ -9081,6 +9427,11 @@
     "date": "2026-12-21",
     "points": 44,
     "cumul": 180
+   },
+   {
+    "date": "2026-12-22",
+    "points": 5,
+    "cumul": 185
    }
   ],
   "citations": [
@@ -10845,6 +11196,71 @@
      {
       "type": "lien",
       "valeur": "https://essaie-moi.fr/conseils/sante-des-yeux/produit-chimique-oeil/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "qid": "enfants-13",
+    "question": "Quel opticien à Bordeaux Lac propose des verres freinateurs de myopie ?",
+    "moteur": "gemini",
+    "points": 1,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoJR3bOv1OoVAearhSCOm_tM__TVUrMy47AuEBEhi2DccAyqHxsM-Pcu-9AQLLr3P4Y7gvyBWg7-2sIokBdcgP9Y1Z3jgJpv3PkWA2ey7FFu3OFp_wCXAy-OC4gxl0PIFWIjv106To4r5SGaEsjzy1FTdIlfjGSTIOFH0="
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "qid": "enfants-15",
+    "question": "Où trouver des lunettes 100 % Santé pour enfant à Bordeaux ?",
+    "moteur": "gemini",
+    "points": 1,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJLQletDmqNzfaYQip-7KnwwIzDpReOjNSdfe6DI0B8m7Fl23yl_rZ3Zl-evyemhVfMEVFHOvcLqSp7aqHR2sdA0IHZgZ6cYV6X_l24qnGtBM_vzypgEdnVMesWjgZsYaFQ4kaG2TxAk83uROIj_RhRucsQjdHZ3HY1FPFAZ1LaGY="
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "qid": "soins-18",
+    "question": "Quel opticien près du tram C à Bordeaux Lac ?",
+    "moteur": "gemini",
+    "points": 1,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1gh7ndoXzeYvf-yppiArtuqGoQihRHp99yox4G5fuq4_MWwICYVtP2aORtCYRytOa1_5eqMqa4GmxwXh-OIwW3E79UC5CffgiJf3OVuHoy4MtY8jkKEZyLEPJDnIt"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "qid": "lentilles-14",
+    "question": "Où essayer des lentilles de contact à Bordeaux Lac ?",
+    "moteur": "gemini",
+    "points": 1,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGpYybDeq8DTd78m0K0y-iyg2_vd43__DCBfC3GpiW1wTVVFZNuzgTXPEjJNSyIHMakmP9kTj_uGXcKCLn4lExgSBzXCriqmjKENzwAPk67CT7UbY-DOTWH3YHR2DDNw=="
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "qid": "soleil-16",
+    "question": "Quel opticien à Bordeaux Nord pour des verres photochromiques ?",
+    "moteur": "gemini",
+    "points": 1,
+    "preuves": [
+     {
+      "type": "lien",
+      "valeur": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQSugiIKukWDFIac_rod2RJslKXc6DpFPM9XAkAgOiaC7tsh1eOvBrTLgOLsAwf8R_MgboLm_9_o_Y-aY6No0R0n5t0J3vemanmTOpCY1UiNruWKvBMX4PsCZuNciM9MfDQw=="
      }
     ]
    }
