@@ -13,6 +13,9 @@ DOCS = os.path.join(RACINE, "docs")
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 NB = " "
+_debut = dt.date.fromisoformat(CFG["debut"])
+ANCRE_LUNDI = _debut + dt.timedelta(days=(7 - _debut.weekday()) % 7)
+ANCRE_SEMAINE = ANCRE_LUNDI.isocalendar()[1]
 
 
 def maintenant():
@@ -40,7 +43,9 @@ def moteurs_du_jour(d):
         elif c == "hebdomadaire" and JOURS[d.weekday()] == m["jour"]:
             out.append(m)
         elif c == "bimensuel" and JOURS[d.weekday()] == m["jour"]:
-            pair = d.isocalendar()[1] % 2 == 0
+            # Alternance continue depuis le premier lundi du challenge : la parite du numero
+            # de semaine ISO casse l'alternance quand une annee compte 53 semaines (2026).
+            pair = (ANCRE_SEMAINE + (d - ANCRE_LUNDI).days // 7) % 2 == 0
             if (m["semaines"] == "paires") == pair:
                 out.append(m)
     return out
