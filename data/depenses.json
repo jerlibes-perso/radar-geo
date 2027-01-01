@@ -9,5 +9,8 @@
   "perplexity": 2.88,
   "openai": 2.88,
   "anthropic": 5.28
+ },
+ "2027-01": {
+  "gemini": 0.0
  }
 }
